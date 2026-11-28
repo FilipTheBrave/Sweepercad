@@ -1736,6 +1736,10 @@ generic. The auto-rig makes a humanoid.</p>
 later (and through C, D... on the way if you like) - it just slides. Then <strong>turn the keyed slide into a walk</strong>
 (Actions): the creature goes that way with your timing - steps on two legs (a run where it is fast), its gait on
 four or eight, a slither for a snake - feet planted under the path, turning with it.</p>
+<p><strong>The skeleton's node.</strong> Each skeleton has a node in the node editor with a row for every bone, and a port on each row. Drag any node's output - a part, a combine, an array, an import - onto a bone's row and it rides on that bone, kept where it stands; as many as you like on one bone. Press a bone's port to pick its last wire up: drop it on another bone to move it there, anywhere else to free it. Right-click a row to <strong>snap</strong> a part to the bone (its origin on the bone, turned with it) or free it; click a row to select the bone, double-click to rename it. A hand's fingers start folded - click a bone's arrow to fold or open what's below it, the header's arrow folds the whole tree. The wires are the same binds the 3D view's Bind makes; each skeleton has its own node, and picking a bone in one makes that skeleton the one you work on.</p>
+<p><strong>Rearranging the bones in the node.</strong> Drag a bone's row onto another bone's row and it hangs under that bone; drop it between two rows and it goes beside them, under the same parent; drop it on the empty foot of the node and it starts a chain of its own. It stays where it is in the scene - if it doesn't start at its new parent's end it becomes an offset bone. Right-click a row: <strong>Join it to its parent's end</strong> snaps an offset bone's start back on, <strong>Make it an offset bone</strong> frees a joined bone's start so it can move away from its parent's end, and <strong>Make it a chain of its own</strong> unhooks it.</p>
+<p><strong>Constraints as nodes.</strong> Right-click on empty space in the node editor: <strong>Add a constraint</strong> - Point at, Copy rotation, Copy position, Parent or Keep within. Its node has inputs on its left: <strong>this</strong> (what moves), <strong>target</strong> (what it follows) and, for Point at, <strong>up</strong>. Wire into them a part's output, or a bone's - the small round port on the right of the bone's row in its skeleton's node - so a part can follow a bone, a bone a part, a part a part, a bone another skeleton's bone. Double-click the node for its settings: the pointing axis (+x to -z) and the up axis, which axes are copied, the distance kept within, whether the offset there is now is kept, and its <strong>influence</strong> (0-100%). Its dot switches it off and on, its cross deletes it; press a filled input to pick its wire up. A part's constraints work from the part's own place - where you put it or its keys do - so switching one off puts it back there. The constraints made with the Bind bar's buttons show as nodes too.</p>
+<p><strong>Drivers as nodes.</strong> Right-click on empty space in the node editor: <strong>Add a driver</strong>. Wire a part's or a bone's output into its <strong>from</strong> input, then wire as many outputs as you like into <strong>+ drives</strong> - each one becomes a row of its own. The first time, the driver reads where everything is now, so the start values are the current ones; double-click the node to set the ranges (for example "slider x 0 to 100 turns the gear 0 to 90 degrees") and which value each row follows, with <strong>now</strong> buttons to take the present value. Drag a row's wire off to free that part again; the cross on the node removes the driver. Drivers made in the Drivers window show up here too, and the other way round.</p>
 <p><strong>What are you making?</strong> Starting a skeleton asks what it is: <strong>General</strong> (you place the bones yourself - a
 machine, a lamp, a tail), <strong>Humanoid</strong>, <strong>Four legs</strong>, <strong>Eight legs</strong>, <strong>Snake</strong>, <strong>Fish</strong> or <strong>Wings</strong>. Pick one
 and its own choices appear: fit it to the model, place markers on the model's joints, or a standard skeleton to
@@ -5527,6 +5531,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Commit as sweeps</a></li>
 <li><a href="#cutting-and-joining-sweeps">Connect</a></li>
 <li><a href="#skeletons">Constraints</a></li>
+<li><a href="#skeletons">Constraints as nodes</a></li>
 <li><a href="#arrays-along-a-curve-or-on-a-surface">Copies</a></li>
 <li><a href="#when-a-fillet-will-not-take">Cornered</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Corners</a></li>
@@ -5568,6 +5573,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#drawing-on-the-surface">Drawing on the surface</a></li>
 <li><a href="#drivers">Driver icon</a></li>
 <li><a href="#drivers">Drivers</a></li>
+<li><a href="#skeletons">Drivers as nodes</a></li>
 <li><a href="#drop-onto-the-floor">Drop onto the floor</a></li>
 </ul>
 <h4 id="idx-E">E</h4><ul>
@@ -5903,6 +5909,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#stats-and-checks">Simulate</a></li>
 <li><a href="#skeletons">Skeleton icon</a></li>
 <li><a href="#skeletons">Skeletons</a></li>
+<li><a href="#skeletons">Skeleton&#x27;s node</a></li>
 <li><a href="#make-it-with-ai">Sketch it</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Slide</a></li>
 <li><a href="#a-slot-round-a-curve-you-drew">Slot round a curve you drew</a></li>
