@@ -1799,6 +1799,18 @@ cage** puts a box of points round any part, not only sweeps - its points go in g
 curve, <strong>handles</strong> turn with their bone (so a bend stays smooth), and profiles can <strong>twist</strong> with the bones.
 A handle can follow a bone of its own: a lip's corner stays put while the curve beside it bulges. Profile points
 are laid back into their profile's plane.</p>
+<p><strong>An arm, step by step.</strong> A tube for the arm and a block for the hand.</p>
+<p><strong>1 - Build.</strong> The skeleton icon opens Build: click the shoulder, the elbow, the wrist, the hand's end - three bones. <strong>Done</strong> goes on to Pose.</p>
+<figure><a href="manual/rig_build.jpg"><img src="manual/rig_build.jpg" alt="Build: upper arm, forearm and hand over the model." loading="lazy"></a><figcaption>Build: upper arm, forearm and hand over the model.</figcaption></figure>
+<p><strong>2 - Wire.</strong> In the node editor the hand's output goes into the <strong>hand</strong> row: it rides on that bone, whole. The arm should bend, so right-click it, <strong>Point groups: pick points...</strong>, click its spine points, <strong>Make a group</strong> - and wire the group into <strong>upper arm</strong> and <strong>forearm</strong>: each point goes with the nearer.</p>
+<figure><a href="manual/rig_wire.jpg"><img src="manual/rig_wire.jpg" alt="The hand on the hand bone; the arm's points on two bones." loading="lazy"></a><figcaption>The hand on the hand bone; the arm's points on two bones.</figcaption></figure>
+<p><strong>3 - The IK.</strong> Add an IK (the node editor's animation icons, or right-click) and wire the <strong>forearm</strong> row's right port into its <strong>end</strong>. Length 2: it moves the upper arm and the forearm. A diamond stands at the wrist - its target.</p>
+<figure><a href="manual/rig_ik.jpg"><img src="manual/rig_ik.jpg" alt="Pose, with the IK node: end = forearm, length 2, 2D." loading="lazy"></a><figcaption>Pose, with the IK node: end = forearm, length 2, 2D.</figcaption></figure>
+<p><strong>4 - Pose.</strong> Drag the diamond: the elbow bends to reach it, the tube bends with it, the hand rides along.</p>
+<figure><a href="manual/rig_pose.jpg"><img src="manual/rig_pose.jpg" alt="The target dragged aside: the elbow bends, the tube follows." loading="lazy"></a><figcaption>The target dragged aside: the elbow bends, the tube follows.</figcaption></figure>
+<p><strong>5 - The pole.</strong> Two bones reach a target with the elbow either way; a pole ball says which. Drag it to the other side and the elbow flips.</p>
+<figure><a href="manual/rig_pole.jpg"><img src="manual/rig_pole.jpg" alt="The same target, the pole on the other side." loading="lazy"></a><figcaption>The same target, the pole on the other side.</figcaption></figure>
+<p>A sweep bends in its spine's own plane - draw the spine in the plane it should bend in, or use a deform cage. More spine points round the elbow round the bend.</p>
 <p><strong>Pose.</strong> Click a bone: rings stand round its base - drag one to turn it about that axis (the others
 dim, the angle shows, its limits are drawn on the ring). The green square at its end stretches it.
 Drag an IK diamond or a pole. With the timeline shown, every change is a key.</p>
@@ -5424,6 +5436,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#animation">Animation icon</a></li>
 <li><a href="#skeletons">Animation nodes</a></li>
 <li><a href="#apply-a-scale-to-the-drawings">Apply a scale to the drawings</a></li>
+<li><a href="#skeletons">Arm, step by step</a></li>
 <li><a href="#what-a-click-selects">Arrange the nodes</a></li>
 <li><a href="#arrays-along-a-curve-or-on-a-surface">Arrays</a></li>
 <li><a href="#assemblies-joints-between-parts">Assemblies</a></li>
