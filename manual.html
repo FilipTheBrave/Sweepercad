@@ -1744,10 +1744,11 @@ four or eight, a slither for a snake - feet planted under the path, turning with
 <p><strong>Rearranging the bones in the node.</strong> Drag a bone's row onto another bone's row and it hangs under that bone; drop it between two rows and it goes beside them, under the same parent; drop it on the empty foot of the node and it starts a chain of its own. It stays where it is in the scene - if it doesn't start at its new parent's end it becomes an offset bone. Right-click a row: <strong>Join it to its parent's end</strong> snaps an offset bone's start back on, <strong>Make it an offset bone</strong> frees a joined bone's start so it can move away from its parent's end, and <strong>Make it a chain of its own</strong> unhooks it.</p>
 <p><strong>A bone's settings in the node.</strong> Click the <strong>...</strong> at the end of a bone's row and its settings open under it: first <strong>x y z</strong>, where its end is (drag a number, or double-click to type it - the bones below come along); then <strong>can stretch</strong> (no: this bone never gets longer - an IK with reach on lengthens its other bones instead), <strong>IK</strong> (a shortcut: on makes the bone's IK node, off removes it), <strong>sections</strong> (more than 1 makes it a multibone that bends and twists smoothly along its length), <strong>follow</strong> (follow-through: off, tail, rope, ear, hair, antenna or jiggle) and its <strong>amount</strong>. <strong>more</strong> folds out the axis that points to the tip, the axis that points up and what up leans toward, roll, ease in and out, stiffness and the collision radius. Drag sideways on a number to change it, double-click it to type one, click a word to pick from a list. Shift-click several rows and a change goes to all of them; with symmetry on, the twin follows. Each setting has its own small icon, and hovering one says what it does. With follow-through on, <strong>more</strong> also shows its spring, weight, damping, elastic and recovery. On the row itself the same icons show what is set: sections (with their number), follow-through, and a bone that may not stretch. These settings are no longer on the Skeleton bar, which keeps the tools for building.</p>
 <p><strong>The skeleton's type.</strong> The box at the top of a skeleton's node says what it is - General, Humanoid, Canine, Feline, Equine, Elephantine, Arachnid, Crustacean, Serpentine, Piscine or Avian. Click it to change it: no bone moves; it decides which motions and tools are offered (walking and gaits, slithering, swimming, flying, hands that pick up).</p>
-<p><strong>The animation nodes.</strong> On the node editor's row of icons, the figure with a plus opens the animation nodes: a <strong>skeleton</strong> ("What are you making?"), the five <strong>constraints</strong> - point at, copy rotation, copy position, parent, keep within - and a <strong>driver</strong> and an <strong>IK</strong>. The icon shows the one you used last. Each of these nodes carries the same icon in its header, and they are in the right-click menu too. The Skeleton bar no longer has constraint buttons.</p>
+<p><strong>The animation nodes.</strong> On the node editor's row of icons, the figure with a plus opens the animation nodes: a <strong>skeleton</strong> ("What are you making?"), a <strong>Link</strong> and an <strong>IK</strong>. The icon shows the one you used last. Each of these nodes carries the same icon in its header, and they are in the right-click menu too.</p>
 <p><strong>IK as a node.</strong> Switch <strong>IK</strong> on in a bone's settings (or pick IK in the animation nodes) and an IK node appears. Its inputs: <strong>end</strong> - the bone at the chain's end (wire a bone's output in; a part wired in means the bone it rides on), <strong>target</strong> and <strong>pole</strong>. Leave the target empty and you drag its diamond in Pose as always; wire a part or a bone of the same skeleton into it and the chain's end follows that from where it stands - a hand on a lever, a foot on a pedal. A click on the empty pole gives a pole ball to drag; wire something into it and the knee or elbow aims at that. On the node: <strong>length</strong> (how many bones back), 2D or 3D, <strong>reach</strong> (out of reach, the chain's bones lengthen to get there - all but those whose <strong>can stretch</strong> is off) and the IK / FK blend; its dot turns it off, its cross takes it away. The Skeleton bar has no IK buttons any more; Pose keeps the preferred-bend button.</p>
-<p><strong>Constraints as nodes.</strong> Right-click on empty space in the node editor: <strong>Add a constraint</strong> - Point at, Copy rotation, Copy position, Parent or Keep within. Its node has inputs on its left: <strong>this</strong> (what moves), <strong>target</strong> (what it follows) and, for Point at, <strong>up</strong>. Wire into them a part's output, or a bone's - the small round port on the right of the bone's row in its skeleton's node - so a part can follow a bone, a bone a part, a part a part, a bone another skeleton's bone. Double-click the node for its settings: the pointing axis (+x to -z) and the up axis, which axes are copied, the distance kept within, whether the offset there is now is kept, and its <strong>influence</strong> (0-100%). Its dot switches it off and on, its cross deletes it; press a filled input to pick its wire up. A part's constraints work from the part's own place - where you put it or its keys do - so switching one off puts it back there. The constraints made with the Bind bar's buttons show as nodes too.</p>
-<p><strong>Drivers as nodes.</strong> Right-click on empty space in the node editor: <strong>Add a driver</strong>. Wire a part's or a bone's output into its <strong>from</strong> input, then wire as many outputs as you like into <strong>+ drives</strong> - each one becomes a row of its own. The first time, the driver reads where everything is now, so the start values are the current ones; double-click the node to set the ranges (for example "slider x 0 to 100 turns the gear 0 to 90 degrees") and which value each row follows, with <strong>now</strong> buttons to take the present value. Drag a row's wire off to free that part again; the cross on the node removes the driver. Drivers made in the Drivers window show up here too, and the other way round.</p>
+<p><strong>Links.</strong> One node for everything that follows something else: right-click on empty space in the node editor and <strong>Add a link</strong>, or pick it in the animation nodes. Wire into its <strong>from</strong> what it reads and into its <strong>to</strong> what follows - a part's output, or a bone's (the small round port on the right of the bone's row) - so a part can follow a bone, a bone a part, a part a part, a bone another skeleton's bone. Double-click it to choose <strong>how</strong>: <strong>copy position</strong>, <strong>copy rotation</strong>, <strong>copy placement (parent)</strong>, <strong>copy scale</strong>, <strong>aim at</strong>, <strong>keep within</strong> (at most a distance), <strong>keep away</strong> (at least a distance) or <strong>map a value onto a value</strong>. Its window then shows that one's settings: the pointing and up axes and an <strong>up</strong> input for aim at; which axes are copied; the distance; whether the offset there is now is kept; its <strong>influence</strong> (0-100%). Map reads one value (a slider's x, a bone's turn...) and, as it goes from a to b, takes the values of everything wired into <strong>+ to</strong> from c to d - "slider 0 to 100 turns the gear 0 to 90 degrees" - with <strong>now</strong> buttons to take the present values, held at the ends or going on. Copy scale is a map from 0, so the sizes keep their ratio. Picking another <strong>how</strong> keeps the wires. Its dot switches it off and on, its cross deletes it; press a filled input to pick its wire up. A part's links work from the part's own place - where you put it or its keys do - so switching one off puts it back there. Links made in the Bind bar or the Drivers window show here too, and a link that would go round in a circle is refused.</p>
+<p><strong>Distance links.</strong> A distance kept with the measure tool's <strong>link</strong> is a Link node too (<strong>distance</strong>): from the other object (or a point in the world), to the one that moves, exactly that distance - its window retypes it, makes it absolute, locks the angle or swaps which end moves. Clicking its label in the view opens the same window; its dot switches it off. Its edge turns <strong>red</strong> when it conflicts with another, <strong>amber</strong> when it is redundant.</p>
+
 <p><strong>What are you making?</strong> Starting a skeleton asks what it is: <strong>General</strong> (you place the bones yourself - a machine, a lamp, a tail), <strong>Humanoid</strong>, <strong>Four legs</strong>, <strong>Eight legs</strong>, <strong>Serpentine</strong>, <strong>Piscine</strong> or <strong>Avian</strong>. Pick one and its own choices appear: fit it to the model, place markers on the model's joints, or a standard skeleton to adjust by hand; which animal (canine, feline, equine, elephantine; arachnid or crustacean); fingers; how many segments; fins. <strong>Make the skeleton</strong> builds it with its type set, so Pose and the Actions offer what fits it, and the Build bar shows only the auto-rig that suits it. The Build bar's <strong>make a skeleton</strong> asks again.</p>
 <p><strong>Rigging an animal.</strong> The Build bar's <strong>four-legged auto-rig</strong> puts dots for an animal's joints on your model -
 head, neck, withers, hips, the tail's tip, and each leg's elbow or stifle, wrist or hock and foot. They are
@@ -3259,28 +3260,7 @@ chips. Hover it to see the links and dotted wires to the objects it
 follows (they show only while you hover, so they never tangle with the
 curve links); click it to select the node, with the links in the status
 bar.</p>
-<p><strong>Turn and size from the measure tool.</strong> Position is the kept dimension
-above (relative); rotation and scale have their own icons in the measure
-bar. Select one object, measure from it to a point on the other, and
-switch on <strong>link turn</strong> and/or <strong>link size</strong> - the two
-are linked from then on, both ways: turn or scale either one with the
-gizmo or a field and the other does the same (a <strong>ƒ</strong> in the transform
-fields). With <strong>keep offset</strong> (the icon beside each link) on when you link, both keep what they
-have now and move together from there: 5° more on one is 5° more on the
-other, half its size stays half its size. Without it the values are
-shared - the selected object takes the other's rotation or scale now,
-and they stay equal. Switch the link off to free them again (a plain number
-typed into one field frees that axis only). Each object turns and scales
-about its own origin (or pivot), and the kept offset is a real composed
-turn in the other object's frame, so it holds whichever way that object
-is tipped - not three angles added up, which would only be right about
-a single axis. This is separate from a kept dimension's <strong>lock the angle
-too</strong>, which fixes the measured bar's direction. A linked pair shows a
-dotted line between the two origins in the 3D view with what is linked
-at its middle (↻ rotation, ⤢ scale, ↔ a linked position); click the
-badge to unlink one or all of them. When a kept dimension already joins
-the two objects, the badge sits on that bar instead and no second line is
-drawn. It comes and goes with the kept dimensions (the ⊢ switch).</p>
+<p><strong>Turn and size follow with a Link.</strong> To have one object turn or scale with another, add a <strong>Link</strong> in the node editor - <strong>copy rotation</strong> or <strong>copy scale</strong>, with or without keeping the offset. (Turn and size links made with older versions' measure tool keep working; they show as a <strong>ƒ</strong> in the transform fields.)</p>
 <p><code>rotx(obj, ox, oy, oz)</code>, <code>roty(...)</code>, <code>rotz(...)</code> can be typed into any
 rotation field yourself: the object's rotation composed with a turn of
 (ox, oy, oz) degrees in its frame, one axis of the result per field.</p>
@@ -3676,12 +3656,7 @@ finds are drawn in place - the chosen one bright, the others dim. <strong>Tab</s
 picks between them, <strong>Enter</strong> makes the chosen one the selected object's
 profile, and <strong>S</strong> saves it to your curve library, where it is offered
 like any other saved curve.</p>
-<p><strong>Measure's settings stand at the left of the 3D view</strong> while it is on, as
-icons, with <strong>✓ Done</strong> at the top: what it counts (a list), <strong>keep</strong> as a
-dimension with <strong>relative or absolute</strong> and <strong>the angle too</strong>, <strong>link turn</strong>
-and <strong>link size</strong> with the other part (each with <strong>keep offset</strong>), and
-<strong>clear</strong>. Under the bar: the reading, which part a typed distance moves,
-and what the links join.</p>
+<p><strong>Measure's settings stand at the left of the 3D view</strong> while it is on, as icons, with <strong>✓ Done</strong> at the top: what it counts (a list), <strong>link</strong> - the distance kept as a Link node - with <strong>relative or absolute</strong> and <strong>the angle too</strong>, and <strong>clear</strong>. Under the bar: the reading, and which part a typed distance moves.</p>
 <p>The measure bar offers a <strong>lock</strong> (what it counts): the straight line between the two
 points, or only the distance along X, Y or Z, or the distance ignoring
 one axis ("ignore Z" is the horizontal distance between two things at
@@ -3693,7 +3668,7 @@ it names the object that will move, and says so plainly when nothing is
 selected — measuring still works, but there is nothing for a typed
 number to act on.</p>
 <p><strong>Keep a measurement as a dimension.</strong> Select the object that should
-hold the distance, measure, and press <strong>keep</strong>. The measurement becomes
+hold the distance, measure, and press <strong>link</strong>. The measurement becomes
 a lasting dimension, drawn in the view with its value and a lock. It
 keeps the measurement's lock too: along X only stays along X only.</p>
 <ul>
@@ -5536,7 +5511,6 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Commit as sweeps</a></li>
 <li><a href="#cutting-and-joining-sweeps">Connect</a></li>
 <li><a href="#skeletons">Constraints</a></li>
-<li><a href="#skeletons">Constraints as nodes</a></li>
 <li><a href="#arrays-along-a-curve-or-on-a-surface">Copies</a></li>
 <li><a href="#when-a-fillet-will-not-take">Cornered</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Corners</a></li>
@@ -5560,6 +5534,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#twist-and-roll">Dials</a></li>
 <li><a href="#direct-editing-push-and-pull-the-model-itself">Direct editing</a></li>
 <li><a href="#how-the-model-is-drawn">Direction</a> <a class="more" href="#routes">2</a></li>
+<li><a href="#skeletons">Distance links</a></li>
 <li><a href="#drawing">Double-click</a></li>
 <li><a href="#drawing">Double-click a point</a></li>
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Dovetail</a></li>
@@ -5578,7 +5553,6 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#drawing-on-the-surface">Drawing on the surface</a></li>
 <li><a href="#drivers">Driver icon</a></li>
 <li><a href="#drivers">Drivers</a></li>
-<li><a href="#skeletons">Drivers as nodes</a></li>
 <li><a href="#drop-onto-the-floor">Drop onto the floor</a></li>
 </ul>
 <h4 id="idx-E">E</h4><ul>
@@ -5717,6 +5691,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#arrays-along-a-curve-or-on-a-surface">Line or a circle</a></li>
 <li><a href="#stacked-sheets">Lining the layers up</a></li>
 <li><a href="#drawing">Lining up</a></li>
+<li><a href="#skeletons">Links</a></li>
 <li><a href="#skeletons">Lip sync</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">List</a></li>
 <li><a href="#routes">Live</a></li>
