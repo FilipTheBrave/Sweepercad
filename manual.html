@@ -1786,15 +1786,15 @@ on - then <strong>Build skeleton</strong> (Enter); Esc cancels. Any pose works: 
 that isn't standing keeps its markers exactly as placed).</p>
 <p><strong>Standard humanoid limits.</strong> A skeleton from the auto-rigger starts with a body's limits on every joint: knees and elbows bend one way only, the spine, neck and head turn as far as a body does, shoulders and hips swing wide, and the feet and toes tilt a little. They are found from the bones as they stand, so a T-pose or arms-down rig both work, and the pose you start from always fits. For a humanoid skeleton you built yourself (named as the auto-rigger names its joints - spine, chest, neck, head, upperarm, forearm, hand, thigh, shin, foot), <strong>standard humanoid limits</strong> in the limits panel gives it the same. Every limit stays yours to change; other skeletons keep the limits you set.</p>
 <p><strong>Point groups.</strong> A part's points can ride on bones too, so the part bends: its curves' points and their
-handles - the spine and the profiles - and the points of its deform cage. Right-click the part's node: **Point
-groups: pick points...** shows its points as dots in the view; click the ones you want (a click again lets one go,
+handles - the spine and the profiles - and the points of its deform cage. Click the <strong>point groups</strong> icon on the part's node (dots on a curve), or right-click it - <strong>Point
+groups: pick points...</strong> - it shows its points as dots in the view; click the ones you want (a click again lets one go,
 or pick <strong>all</strong> or <strong>none</strong>) and <strong>Make a group</strong>, with a name. The group is a row under the part's node, with an
 output on its right: wire it into a bone's row and its points follow that bone, kept just where you see them, posed
 or not. Wire it into several bones and each point goes with the nearest of them. A point is in one group at a time.
 Right-click a group's row to rename it, <strong>change its points</strong>, put it <strong>on the nearest bones</strong> of the skeleton,
-<strong>free it</strong> from one bone or all, or delete it (or click the row and press Delete) - freed points stay where they are. **Its points on the nearest
-bones<strong>, on the part's menu, does it all at once: every point in one group, each on its nearest bone. </strong>Add a deform
-cage** puts a box of points round any part, not only sweeps - its points go in groups like any other.</p>
+<strong>free it</strong> from one bone or all, or delete it (or click the row and press Delete) - freed points stay where they are. <strong>Its points on the nearest
+bones</strong>, on the part's menu, does it all at once: every point in one group, each on its nearest bone. <strong>Add a deform
+cage</strong> puts a box of points round any part, not only sweeps - its points go in groups like any other.</p>
 <p><strong>How the curves bend.</strong> Right-click the skeleton's node: free points <strong>blend</strong> between the bound ones along the
 curve, <strong>handles</strong> turn with their bone (so a bend stays smooth), and profiles can <strong>twist</strong> with the bones.
 A handle can follow a bone of its own: a lip's corner stays put while the curve beside it bulges. Profile points
@@ -1802,7 +1802,7 @@ are laid back into their profile's plane.</p>
 <p><strong>An arm, step by step.</strong> A tube for the arm and a block for the hand.</p>
 <p><strong>1 - Build.</strong> The skeleton icon opens Build: click the shoulder, the elbow, the wrist, the hand's end - three bones. <strong>Done</strong> goes on to Pose.</p>
 <figure><a href="manual/rig_build.jpg"><img src="manual/rig_build.jpg" alt="Build: upper arm, forearm and hand over the model." loading="lazy"></a><figcaption>Build: upper arm, forearm and hand over the model.</figcaption></figure>
-<p><strong>2 - Wire.</strong> In the node editor the hand's output goes into the <strong>hand</strong> row: it rides on that bone, whole. The arm should bend, so right-click it, <strong>Point groups: pick points...</strong>, click its spine points, <strong>Make a group</strong> - and wire the group into <strong>upper arm</strong> and <strong>forearm</strong>: each point goes with the nearer.</p>
+<p><strong>2 - Wire.</strong> In the node editor the hand's output goes into the <strong>hand</strong> row: it rides on that bone, whole. The arm should bend, so click its <strong>point groups</strong> icon, click its spine points, <strong>Make a group</strong> - and wire the group into <strong>upper arm</strong> and <strong>forearm</strong>: each point goes with the nearer.</p>
 <figure><a href="manual/rig_wire.jpg"><img src="manual/rig_wire.jpg" alt="The hand on the hand bone; the arm's points on two bones." loading="lazy"></a><figcaption>The hand on the hand bone; the arm's points on two bones.</figcaption></figure>
 <p><strong>3 - The IK.</strong> Add an IK (the node editor's animation icons, or right-click) and wire the <strong>forearm</strong> row's right port into its <strong>end</strong>. Length 2: it moves the upper arm and the forearm. A diamond stands at the wrist - its target.</p>
 <figure><a href="manual/rig_ik.jpg"><img src="manual/rig_ik.jpg" alt="Pose, with the IK node: end = forearm, length 2, 2D." loading="lazy"></a><figcaption>Pose, with the IK node: end = forearm, length 2, 2D.</figcaption></figure>
@@ -1864,8 +1864,8 @@ the model per frame carries their bending). In Blender a BVH or FBX starts at fr
 <p><strong>Actions.</strong> The actions button on the Pose bar does a whole move from the clock on: <strong>walk to</strong> a point
 (steps, heel to toe, arms swinging) or <strong>run to</strong> it, <strong>turn to</strong>, <strong>spin</strong> (winding up with the arms out, pulling them in to turn faster, opening them to stop -
 as a dancer does), <strong>jump</strong> (crouch, take-off, flight, landing),
-<strong>roll forward</strong>, <strong>pick up</strong> a part (crouch, reach, grip, rise - the part then rides in the hand) and **put
-down** a held part at a place. Each one keys the skeleton and leaves you a normal set of keys to change.
+<strong>roll forward</strong>, <strong>pick up</strong> a part (crouch, reach, grip, rise - the part then rides in the hand) and <strong>put
+down</strong> a held part at a place. Each one keys the skeleton and leaves you a normal set of keys to change.
 They follow on from where the last one ended, and an action that runs past the end makes the animation
 longer, every key keeping its time. One undo step each.</p>
 <p><strong>Fixed points.</strong> <strong>fix the selected hand or foot</strong> (Actions) holds it where it is in the world for a stretch
