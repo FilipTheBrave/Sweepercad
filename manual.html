@@ -126,12 +126,12 @@ figcaption { font-size: 13.5px; color: #777; margin-top: 8px; line-height: 1.5; 
 <div class="cover">
   <h1>SweeperCAD</h1>
   <div class="sub">User manual</div>
-  <div class="ver">version 0.11.0 &middot; sweepercad.com</div>
+  <div class="ver">version 0.11.1 &middot; sweepercad.com</div>
 </div>
 <div class="onscreen">
   <h1>User manual</h1>
   <p class="lead">Everything SweeperCAD does, in one page - the same text as the app's own help (the <b>?</b> in the 3D view),
-  with pictures. For version 0.11.0. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
+  with pictures. For version 0.11.1. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
   <p class="none" id="none">Nothing in the manual matches that.</p>
 </div>
 <details class="mtoc"></details>
@@ -3439,7 +3439,9 @@ parts, their colours and materials, its camera (perspective or flat), and
 its light: the panorama in its share and your lights (or the built-in ones)
 in theirs, as set in the lights panel.</p>
 <p><strong>Render</strong> starts it; the picture refines while you watch, for as long as
-<strong>Time</strong> says, or until <strong>Stop</strong> - which keeps what is there. You can go on
+<strong>Time</strong> says, or until <strong>Stop</strong> - which keeps what is there. The bar under
+the picture shows how far it is: the time so far, the passes and the time
+left. You can go on
 working meanwhile: the render runs in its own process, so it can't slow down
 or take down the app. <strong>Size</strong> sets the width (the height follows the view's
 shape). <strong>Behind</strong>: as the view, the panorama, the view's colour, or
@@ -3448,9 +3450,12 @@ camera. <strong>Floor shadows</strong> puts a floor at the model's foot that onl
 its shadows - transparent where it is lit, so it works on any background.
 <strong>Caustics</strong> adds light focused through glass and off metal onto other
 surfaces; it needs a longer render.</p>
-<p><strong>Region…</strong> is for quick checks: drag a rectangle in the view (Esc cancels)
-and only that is rendered, on top of the last picture - or on a dimmed copy
-of the view if there is none yet.</p>
+<p><strong>A region</strong>, for quick checks: drag a rectangle straight on the picture in
+the Render window - or press <strong>Region…</strong> and drag it in the view (Esc
+cancels). The region stays, shown as a dashed frame, and <strong>Render region</strong>
+then renders only that part, on top of the last picture (or a dimmed copy
+of the view if there is none yet) - as often as you like. <strong>✕ Whole
+picture</strong> forgets it.</p>
 <p><strong>Save picture…</strong> keeps it as a PNG. Tick <strong>Layers</strong> before rendering and
 <strong>Save layers (.psd)…</strong> writes a Photoshop file: a layer per light (the
 panorama, each light, the ambient - set to Linear Dodge, so they add up to
@@ -4168,12 +4173,22 @@ are laid back into their profile's plane.</p>
 <p>A sweep bends in its spine's own plane - draw the spine in the plane it should bend in, or use a deform cage. More spine points round the elbow round the bend.</p>
 <hr /></section><section class="sec" id="posing"><h3>Posing</h3><p><strong>Pose.</strong> Click a bone: rings stand round its base - drag one to turn it about that axis (the others
 dim, the angle shows, its limits are drawn on the ring). The green square at its end stretches it.
-Drag an IK diamond or a pole. With the timeline shown, every change is a key.</p>
-<p><strong>The Pose bar.</strong> Its icons are grouped by what you reach for, top to bottom, each group in its colour: the skeleton and its poses (bones list, pose manager, edit skeleton - blue); this bone (back to rest, stretch, follow amount, grip); its IK (preferred bend, attach the handle, IK / FK, foot roll - magenta); the whole body (auto-pose, pin, keep balance - green); making motion (actions, walk, arc, follow-through, helpers, capture - teal); and what you see (motion path, onion skins, balance, hide bones - violet). Icons that don't apply to what is picked stay away.</p>
+When the bone <strong>before</strong> it may stretch, its base can move too: a green four-way arrow sits in the middle
+of the rings (and the four-way box on the posing ball) - drag it and the joint goes where you drag it, the
+stretchy bone before it turning and lengthening to follow while this bone keeps its direction. A bone
+before it that may not stretch: no arrow - it only turns. A bendy bone is picked by clicking anywhere
+along its curve, as drawn. Drag an IK diamond or a pole. With the timeline shown, every change is a key.</p>
+<p><strong>The Pose bar.</strong> Its icons are grouped by what you reach for, top to bottom, each group in its colour: the
+skeleton and its poses (bones list, pose manager, animation helpers, edit skeleton - blue); this bone (back to
+rest, follow amount, grip); its IK (preferred bend, attach the handle, IK / FK, foot roll - magenta); the whole body
+(auto-pose, pin, keep balance - green); making motion (actions, walk, arc, follow-through, capture - teal); and what you
+see (motion path, onion skins, balance, hide bones - violet). Icons that don't apply to what is picked stay away.</p>
 <p><strong>The posing ball.</strong> In Pose, the selected bone also gets a ball in the view: its own axes as rings
 seen from the camera (red x, green y - its twist - blue z). Drag a ring to turn about that axis
 alone, drag inside the ball to turn it freely like a trackball, drag the rim to turn it about the
-line of sight. Under it: the bone above / below, a step back and on about the last axis used (click
+line of sight. A line from its middle shows where the bone points: towards you it is solid and ends in
+a dot in a ring (⊙, the point of an arrow coming at you), away from you dashed and faint, ending in a
+cross in a ring (⊗, its tail). Under it: the bone above / below, a step back and on about the last axis used (click
 the number for 5, 15 or 45 degrees), back to rest, and a pin that keeps the ball on this bone while
 you click others. The dot at its top right moves it anywhere. Settings &gt; "Posing ball" hides it.</p>
 <p><strong>Limits on the ball.</strong> A joint with limits shows them on its rings: the part of a ring it may not turn
