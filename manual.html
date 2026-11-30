@@ -2272,8 +2272,8 @@ the set's average roughness and metal; a render uses every map - rough and
 shiny, paint and metal where the maps say, and the height map as bumps (how
 deep: the material's bump depth, 0.3 mm to start). Like your own pictures,
 it is thrown on from three sides at the texture's size, no unwrapping, and
-kept inside the project. Normal maps are found but not used yet: give the
-set its height map for the bumps.</p>
+kept inside the project. A set with a normal map but no height map gets
+its height worked back from the normal map, so its detail shows too.</p>
 <hr /></section><section class="sec" id="lights"><h3>Lights</h3><p>The <strong>💡 lights</strong> button, bottom right beside the display buttons, opens the
 lights panel. At the top, <strong>the sky seen from above</strong>: the model in the middle,
 the front at the bottom, each light a dot in its colour - round about where it
@@ -3468,6 +3468,12 @@ keeps what is there; <strong>▲ ▼</strong> change the order; <strong>Remove</
 A finished render saves itself - its picture, and its .psd when Layers was
 ticked - into the folder the manager shows (<strong>Folder…</strong> to change it);
 <strong>Show picture</strong> opens it.</p>
+<p><strong>Render more…</strong> carries a finished or stopped render on: the new passes
+are added to the ones it has, so the picture gets cleaner without starting
+again - as often as you like. The queue keeps itself between sessions:
+close SweeperCAD while something renders and it keeps what it has; the
+next time, the status bar says renders are waiting, and <strong>Resume</strong> in the
+manager carries them on for the rest of their time.</p>
 <h4 id="rendering-on-several-computers">Rendering on several computers</h4>
 <p>Other computers can help. On each one, start SweeperCAD with
 <code>--render-node</code> (on a Mac: <code>/Applications/SweeperCAD.app/Contents/MacOS/SweeperCAD --render-node</code>;
@@ -3484,7 +3490,8 @@ time. Stop ends all of them with what they have. A helper that drops out
 is noted, and the render finishes without it. What is sent is the scene
 as plain data - shapes, materials, pictures - never anything that could
 run as a program, and only to a computer that knows its code; the code
-itself is never sent. A split render has no layers (yet).</p>
+itself is never sent. Layers work on a split too: every computer adds its
+own.</p>
 <h4 id="ray-traced-clips">Ray-traced clips</h4>
 <p>In <strong>Save the clip</strong>, <strong>pictures: ray traced</strong> renders every frame through
 the renderer, refined for the seconds you set - with the lights, materials
@@ -5956,6 +5963,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#animation">Render in parts</a></li>
 <li><a href="#animation">Render layers</a></li>
 <li><a href="#rendering">Render manager</a></li>
+<li><a href="#rendering">Render more</a></li>
 <li><a href="#rendering">Rendering</a></li>
 <li><a href="#rendering">Rendering on several computers</a></li>
 <li><a href="#the-lattice-node">Repeller point</a></li>
