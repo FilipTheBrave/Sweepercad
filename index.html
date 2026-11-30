@@ -398,7 +398,7 @@
                 you connected, or a ComfyUI workflow on your own computer &mdash; the shapes and motion stay yours.</li>
             <li><b>Rigid bodies:</b> parts that fall, collide, bounce and get pushed &mdash; dynamic, static or moved
                 by your own keys, with their own weight, friction, elasticity and damping; hinges and sliders keep
-                working &mdash; baked into keys you can still change.</li>
+                working, with springs and motors &mdash; all in one Physics panel, baked into keys you can still change.</li>
             <li><b>Quick auto-rig and retargeting:</b> one click guesses a humanoid skeleton from your model; captures
                 from your webcams and BVH files from mocap libraries go onto it - any rest pose, twist included,
                 with mappings you can save and reuse.</li>
@@ -438,6 +438,31 @@
             Roughness, metal, opacity and an outline for a drawing look; and your own lights, placed on a little sky.
             Only the look changes &mdash; the part stays exact CAD.</p>
         <p style="font-size:14px;color:#666;clear:both"><a href="manual.html#materials-and-textures">Materials, in the manual</a> &middot; <a href="manual.html#lights">Lights</a>.</p>
+    </section>
+
+    <section class="ai anim" id="render">
+        <h2>Render it</h2>
+        <p>A ray-traced renderer is built in. It takes the view as it is &mdash; the parts, their materials, the
+            camera and the lights &mdash; and works out the light for real, refining while you keep working.</p>
+        <p><img src="sweepercad-render-lamp.jpg" alt="A desk lamp lit by its own bulb, rendered" style="max-width:32%;border-radius:6px" loading="lazy">
+            <img src="sweepercad-render-sss.jpg" alt="Wax, jade and a backlit disc, light passing through them" style="max-width:32%;border-radius:6px" loading="lazy">
+            <img src="sweepercad-render-fire.jpg" alt="A small fire on three logs" style="max-width:32%;border-radius:6px" loading="lazy"></p>
+        <ul style="padding-left:22px;color:#444;line-height:1.6">
+            <li><b>Real light:</b> reflections, glass that bends the light, soft shadows, light bouncing between
+                surfaces, and caustics &mdash; the bright patterns glass and metal throw.</li>
+            <li><b>Lights in the scene:</b> a bulb, a spot or a glowing panel, placed and pointed like a part, in
+                kelvin or any colour &mdash; a bulb you can see in the picture and in reflections, or only its light.</li>
+            <li><b>Light through things:</b> wax, jade and skin let light in, so thin parts glow when lit from behind.</li>
+            <li><b>Haze, smoke, clouds and fire:</b> beams of light in a dusty room; any part filled with smoke;
+                clouds and steam; fire that colours itself by its heat.</li>
+            <li><b>Materials for rendering:</b> how much glass bends the light, rainbow edges, colour that deepens
+                with thickness, a clear lacquer, a glow &mdash; and PBR texture sets, with nothing to unwrap.</li>
+            <li><b>The camera&rsquo;s look:</b> depth of field, glow and vignette.</li>
+            <li><b>Photoshop layers:</b> a layer per light, shadows, reflections, depth and alpha.</li>
+            <li><b>A render manager:</b> a queue in the background &mdash; pause, resume, render more &mdash; and
+                other computers on your network helping.</li>
+        </ul>
+        <p style="font-size:14px;color:#666;clear:both"><a href="manual.html#rendering">Rendering, in the manual</a> &middot; <a href="manual.html#lights">Lights</a> &middot; <a href="manual.html#materials-and-textures">Materials</a>.</p>
     </section>
 
     <section class="ai anim" id="grow">

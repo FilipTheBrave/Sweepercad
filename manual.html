@@ -126,12 +126,12 @@ figcaption { font-size: 13.5px; color: #777; margin-top: 8px; line-height: 1.5; 
 <div class="cover">
   <h1>SweeperCAD</h1>
   <div class="sub">User manual</div>
-  <div class="ver">version 0.11.1 &middot; sweepercad.com</div>
+  <div class="ver">version 0.11.2 &middot; sweepercad.com</div>
 </div>
 <div class="onscreen">
   <h1>User manual</h1>
   <p class="lead">Everything SweeperCAD does, in one page - the same text as the app's own help (the <b>?</b> in the 3D view),
-  with pictures. For version 0.11.1. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
+  with pictures. For version 0.11.2. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
   <p class="none" id="none">Nothing in the manual matches that.</p>
 </div>
 <details class="mtoc"></details>
@@ -2256,11 +2256,23 @@ how much (water 1.33, glass 1.5, diamond 2.42); <strong>rainbow</strong> - the c
 edges of a prism or a diamond; <strong>colour depth</strong> - the thickness at which
 its colour is full, so thin glass is pale and thick glass deep, as real
 coloured glass; <strong>light inside</strong> - light that goes in and comes out further
-on, as in wax, skin, jade or milk, with how far it travels; <strong>lacquer</strong> - a
-clear coat over it, as car paint or varnished wood; <strong>glow</strong> - it shines in
-its colour and lights what is round it, a lamp or a screen. Ready-made:
+on, as in wax, skin, jade or milk, with how far it travels (a clear skin over
+a cloudy inside: lit from behind, thin parts glow - an ear against the sun,
+a candle below its flame; each colour goes as deep as the part is of that
+colour, so skin glows red); <strong>lacquer</strong> - a clear coat over it, as car paint
+or varnished wood; <strong>glow</strong> - it shines in its colour and lights what is
+round it, a lamp or a screen; <strong>filled with smoke</strong> - the part has no surface
+any more, its inside is a haze in its colour, with how far you see into it;
+<strong>uneven (clouds)</strong> makes it puffs and gaps, with how big the puffs are, and
+it thins out towards the part's outside - shape a part roughly as a cloud
+(a few balls combined) and it renders as one; <strong>fire</strong> makes it burn: it
+colours itself by its heat - white-yellow where it is thick and low, orange,
+then red at its thin edges and as it rises - with how hot it is, from a
+candle to a bonfire (shape a part as a flame; put a hidden bulb in it so
+it lights what is round it cleanly). The
+view shows a smoke-filled part as a see-through haze. Ready-made:
 gold, silver, copper, chrome, frosted and coloured glass, water, diamond,
-wax, jade, skin, car paint and lamp. Wood, marble, the patterns and the
+wax, jade, skin, car paint, lamp, smoke, cloud, steam and fire. Wood, marble, the patterns and the
 other textures render as the same pattern at the same size; brushed metal
 gets its long highlight along the strokes. A picture of your own renders as
 itself, thrown on from three sides as in the view.</p>
@@ -2300,28 +2312,44 @@ close by: the softness of its shadows in a render (the view's own shading
 does not show it). <strong>Ambient</strong> lifts
 the shadows everywhere. Every change shows at once; the lights are kept with
 the project, and pictures you save are lit the same way.</p>
-<p><strong>Shadows and depth.</strong> Once the view stands still - and in every picture you
-save - creases and the places where parts touch get a little darker (<strong>ambient
-occlusion</strong>), parts cast a <strong>shadow</strong> on each other, and a soft
-<strong>shadow lies on the floor</strong> under the model. One shadow, from your brightest light,
-or from above with the built-in lights. In the lights panel, under <strong>Shadows and
-depth</strong>, each can be switched off, and a slider makes the shadow edges sharp or soft (soft
-ones stay sharp where they touch the part that casts them). Turning the view stays as fast as
-ever: the shadows come with the sharp frame drawn after you stop. Saved pictures are drawn at
-twice their size and averaged down, so their edges are smooth.</p>
-<p><strong>A panorama (HDRI).</strong> Below the lights, a <strong>panorama</strong> - a picture of a place all round you -
-goes on top of the built-in or your own lights. Metal and shiny parts <strong>reflect</strong> it, softer the
-rougher the material; and <strong>its light</strong> takes as much of the lighting as you give it: at
-<strong>reflections only</strong> your lights light the model and the panorama is only seen in the metal (a studio
-for the metal - how SweeperCAD starts), at <strong>all its light</strong> the model is lit the way that place would
-light it, soft from all round. With half or more of its light, the one shadow comes from its sun or
-brightest window. Five come with the app - a <strong>studio</strong> with soft boxes, and four from Poly Haven (CC0):
-Venice at sunset, a quarry, a city overpass and a night golf course - or load any <strong>.hdr</strong> or panorama
-picture of your own. <strong>Turned</strong> moves its sun round you, <strong>brightness</strong> sets how strong it is, and
-<strong>behind the model in the 3D view</strong> shows it in the view whenever it stands still (and it can be the
-background of a picture or a clip). <strong>None</strong> gives the metal the simple built-in studio. Nothing
-bounces from part to part, and no part is mirrored in another - that would take a ray tracer.</p>
-<figure><a href="manual/panorama.jpg"><img src="manual/panorama.jpg" alt="Bronze, chrome and plastic balls lit by a sunset panorama, then the same with the panorama behind them." loading="lazy"></a><figcaption>Bronze, chrome and plastic in &ldquo;Venice at sunset&rdquo; - below, with the panorama behind them.</figcaption></figure>
+<p><strong>What is for the view only, and what renders use.</strong> The <strong>Settings</strong> menu
+says it in three headings. <strong>The view, while modelling</strong> - the quick
+shadows, the ambient occlusion and the floor shadow at the bottom of the
+lights panel: they help shapes read while you work, and renders don't use
+them, because a render works out real shadows and real occlusion itself.
+<strong>The scene and its camera</strong> - the lights and panorama, the materials, the
+light objects (below) and the camera's lens and look (depth of field, glow,
+vignette): the view shows them as well as it can, and renders use them.
+<strong>The render</strong> - the Render window and the render manager.</p>
+<h4 id="light-objects-a-bulb-a-spot-a-panel">Light objects: a bulb, a spot, a panel</h4>
+<p>A light can also be a thing <strong>in the scene</strong>, placed like a part: a bulb in
+a desk lamp, a spot on a statue, a softbox beside a product. The <strong>bulb
+button</strong> in the node editor's toolbar adds one above and in front of the model;
+it shows in the view as an icon (a bulb, a cone, a panel), with a small ball
+where it points, and in the node editor as a <strong>light card</strong> with an amber
+glow. Click either to pick it - the icon turns orange and its settings open:</p>
+<ul><li><strong>Type</strong>: a <strong>point</strong> is a bulb that shines all round (its <strong>bulb size</strong>
+  softens its shadows), a <strong>spot</strong> throws a cone (its <strong>cone</strong> angle and its
+  <strong>soft edge</strong>), an <strong>area</strong> is a panel that glows from one side (its <strong>width</strong> and <strong>height</strong> - the larger,
+  the softer).</li><li><strong>Temperature</strong> in kelvin - 2700 K is a warm household bulb, 6500 K
+  daylight - or a <strong>colour</strong> of your own.</li><li><strong>Brightness</strong>: 1 lights a white surface as well as a studio light does.
+  For a spot and a panel that is where they point, so you can move them
+  nearer or further and the lit spot stays well lit; a bulb is like a real
+  one - nearer is brighter.</li><li><strong>On</strong>, and its <strong>name</strong> (its layer in a .psd is called by it).</li><li><strong>Seen in the render</strong>: a point becomes a glowing ball the size of the
+  bulb - you see it in the picture and in glass and chrome, like a real
+  bulb; an area panel shows to the camera. Unticked, a point is only its
+  light, and a panel is hidden from the camera but still shows in
+  reflections - the softbox's highlight on a product without the softbox in
+  the shot. A spot has no shape of its own: put a bulb in the lamp to see
+  something glow. The lamp itself - its shade, its stand - is made of parts
+  and renders like any part.</li></ul>
+<p><strong>Drag the icon</strong> to move the light, <strong>drag its ball</strong> to point it. Delete
+(its card picked) removes it. The view lights the model by it roughly, without
+shadows; a render makes it a real light - soft shadows from the bulb's size,
+a pool of light under the spot, the panel's glow on whatever faces it - and
+gives it its own layer. Light objects are kept with the project. They work
+with the panorama and your lights panel lights: turn those down (or the
+panorama off) for an evening scene, where only the lamp lights the room.</p>
 <hr /></section>
 <section class="sec" id="wrapping-a-part-onto-a-surface"><h3>Wrapping a part onto a surface</h3><p>A part modelled flat - standing on a flat floor - can be bent to lie on the
 part under it. In the placement settings pick a <strong>wrap</strong> picture (off, straight down, along the surface) and place it, or
@@ -3446,9 +3474,13 @@ working meanwhile: the render runs in its own process, so it can't slow down
 or take down the app. <strong>Size</strong> sets the width (the height follows the view's
 shape). <strong>Behind</strong>: as the view, the panorama, the view's colour, or
 transparent. <strong>Exposure</strong> makes it brighter or darker in stops, as on a
-camera. <strong>Floor shadows</strong> puts a floor at the model's foot that only catches
-its shadows - transparent where it is lit, so it works on any background.
-<strong>Caustics</strong> adds light focused through glass and off metal onto other
+camera. <strong>Floor</strong>: <strong>shadows only</strong> puts a floor at the model's foot that only
+catches its shadows - transparent where it is lit, so it works on any
+background; <strong>a real floor</strong> is a floor you see, lit and reflecting like the
+rest (the pool of light under a lamp); <strong>none</strong> leaves it out.
+<strong>Haze</strong> fills the air with a little dust or mist: a spot draws its beam,
+light through a gap draws rays, and the distance goes soft (0 % clear air,
+50 % a dusty room); it needs a longer render. <strong>Caustics</strong> adds light focused through glass and off metal onto other
 surfaces; it needs a longer render.</p>
 <p><strong>A region</strong>, for quick checks: drag a rectangle straight on the picture in
 the Render window - or press <strong>Region…</strong> and drag it in the view (Esc
@@ -4384,33 +4416,35 @@ than where the part stands moves it to the nearest end (undo puts it back); a tu
 same turn a whole round on. A slider that may only slide 0–50 mm makes a natural driver.</p>
 <figure><a href="manual/limits.jpg"><img src="manual/limits.jpg" alt="Limits in the transform: move x kept in a range, move z locked - its field greyed and its arrow gone from the handles." loading="lazy"></a><figcaption>Limits in the transform: move x kept in a range, move z locked - its field greyed and its arrow gone from the handles.</figcaption></figure>
 <hr /></section>
-<section class="sec" id="rigid-bodies-physics"><h3>Rigid bodies - physics</h3><p>Every part's physics lives in its <strong>Properties &gt; physics</strong> (as Cheetah 3D's rigid-body tag): its <strong>role</strong> -
+<section class="sec" id="rigid-bodies-physics"><h3>Rigid bodies - physics</h3><p><strong>The Physics panel</strong> has it all in one place: the <strong>physics</strong> icon (a ball
+landing), top right in the animation group beside the timeline, the skeleton
+and the drivers - or <strong>Physics</strong> on the play bar. At the top <strong>the world</strong>:
+<strong>gravity</strong> (Earth, Moon, Mars, Jupiter, none), <strong>accuracy</strong> and the floor.
+Then <strong>every part</strong> with its <strong>role</strong> - <strong>dynamic</strong> (falls, collides),
+<strong>static</strong> (things hit it), <strong>kinematic</strong> (moves as you animate it, pushes) -
+its <strong>elasticity</strong> and <strong>friction</strong>, and <strong>⚙</strong> for all of its settings (they
+open in its Properties, below). Then <strong>every joint</strong>: its <strong>spring</strong>,
+<strong>friction</strong>, <strong>motor</strong> and <strong>keyed until</strong> (below). <strong>Simulate over the
+clip</strong> at the bottom.</p>
+<p>Every part's physics lives in its <strong>Properties &gt; physics</strong> (as Cheetah 3D's rigid-body tag): its <strong>role</strong> -
 <strong>dynamic</strong> (gravity and collisions move it), <strong>static</strong> (it does not move, things hit it - a table, a
 wall) or <strong>kinematic</strong> (it moves as you animate it and pushes the dynamic ones - a bat, a hand) - and:</p>
-<ul>
-<li><strong>shape</strong> - what collides: its convex hull (a cup collides as if it were closed), its bounding box, a
-  sphere, or each separate piece of it its own hull;</li>
-<li><strong>material</strong> or <strong>weight</strong> - its mass from its volume and a material, or a weight in grams;</li>
-<li><strong>friction</strong>, <strong>elasticity</strong> (0: a dead, plastic drop - towards 1: it bounces back), <strong>damping</strong> and
-  <strong>turn damping</strong> (how fast its movement and its turning die away), <strong>margin</strong> (extra room for thin parts);</li>
-<li><strong>start push</strong> and <strong>start spin</strong> - a velocity and a spin it starts with;</li>
-<li><strong>wakes</strong> - at once, <strong>when hit</strong> (at least so fast), or <strong>at a time</strong>: until then it hangs still.</li>
-</ul>
+<ul><li><strong>shape</strong> - what collides: its convex hull (a cup collides as if it were closed), its bounding box, a
+  sphere, or each separate piece of it its own hull;</li><li><strong>material</strong> or <strong>weight</strong> - its mass from its volume and a material, or a weight in grams;</li><li><strong>friction</strong>, <strong>elasticity</strong> (0: a dead, plastic drop - towards 1: it bounces back), <strong>damping</strong> and
+  <strong>turn damping</strong> (how fast its movement and its turning die away), <strong>margin</strong> (extra room for thin parts);</li><li><strong>start push</strong> and <strong>start spin</strong> - a velocity and a spin it starts with;</li><li><strong>wakes</strong> - at once, <strong>when hit</strong> (at least so fast), or <strong>at a time</strong>: until then it hangs still.</li></ul>
 <p><strong>Joints survive.</strong> A part on a hinge, slider or ball joint moves on its joint - a door swings about its
 hinge, a lid falls shut, stopped by the joint's range; a fixed part rides along. The part it hangs on
 comes along too (still, or as you animate it). It is written as keys on the joint's own value (its
 angle or slide), so the joint keeps holding it.</p>
-
 <p><strong>A joint's own physics.</strong> In the joint's settings (and its bar), for a hinge or a slider:
 - <strong>spring</strong> - it is pulled back to its <strong>spring rest</strong>: a door that closes itself, a lid on a spring, a
   flap that bounces back. The number is how quickly (swings a second); 0 is no spring.
 - <strong>friction</strong> - how stiffly it turns or slides: 0 free, 1 very stiff.
 - <strong>motor</strong> - it turns (or slides) at this speed, degrees or mm a second: a fan, a wheel, a turntable.
 - <strong>keyed until</strong> - its own keys move it up to this moment, then physics takes over and it carries on
-  with the speed it had: a door pushed open by hand and let go, a flap flicked.</p><p><strong>Physics</strong> on the play bar asks for <strong>gravity</strong> (Earth, Moon, Mars, none), <strong>accuracy</strong> and the floor,
-then runs the clip and writes a key a frame, so it plays and scrubs at once and can be touched up;
-simulate again after a change (undo takes it back). Node &gt; <strong>Physics</strong> sets roles for several parts at once.
-## Keys</p>
+  with the speed it had: a door pushed open by hand and let go, a flap flicked.</p>
+<p><strong>Simulate</strong> (in the panel, or in a part's Properties) runs the clip and writes a key a frame, so it plays and scrubs at once and can be touched up;
+simulate again after a change (undo takes it back). Node &gt; <strong>Physics</strong> sets roles for several parts at once.</p>
 <hr /></section>
 </section>
 <section class="chapter" id="ch7"><h2>8. Checking and making</h2><section class="sec" id="stats-and-checks"><h3>Stats and checks</h3><p>The <strong>Σ</strong> icon in the 3D view opens the <strong>stats</strong> panel. It scrolls, and
@@ -5606,6 +5640,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#bridging-under-parts-apart-joined-by-one-smooth-piece">Bridge as the mode</a></li>
 <li><a href="#the-bridge-node">Bridge node</a></li>
 <li><a href="#bridging-under-parts-apart-joined-by-one-smooth-piece">Bridging under =</a></li>
+<li><a href="#lights">Brightness</a></li>
 <li><a href="#skeletons">Build</a></li>
 <li><a href="#building-it-from-struts">Build as struts</a></li>
 <li><a href="#building-it-from-struts">Building it from struts</a></li>
@@ -5686,6 +5721,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#direct-editing-push-and-pull-the-model-itself">Drag a side face</a></li>
 <li><a href="#direct-editing-push-and-pull-the-model-itself">Drag an edge</a></li>
 <li><a href="#direct-editing-push-and-pull-the-model-itself">Drag an end cap</a></li>
+<li><a href="#lights">Drag the icon</a></li>
 <li><a href="#guides-measuring-to-another-object">Dragging</a></li>
 <li><a href="#drawing">Drawing</a> <a class="more" href="#exporting">2</a></li>
 <li><a href="#drawing-a-spine-or-a-profile">Drawing a spine or a profile</a></li>
@@ -5825,6 +5861,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#lenses-for-glasses-a-study-tool">Lens shape</a></li>
 <li><a href="#lenses-for-glasses-a-study-tool">Lenses for glasses</a></li>
 <li><a href="#parameters">Levels</a></li>
+<li><a href="#lights">Light objects</a></li>
 <li><a href="#lights">Lights</a></li>
 <li><a href="#limits">Limits</a></li>
 <li><a href="#more-tools-for-building-and-posing">Limits as numbers</a></li>
@@ -5914,7 +5951,6 @@ repeat under still goes through the pieces as before.</p>
 <h4 id="idx-P">P</h4><ul>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Page</a></li>
 <li><a href="#reliefs-a-picture-or-a-height-map-raises-a-face">Paint a relief</a></li>
-<li><a href="#lights">Panorama</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Paper / card</a></li>
 <li><a href="#guides-measuring-to-another-object">Parallel to</a></li>
 <li><a href="#parameters">Parameters</a></li>
@@ -5925,7 +5961,8 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#when-something-is-taking-too-long">Pause</a></li>
 <li><a href="#materials-and-textures">PBR set</a></li>
 <li><a href="#tool-tray">Photo</a></li>
-<li><a href="#rigid-bodies-physics">Physics</a> <a class="more" href="#stats-and-checks">2</a></li>
+<li><a href="#stats-and-checks">Physics</a></li>
+<li><a href="#rigid-bodies-physics">Physics panel</a></li>
 <li><a href="#parameters">Pick instead of typing</a></li>
 <li><a href="#exporting">Picture of the view</a></li>
 <li><a href="#exporting">Pictures and movies</a></li>
@@ -6033,13 +6070,13 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Section on screen</a></li>
 <li><a href="#skeletons">Section&#x27;s limits</a></li>
 <li><a href="#animation">See the physics</a></li>
+<li><a href="#lights">Seen in the render</a></li>
 <li><a href="#placing-objects-exactly">Segments</a></li>
 <li><a href="#a-fillet-that-changes-along-the-seam">Select a combine</a></li>
 <li><a href="#exporting">Separate bodies</a></li>
 <li><a href="#made-to-be-driven-by-a-program-not-only-by-a-person">Set</a></li>
 <li><a href="#speed-and-quality-settings">Settings &gt; Geometry kernel</a></li>
 <li><a href="#the-3d-view-s-own-controls">Settings in the view</a></li>
-<li><a href="#lights">Shadows and depth</a></li>
 <li><a href="#parts-catalogue">Shafts and bearings</a></li>
 <li><a href="#lip-sync">Shake</a></li>
 <li><a href="#rigid-bodies-physics">Shape</a></li>
@@ -6049,7 +6086,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#the-eggshell-mould">Show</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Show the cage</a></li>
 <li><a href="#animation-helpers">Silhouette</a></li>
-<li><a href="#stats-and-checks">Simulate</a></li>
+<li><a href="#rigid-bodies-physics">Simulate</a> <a class="more" href="#stats-and-checks">2</a></li>
 <li><a href="#skeletons">Skeleton icon</a></li>
 <li><a href="#skeletons">Skeletons</a></li>
 <li><a href="#the-skeleton-s-node">Skeleton&#x27;s node</a></li>
@@ -6110,6 +6147,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#stats-and-checks">Takes a push of</a></li>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Tangent to the balls</a></li>
 <li><a href="#drawing-on-the-surface">Tapered stroke ends</a></li>
+<li><a href="#lights">Temperature</a></li>
 <li><a href="#the-terms-updates-and-what-this-is-for">Terms, updates, and what this is for</a></li>
 <li><a href="#text-on-a-part">Text on a part</a></li>
 <li><a href="#the-eggshell-mould">Thickness</a></li>
@@ -6131,6 +6169,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#twist-and-roll">Twist and roll</a> <a class="more" href="#the-3d-view-s-own-controls">2</a></li>
 <li><a href="#keep-only-what-s-inside">Two / together</a></li>
 <li><a href="#placing-objects-exactly">Two different distances</a></li>
+<li><a href="#lights">Type</a></li>
 <li><a href="#direct-editing-push-and-pull-the-model-itself">Type a number</a></li>
 <li><a href="#the-lattice-node">Types</a> <a class="more" href="#parameters">2</a></li>
 </ul>
