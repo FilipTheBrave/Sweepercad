@@ -29,7 +29,7 @@
     </script>
 
     <script type="application/ld+json">
-    {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. No account, no licence key, no trial. It runs on your own computer and sends nothing anywhere. If it earns its keep for you, there is a Ko-fi button at the bottom; that is all."}}, {"@type": "Question", "name": "Is it open source?", "acceptedAnswer": {"@type": "Answer", "text": "Not at the moment. The downloads are on GitHub; the source is not. Project files are plain JSON, the library is CC0, and everything exports to standard formats, so nothing locks you in."}}, {"@type": "Question", "name": "How is this different from FreeCAD, Blender, OpenSCAD, Plasticity…?", "acceptedAnswer": {"@type": "Answer", "text": "Those are sketch-and-feature, mesh, code-first or direct modellers. Here every shape is a profile swept along a spine with a scale graph — one primitive that covers extrusions, revolves, lofts and sweeps — shapes meet in binary combine nodes, and a fillet belongs to the node that made the seam. Every curve stays editable; there is no history to replay."}}, {"@type": "Question", "name": "What’s next?", "acceptedAnswer": {"@type": "Answer", "text": "Direct editing is in: grab a face or an edge in the 3D view and push, pull, turn, bend or round it, shape a face with a net of points on it, or bend a whole object in a cage of points, with every move kept as part of the model. The main settings of every kind of object now stand as icons right in the 3D view, and a flat face can be pushed and pulled into a new part. What comes next is decided by what people make with it: send a file through the contact form."}}, {"@type": "Question", "name": "Was it written with AI?", "acceptedAnswer": {"@type": "Answer", "text": "Most of the code, yes — with every feature directed, tested by hand and on real parts, and corrected by a person. The design is human; the typing was largely not."}}, {"@type": "Question", "name": "Can I bring in my own files — and work with them?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as real parts, not just as something to look at. STEP, IGES and BREP come in as exact CAD parts: move them, scale them, add to them, cut with them, fillet the seams. A closed STL or OBJ becomes a solid that booleans like anything else, or can be read as a subdivision cage and turned into a smooth CAD surface that goes out again as STEP - a dense mesh is simplified on the way, to many times fewer CAD patches than it has faces, more of them where its detail is. Or trace it by hand: the mesh becomes a reference you draw a clean part on (points, rings round a limb at a click, strips, a relax brush, an eraser), starting empty or from an automatic cage. Converting a mesh into editable sweeps works on hard-surface parts (blocks, tubes, turned and branching shapes); soft, sculpted shapes don't convert well yet - read those as a smooth CAD surface instead. SVG drawings load straight into the profile and spine graphs."}}, {"@type": "Question", "name": "What does it export?", "acceptedAnswer": {"@type": "Answer", "text": "STEP, IGES and BREP (exact, for other CAD), STL and 3MF (for printing, 3MF with colour), OBJ (triangles or quad patches), PLY and GLB with vertex colours, and any curve as SVG or DXF. Flat patterns from the unfold tool go out as SVG, DXF and PDF at true size."}}, {"@type": "Question", "name": "macOS says it can’t open it / Windows warns.", "acceptedAnswer": {"@type": "Answer", "text": "The builds are not signed yet. Mac: right-click → Open (macOS 15: System Settings → Privacy & Security → Open Anyway). Windows: More info → Run anyway. The install notes under the download buttons walk through it."}}, {"@type": "Question", "name": "It crashed, a fillet failed, a boolean came out wrong.", "acceptedAnswer": {"@type": "Answer", "text": "It is still young and it has limits. Send the .swcad (or a STEP) through the contact form below with a line about what you expected — a broken file is the most useful feedback there is."}}, {"@type": "Question", "name": "Can I use what I make commercially?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Whatever you make is yours. Library parts are CC0 unless their maker says otherwise."}}]}
+    {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. No account, no licence key, no trial. It runs on your own computer and sends nothing anywhere. If it earns its keep for you, there is a Ko-fi button at the bottom; that is all."}}, {"@type": "Question", "name": "Is it open source?", "acceptedAnswer": {"@type": "Answer", "text": "Not at the moment. The downloads are on GitHub; the source is not. Project files are plain JSON, the library is CC0, and everything exports to standard formats, so nothing locks you in."}}, {"@type": "Question", "name": "How is this different from FreeCAD, Blender, OpenSCAD, Plasticity…?", "acceptedAnswer": {"@type": "Answer", "text": "Those are sketch-and-feature, mesh, code-first or direct modellers. Here every shape is a profile swept along a spine with a scale graph — one primitive that covers extrusions, revolves, lofts and sweeps — shapes meet in binary combine nodes, and a fillet belongs to the node that made the seam. Every curve stays editable; there is no history to replay."}}, {"@type": "Question", "name": "What’s next?", "acceptedAnswer": {"@type": "Answer", "text": "Direct editing is in: grab a face or an edge in the 3D view and push, pull, turn, bend or round it, shape a face with a net of points on it, or bend a whole object in a cage of points, with every move kept as part of the model. The main settings of every kind of object now stand as icons right in the 3D view, and a flat face can be pushed and pulled into a new part. What comes next is decided by what people make with it: send a file through the contact form."}}, {"@type": "Question", "name": "Was it written with AI?", "acceptedAnswer": {"@type": "Answer", "text": "Most of the code, yes — with every feature directed, tested by hand and on real parts, and corrected by a person. The design is human; the typing was largely not."}}, {"@type": "Question", "name": "Can I bring in my own files — and work with them?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as real parts, not just as something to look at. STEP, IGES and BREP come in as exact CAD parts: move them, scale them, add to them, cut with them, fillet the seams. A closed STL or OBJ becomes a solid that booleans like anything else, or can be read as a subdivision cage and turned into a smooth CAD surface that goes out again as STEP - a dense mesh is simplified on the way, to many times fewer CAD patches than it has faces, more of them where its detail is. Or trace it by hand: the mesh becomes a reference you draw a clean part on (points, rings round a limb at a click, strips, a relax brush, an eraser), starting empty or from an automatic cage. Converting a mesh into editable sweeps works on hard-surface parts (blocks, tubes, turned and branching shapes); soft, sculpted shapes don't convert well yet - read those as a smooth CAD surface instead. SVG drawings load straight into the profile and spine graphs."}}, {"@type": "Question", "name": "What does it export?", "acceptedAnswer": {"@type": "Answer", "text": "STEP, IGES and BREP (exact, for other CAD), STL and 3MF (for printing, 3MF with colour), OBJ (triangles or quad patches), PLY and GLB with vertex colours, and any curve as SVG or DXF. Flat patterns from the unfold tool go out as SVG, DXF and PDF at true size."}}, {"@type": "Question", "name": "macOS says it can’t open it / Windows warns.", "acceptedAnswer": {"@type": "Answer", "text": "The builds are not signed yet. Mac: open Terminal and run sudo xattr -dr com.apple.quarantine /Applications/SweeperCAD.app, then open SweeperCAD again (the install notes walk through it). Windows: More info → Run anyway."}}, {"@type": "Question", "name": "It crashed, a fillet failed, a boolean came out wrong.", "acceptedAnswer": {"@type": "Answer", "text": "It is still young and it has limits. Send the .swcad (or a STEP) through the contact form below with a line about what you expected — a broken file is the most useful feedback there is."}}, {"@type": "Question", "name": "Can I use what I make commercially?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Whatever you make is yours. Library parts are CC0 unless their maker says otherwise."}}]}
     </script>
 
     <style>
@@ -171,6 +171,12 @@
         .firstopen li { margin: 4px 0; }
         .firstopen .why { margin: 0; font-size: 15px; }
         .firstopen .small { font-size: 14px; margin: 10px 0 0; }
+        .firstopen .cmd { display: flex; align-items: center; gap: 8px; margin: 8px 0 4px; }
+        .firstopen .cmd code { flex: 1; display: block; padding: 10px 12px; background: #1d2430; color: #e8edf5;
+            border-radius: 6px; font: 14px/1.4 Menlo, Consolas, monospace; overflow-x: auto; white-space: nowrap; }
+        .firstopen .cmd button { padding: 9px 14px; border: 1px solid #2a6fd6; background: #2a6fd6; color: #fff;
+            border-radius: 6px; font-size: 14px; cursor: pointer; }
+        .firstopen .alt { margin-top: 14px; padding-top: 10px; border-top: 1px solid #eee; }
         .ai { margin-top: 48px; }
         .ai ol { padding-left: 22px; color: #444; line-height: 1.6; }
         .ai li { margin: 6px 0; }
@@ -246,18 +252,27 @@
     <div class="firstopen" id="first-open">
         <h3>Opening it the first time</h3>
         <p class="why">Your computer will warn you the first time, because SweeperCAD is made by one person and not
-            registered with Apple or Microsoft. That is normal. You only do this once.</p>
+            registered with Apple or Microsoft. That is normal &mdash; it takes a minute, once for each version you install.</p>
 
         <h4>Mac</h4>
         <ol>
             <li>Open the downloaded <b>.dmg</b> and drag <b>SweeperCAD</b> into <b>Applications</b>.</li>
-            <li>Double-click SweeperCAD in Applications. macOS says it can&rsquo;t check it &mdash; click <b>Done</b> (or <b>OK</b>).</li>
-            <li>Open <b>System Settings &rarr; Privacy &amp; Security</b> and scroll down to <b>Security</b>.
-                Next to &ldquo;SweeperCAD was blocked&rdquo;, click <b>Open Anyway</b>.</li>
-            <li>Confirm with your password (or Touch ID), then click <b>Open Anyway</b> once more. Done.</li>
+            <li>Open <b>Terminal</b>: press <b>&#8984; Space</b>, type <b>Terminal</b> and press <b>Return</b>.</li>
+            <li>Copy this line, paste it into Terminal and press <b>Return</b>:
+                <div class="cmd"><code id="unblock-cmd">sudo xattr -dr com.apple.quarantine /Applications/SweeperCAD.app</code>
+                <button type="button" onclick="navigator.clipboard.writeText(document.getElementById('unblock-cmd').textContent);this.textContent='Copied';setTimeout(()=&gt;this.textContent='Copy',2000)">Copy</button></div></li>
+            <li>Type your Mac&rsquo;s password and press <b>Return</b>. Nothing shows while you type &mdash; that is normal.</li>
+            <li>Open SweeperCAD from Applications. Done. Do this again after installing a new version.</li>
         </ol>
-        <p class="small">On macOS 14 or older it is quicker: <b>right-click</b> (or Control-click) SweeperCAD in Applications,
-            choose <b>Open</b>, then <b>Open</b> again.</p>
+        <p class="small">What the line does: it removes the &ldquo;downloaded from the internet&rdquo; mark from SweeperCAD,
+            which is what makes macOS block an app that isn&rsquo;t registered with Apple. It changes nothing else.</p>
+        <div class="alt">
+        <p class="small"><b>Without Terminal:</b> double-click SweeperCAD and click <b>Done</b> on the warning. Then, straight away,
+            open <b>System Settings &rarr; Privacy &amp; Security</b> and scroll down to <b>Security</b>: if there is a line
+            &ldquo;SweeperCAD was blocked&rdquo;, click <b>Open Anyway</b> and confirm with your password. That button only
+            shows for a while after macOS blocked the app, and not on every macOS version &mdash; if you don&rsquo;t see it,
+            use the Terminal line above.</p>
+        </div>
 
         <h4>Windows</h4>
         <ol>
@@ -751,9 +766,10 @@
         <b>SVG</b> or <b>DXF</b>. Flat patterns from the unfold tool go out as SVG, DXF and PDF at true size.</p>
 
         <h4>macOS says it can&rsquo;t open it / Windows warns.</h4>
-        <p>The builds are not signed yet. Mac: right-click &rarr; Open (macOS 15: System Settings &rarr; Privacy &amp;
-        Security &rarr; Open Anyway). Windows: More info &rarr; Run anyway. The install notes under the download
-        buttons walk through it.</p>
+        <p>The builds are not signed yet. Mac: open Terminal and run
+        <code>sudo xattr -dr com.apple.quarantine /Applications/SweeperCAD.app</code>, then open SweeperCAD again
+        (the <a href="#first-open">install notes</a> walk through it, with a Copy button). Windows: More info &rarr;
+        Run anyway.</p>
 
         <h4>It crashed, a fillet failed, a boolean came out wrong.</h4>
         <p>It is still young and it has limits. Send the .swcad (or a STEP) through the contact form below with a
