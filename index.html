@@ -398,7 +398,7 @@
                 you connected, or a ComfyUI workflow on your own computer &mdash; the shapes and motion stay yours.</li>
             <li><b>Rigid bodies:</b> parts that fall, collide, bounce and get pushed &mdash; dynamic, static or moved
                 by your own keys, with their own weight, friction, elasticity and damping; hinges and sliders keep
-                working, with springs and motors &mdash; all in one Physics panel, baked into keys you can still change.</li>
+                working, with springs and motors &mdash; all in one Physics panel, baked into keys you can still change. And <a href="#simulate">soft bodies, cloth, particles, liquids and water</a>.</li>
             <li><b>Quick auto-rig and retargeting:</b> one click guesses a humanoid skeleton from your model; captures
                 from your webcams and BVH files from mocap libraries go onto it - any rest pose, twist included,
                 with mappings you can save and reuse.</li>
@@ -463,6 +463,33 @@
                 other computers on your network helping.</li>
         </ul>
         <p style="font-size:14px;color:#666;clear:both"><a href="manual.html#rendering">Rendering, in the manual</a> &middot; <a href="manual.html#lights">Lights</a> &middot; <a href="manual.html#materials-and-textures">Materials</a>.</p>
+    </section>
+
+    <section class="ai anim" id="simulate">
+        <h2>Simulate it</h2>
+        <p>Parts that fall, squash, drape, pour and splash &mdash; worked out a frame at a time, so they play and
+            scrub with the clip, and render for real.</p>
+        <p><img src="sweepercad-sim-water.jpg" alt="Water poured into a glass, ray traced" style="max-width:24%;border-radius:6px" loading="lazy">
+            <img src="sweepercad-sim-sea.jpg" alt="A pond with waves under a sunset sky" style="max-width:24%;border-radius:6px" loading="lazy">
+            <img src="sweepercad-sim-cloth.jpg" alt="A soft jelly and a cloth draped over a table" style="max-width:24%;border-radius:6px" loading="lazy">
+            <img src="sweepercad-sim-hair.jpg" alt="Long hair, fur and velvet" style="max-width:24%;border-radius:6px" loading="lazy"></p>
+        <ul style="padding-left:22px;color:#444;line-height:1.6">
+            <li><b>Soft bodies:</b> a jelly, a rubber ball, a balloon, flesh or foam &mdash; it squashes, wobbles and
+                comes back. Any part can be soft, CAD included, and it stays a solid.</li>
+            <li><b>Cloth:</b> cotton, silk, denim or Lycra &mdash; it drapes over parts and the floor; paint where it is
+                held, and it follows the bones it is weighted to.</li>
+            <li><b>Weights:</b> points shared between bones, so a bend is smooth all round &mdash; worked out for you,
+                or painted on the part.</li>
+            <li><b>Hair, fur and fuzz:</b> real strands grown over a part in renders &mdash; paint where they grow, comb
+                them; velvet, felt, peach skin and moss.</li>
+            <li><b>Particles:</b> out of any part &mdash; rate, speed, spread, gravity, wind and turbulence; they bounce
+                off everything; force fields attract, whirl or blow them. Rendered as beads, sparks, drops or puffs.</li>
+            <li><b>Liquids:</b> fill a part with water, honey, milk or oil, or pour it like a tap &mdash; it splashes and
+                finds its level, and a cup holds it.</li>
+            <li><b>Water surfaces:</b> a pond, a pool or the sea &mdash; waves that run on their own, and ripples from
+                whatever crosses it: a boat, a drop, rain.</li>
+        </ul>
+        <p style="font-size:14px;color:#666;clear:both"><a href="manual.html#rigid-bodies-physics">Physics, in the manual</a> &middot; <a href="manual.html#particles">Particles</a> &middot; <a href="manual.html#liquids">Liquids</a> &middot; <a href="manual.html#water-surfaces-waves-and-ripples">Water surfaces</a> &middot; <a href="#videos">the video, part 39</a>.</p>
     </section>
 
     <section class="ai anim" id="grow">
@@ -751,6 +778,11 @@
             <source src="sweepercad-physics.mp4" type="video/mp4">
         </video>
         <p class="note">Part 38, physics: one icon in the animation group opens one panel - the world's gravity, every part's role (falls and collides, or stays put), its elasticity and friction, every joint's spring, friction and motor. Simulate writes a key a frame, so it plays, scrubs and can be touched up; then the same on the Moon.</p>
+
+        <video controls playsinline preload="metadata" poster="sweepercad-physics2.jpg">
+            <source src="sweepercad-physics2.mp4" type="video/mp4">
+        </video>
+        <p class="note">Part 39, particles, liquids and water: a block filled with water falls into a glass, splashes and finds its level; particles out of a nozzle bounce off a table and pile up; a pond whose waves run on their own, and a boat leaving ripples. Then ray traced: hair, fur and velvet, a jelly and draped cloth, sparks, water in glass, the sea, rain.</p>
 
         <video controls playsinline preload="metadata" poster="sweepercad-part10.jpg">
             <source src="sweepercad-part10.mp4" type="video/mp4">
