@@ -1773,6 +1773,15 @@ what the mouse does - a mode stays on until you pick another:</p>
 </ul>
 <p>A press on a face's body, or beside the part, turns the view as always -
 only points, edges and grips take the mouse.</p>
+<h4 id="shrink-to-fit-stretch-clothes-a-suit">Shrink to fit - stretch clothes, a suit</h4>
+<p>With a SubD cage drawn loosely round other parts - a tube round an arm, a sack round a body - press <strong>⊙ shrink
+to fit</strong> among the cage's tools: the cage shrinks like stretch fabric, pulling tight, sliding over what is inside
+and stopping just off it. Watch it, and press ⊙ again to stop: what it is then is kept (one undo takes it back).
+It keeps symmetry when that is on, and stops by itself where its surface would pass through itself. It remembers
+how stretched it is at each point, so a <strong>Lycra</strong> material goes paler where it is pulled tightest.</p>
+<p><strong>Node &gt; Suit from the skeleton</strong> makes the loose start for a character: a one-piece round the body's bones, each
+as thick as the body round it and a little more, narrowing to the neck, wrists and ankles (head, hands and feet
+left out), in Lycra. Then shrink it to fit.</p>
 <h4 id="subd-over-a-part-tracing-a-scan-or-another-model">SubD over a part - tracing a scan or another model</h4>
 <p>The second SubD icon (<strong><img class="ic" src="icons/add_subd_over.png" alt="⊕"></strong>, beside the first) starts a SubD that is <em>drawn
 on</em> something: another part, a scan, a reference mesh. Importing an OBJ or STL offers it too - <strong>Trace by
@@ -2275,9 +2284,24 @@ length in mm - velvet (with its soft glow at the edges), felt, peach skin, moss,
 renders only. <strong>Hair</strong> grows real strands over the part in renders: how many (a head about 20 000 - 100 000), how
 long and how thick at the root (thinner to the tip), <strong>droop</strong> (how much they fall with their weight), <strong>curl</strong>,
 <strong>frizz</strong>, <strong>clumps</strong> (strands drawn together into locks - wet hair, dreadlocks, an animal's coat),
-<strong>lengths vary</strong> (from even, a crew cut, to ragged) and a colour - long hair, a beard, fur, a brush, grass. The
+<strong>lengths vary</strong> (from even, a crew cut, to ragged), <strong>curls</strong> (0: loose waves; a few mm: ringlets, coils, an afro
+- each turn about that wide, with <strong>curl</strong> turned up; with clumps they curl together into ringlets), <strong>shine</strong> (dull
+and dry to glossy), <strong>strays</strong> (flyaways breaking out of the shape), <strong>moves</strong> (with <strong>stiff</strong> and <strong>wind</strong>: worked out when you <strong>Simulate</strong> - the hair lags
+behind as the part moves, a turning head or a running body, swings past and settles, and the scene's wind fields
+blow it; it follows a part that is keyed or rides on a bone) and a colour - long hair, a beard, fur, a brush, grass. The
 view shows a sample of the strands (a few thousand) as thin lines, so you see its length, droop, clumps and combing
-as you set them; a render grows them all. Right-click the part's node: <strong>Hair &gt; Paint where it
+as you set them; a render grows them all. In a render each strand is a thin round tube - fine and soft -
+or, chosen in the hair row, a <strong>flat strand</strong> facing the camera (crisper glints, lighter on memory; very dense
+hair is drawn flat anyway), lets some light through (lit from behind, the edges glow), and
+is a touch lighter or darker than its neighbours, darker toward the root - the depth real hair has. Its colour can
+also come in <strong>patches</strong> (the material's colour and three hues beside it - a pastel pompom) or <strong>from the surface</strong>
+(the paint under each strand); <strong>tips</strong> lightens the ends, <strong>tip colour</strong> turns the strands toward another colour
+along their length (dark roots, dip-dyed ends), and <strong>underfur</strong> adds a short, dense coat under the long hair in
+its own colour. <strong>Shine colour</strong> gives the highlights a colour of their own, as a metal's (blue-black hair with
+blue shine). <strong>Focus</strong> and <strong>detail</strong> shape the shine in the finished picture, on the hair only: focus gathers it
+into one condensed band over the locks, detail sets how strongly the single strands show through it - crisp hair,
+smooth shine, and no sparkly specks. Hair lies on the other parts it reaches - long hair falls over the shoulders
+and a collar instead of through them. Right-click the part's node: <strong>Hair &gt; Paint where it
 grows...</strong> - the brush shows where it grows (red thick, blue none): <strong>add</strong> where it grows (with its strength, how
 thick), <strong>take away</strong> where it shouldn't (a parting, the face), and <strong>comb</strong>: drag along the surface and the hair
 lies down that way - a parting, a side sweep, a cowlick; <strong>longer</strong> and <strong>shorter</strong> paint its length (short sides,
@@ -2286,9 +2310,15 @@ the painting. <strong>Halo</strong> puts a glow in the air round the part, in it
 brightest at its surface and fading outward (half as bright at about its
 <strong>mm</strong>) - give it a glow too; <strong>core</strong> makes the part itself white-hot, its
 colour left to the halo: a lightsaber, neon, a magic orb, glowing runes
-(renders only; the camera's glow adds the bloom). Ready-made:
+(renders only; the camera's glow adds the bloom). <strong>Force field</strong> turns the part into a see-through shell in
+its colour, glowing toward its rim, with clouds swirling over it and glitter (<strong>clouds</strong>: how big they are); give
+it the <strong>static</strong> physics role and <strong>Simulate</strong>, and a ring of light runs out over it from wherever something hits
+it. <strong>Pores</strong> press round pores of three sizes into the surface over soft bulges, darker inside (<strong>size</strong>: how far
+apart the biggest are) - foam, sponge, pumice. <strong>Paler stretched</strong> lightens a stretch fabric where it is pulled
+tightest, after <strong>shrink to fit</strong> (see SubD). Ready-made:
 gold, silver, copper, chrome, frosted and coloured glass, water, diamond,
-wax, jade, skin, car paint, lamp, smoke, cloud, steam, fire, velvet, peach skin, moss, felt, lightsaber, neon,
+wax, jade, skin, car paint, lamp, smoke, cloud, steam, fire, velvet, peach skin, moss, felt, Lycra, foam, sponge,
+pumice, force field, lightsaber, neon,
 magic orb, snow, sand, mud and clay. Wood, marble, the patterns and the
 other textures render as the same pattern at the same size; brushed metal
 gets its long highlight along the strokes. A picture of your own renders as
@@ -4761,7 +4791,7 @@ dream sand, sparks, beads, puffs) and <strong>colour</strong>. The parts hide wh
 are grains. It shows straight away as you scrub - nothing to simulate.</p>
 <hr /></section><section class="sec" id="grow-on-it-crystals-grass-frost-a-vine"><h3>Grow on it - crystals, grass, frost, a vine</h3><p>Select a part and <strong>Grow on it…</strong>: <strong>crystals</strong> (clusters of six-sided
 prisms with pointed tips sprouting from it - amethyst, quartz, ice spikes),
-<strong>grass</strong> (blades rising from its upward faces, curving, swaying), <strong>foam</strong> (suds - a heap of bubbles of mixed sizes pressed into each other, swelling into place: a bubble bath, a beer's head),
+<strong>grass</strong> (blades rising from its upward faces, curving, swaying), <strong>foam</strong> (suds - one creamy foam with fine pores, clear bubbles from pinpricks to big ones sitting on it, swelling into place: a bubble bath, a beer's head),
 <strong>frost</strong> (feathery ice branching across it) or <strong>a vine</strong> (its own
 settings, above). <strong>how dense</strong>, <strong>size</strong>, <strong>varies</strong>, <strong>starts at</strong>, <strong>each
 grows in</strong>, <strong>starting over</strong> (they start one after another), <strong>sways</strong>
@@ -6635,6 +6665,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#particles">Shockwave</a></li>
 <li><a href="#the-eggshell-mould">Show</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Show the cage</a></li>
+<li><a href="#subd-box-modelling-that-stays-exact-cad">Shrink to fit</a></li>
 <li><a href="#animation-helpers">Silhouette</a></li>
 <li><a href="#rigid-bodies-physics">Simulate</a> <a class="more" href="#particles">2</a> <a class="more" href="#liquids">3</a> <a class="more" href="#stats-and-checks">4</a></li>
 <li><a href="#skeletons">Skeleton icon</a></li>
