@@ -1665,14 +1665,14 @@
   {
    "date": "2026-12-02",
    "counts": {
-    "linux": 14888,
-    "mac-apple-silicon": 23666,
-    "mac-intel": 16002,
-    "windows": 15537
+    "linux": 14997,
+    "mac-apple-silicon": 23806,
+    "mac-intel": 16109,
+    "windows": 15646
    }
   }
  ],
- "updated": "2026-12-02T12:44Z",
+ "updated": "2026-12-02T17:03Z",
  "extra": {
   "github": {
    "stars": 0,
@@ -1695,7 +1695,7 @@
   },
   "changes": {
    "week": 289,
-   "month": 909,
+   "month": 908,
    "daily": [
     {
      "date": "2026-11-03",
@@ -1820,11 +1820,11 @@
    ]
   },
   "goat": {
-   "updated": "2026-12-01T10:14Z",
+   "updated": "2026-12-02T17:02Z",
    "countries": [
     {
      "name": "Belgium",
-     "count": 886
+     "count": 931
     },
     {
      "name": "United States",
@@ -1837,6 +1837,10 @@
     {
      "name": "Austria",
      "count": 38
+    },
+    {
+     "name": "Italy",
+     "count": 30
     },
     {
      "name": "New Zealand",
@@ -1859,10 +1863,6 @@
      "count": 17
     },
     {
-     "name": "Italy",
-     "count": 14
-    },
-    {
      "name": "Thailand",
      "count": 7
     },
@@ -1874,11 +1874,11 @@
    "browsers": [
     {
      "name": "Safari",
-     "count": 925
+     "count": 963
     },
     {
      "name": "Firefox",
-     "count": 223
+     "count": 246
     },
     {
      "name": "Chrome",
@@ -1888,15 +1888,15 @@
    "systems": [
     {
      "name": "iOS",
-     "count": 681
+     "count": 719
     },
     {
      "name": "macOS",
-     "count": 511
+     "count": 518
     },
     {
      "name": "Windows",
-     "count": 46
+     "count": 62
     },
     {
      "name": "Android",
@@ -1910,7 +1910,7 @@
    "screens": [
     {
      "name": "phone",
-     "count": 721
+     "count": 759
     },
     {
      "name": "tablet",
@@ -1918,14 +1918,14 @@
     },
     {
      "name": "desktop",
-     "count": 462
+     "count": 485
     },
     {
      "name": "large desktop",
      "count": 105
     }
    ],
-   "total": 1304,
+   "total": 1365,
    "daily": [
     {
      "date": "2026-10-13",
@@ -2125,10 +2125,14 @@
     },
     {
      "date": "2026-12-01",
-     "count": 14
+     "count": 39
     },
     {
      "date": "2026-12-02",
+     "count": 36
+    },
+    {
+     "date": "2026-12-03",
      "count": 0
     }
    ],
@@ -2479,6 +2483,11 @@
    },
    {
     "date": "2026-11-30",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "date": "2026-12-01",
     "count": 0,
     "uniques": 0
    }
