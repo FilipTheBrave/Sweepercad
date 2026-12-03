@@ -126,12 +126,12 @@ figcaption { font-size: 13.5px; color: #777; margin-top: 8px; line-height: 1.5; 
 <div class="cover">
   <h1>SweeperCAD</h1>
   <div class="sub">User manual</div>
-  <div class="ver">version 0.12.0 &middot; sweepercad.com</div>
+  <div class="ver">version 0.12.1 &middot; sweepercad.com</div>
 </div>
 <div class="onscreen">
   <h1>User manual</h1>
   <p class="lead">Everything SweeperCAD does, in one page - the same text as the app's own help (the <b>?</b> in the 3D view),
-  with pictures. For version 0.12.0. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
+  with pictures. For version 0.12.1. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
   <p class="none" id="none">Nothing in the manual matches that.</p>
 </div>
 <details class="mtoc"></details>
@@ -4082,7 +4082,7 @@ the <strong>webcam</strong> (five seconds recorded here) or a <strong>landmarks 
 tool). The body's points are found in every frame, smoothed, and each bone is turned to point the
 way the person's limb points - matched by its name (thigh, shin, upper arm, forearm, foot, spine,
 neck... with -L / -R) or else by where it sits; the hips' movement moves the root. Any proportions.
-Video and webcam need the mediapipe package; a landmarks file and a <strong>BVH file</strong> work without it.</p>
+Video and webcam use the camera tracker, which comes with the downloads for Windows, Linux and Apple Silicon Macs on macOS 15.5 or newer (from source: the mediapipe package); a landmarks file and a <strong>BVH file</strong> work without it.</p>
 <p><strong>Webcams.</strong> <strong>Webcam</strong> opens the recorder: every webcam found, live and side by side (the body's
 points drawn on them), a countdown, <strong>Record</strong> and <strong>Stop</strong> (or the longest time), and the cameras
 ticked record the same moments. The takes are kept as videos beside the project. The recorder also
@@ -5172,8 +5172,9 @@ mean.</p>
 <li><strong>file</strong> - the CSV an iPhone face-capture app records (Live Link Face), or
   a JSON <code>{"fps": 30, "frames": [{"jawOpen": 0.4, ...}, ...]}</code>.</li>
 </ul>
-<p>Video and webcam use the optional <code>mediapipe</code> package and a small face model
-(about 4 MB) fetched once, with your consent. The clip becomes as long as the
+<p>Video, webcam and live use the camera tracker, which comes with the downloads
+for Windows, Linux and Apple Silicon Macs on macOS 15.5 or newer (not the Intel Mac one). Run from
+source, they need the <code>mediapipe</code> package and a small face model fetched once. The clip becomes as long as the
 take; the scores are smoothed and thinned to the keys that matter, so they
 can be touched up with the sliders.</p>
 <p><strong>Live.</strong> Tick <strong>live</strong> and your face drives the part from the webcam as you
