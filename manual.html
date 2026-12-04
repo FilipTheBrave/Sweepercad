@@ -126,12 +126,12 @@ figcaption { font-size: 13.5px; color: #777; margin-top: 8px; line-height: 1.5; 
 <div class="cover">
   <h1>SweeperCAD</h1>
   <div class="sub">User manual</div>
-  <div class="ver">version 0.12.3 &middot; sweepercad.com</div>
+  <div class="ver">version 0.12.4 &middot; sweepercad.com</div>
 </div>
 <div class="onscreen">
   <h1>User manual</h1>
   <p class="lead">Everything SweeperCAD does, in one page - the same text as the app's own help (the <b>?</b> in the 3D view),
-  with pictures. For version 0.12.3. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
+  with pictures. For version 0.12.4. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
   <p class="none" id="none">Nothing in the manual matches that.</p>
 </div>
 <details class="mtoc"></details>
@@ -3463,10 +3463,11 @@ no CAD booleans. The part stays on screen, see-through, to draw on. The
 <p>The wire thickness is the lattice's <strong>wall / strut</strong>. Select the drawing
 and click ✎ (or <strong>draw</strong> in its panel) to add to it later.</p>
 <hr /></section>
-<section class="sec" id="the-border-where-two-parts-meet"><h3>The border where two parts meet</h3><p>The extract group in the bottom-right row (◫ plane, ⌇ line, ⋒ border) has its own icon now; the reference switch moved to the display group. <strong>⋒ border</strong>: select the two parts that meet (Ctrl-click the second) and click it. The curves where their surfaces cross come out as <strong>spines</strong> — a thin round sweep on each, placed where the border is: swap the profile, or use the spine elsewhere.</p>
+<h3 id="the-border-where-two-parts-meet">The border where two parts meet</h3>
+<p>The extract group in the bottom-right row (◫ plane, ⌇ line, ⋒ border) has its own icon now; the reference switch moved to the display group. <strong>⋒ border</strong>: select the two parts that meet (Ctrl-click the second) and click it. The curves where their surfaces cross come out as thin round sweeps along them, placed where the border is: swap the profile to make it what you need.</p>
 <ul>
-<li>A border that lies in a plane (a pin through a slab, a ball through a plate) is <strong>one spine</strong>, closed when it closes.</li>
-<li>A border curved in 3D (two pipes crossing: a saddle) is cut where it leaves its plane into <strong>stacked planar spines</strong> meeting end to end — every piece an ordinary spine you can edit.</li>
+<li>Each border is <strong>one sweep along the border itself</strong>, in space: a pin through a slab gives a flat ring, two pipes crossing give a saddle-shaped ring. A border that closes is a closed loop.</li>
+<li>Its points stand in the 3D view to drag, as a drawn route's do (see Routes: drawing a route by hand). Swap its profile for a rim, a bead or a groove (make it negative).</li>
 </ul>
 <hr /></section><section class="sec" id="extracting-a-line-from-a-surface"><h3>Extracting a line from a surface</h3><p>The <strong>line</strong> button (bottom right, grouped with the references and the section) takes a curve off any
 surface - a reference scan or one of your own objects. Click two points
@@ -3618,6 +3619,65 @@ or remove a corner, pick the points again.</p>
 </ul>
 <p>If no route exists under the rules, it says so and keeps the last one;
 relax a rule or add a point to pass through.</p>
+<h4 id="drawing-a-route-by-hand">Drawing a route by hand</h4>
+<p>Click <strong>draw it</strong> in the route's bar (while picking a new route, or in
+the route panel) and <strong>drag over any part</strong>. A point is dropped every
+<strong>a point every</strong> millimetres along the stroke. Where the stroke runs over
+a part, the route lies on its surface, or <strong>off the surface</strong> by as much
+as you set (negative sinks it in). Past the part the stroke goes on <strong>in
+the air</strong>, in the plane facing you. End the stroke where you began and
+it becomes a <strong>closed loop</strong>. Draw as many as you like; <strong>Esc</strong> stops.</p>
+<p>A drawn route is a sweep along a <strong>curve in space</strong>: the smooth curve
+through its points, not a flat spine. Its profile, scale graph, twist and
+end profile still work as on any sweep, so it can taper to a point (a
+spike), be a flat ribbon, or cut in as a groove when it is negative.</p>
+<ul>
+<li><strong>Lie flat on the surface</strong>: the profile's top faces out of the nearest
+  surface all along the route. A ribbon lies flat on the part and a spike
+  stands straight up from it. Off, the profile turns as little as it can
+  along the curve.</li>
+<li><strong>Keep clear of the parts</strong>: the route is kept out of the parts by its
+  profile's reach and rises smoothly over them. Off, it may pass through
+  them.</li>
+<li><strong>Editing it</strong>: select it and its points show. <strong>Drag</strong> a point in any
+  direction (it moves in the plane facing you). <strong>Click a +</strong> for a point
+  there. <strong>Click a point</strong> to take it away, end the route there, or close
+  or open the loop. Points drawn on a part stay with that part when it
+  moves or is posed.</li>
+</ul>
+<h4 id="a-braid">A braid</h4>
+<p>Any sweep can be woven into a <strong>braid</strong>, as a coil winds it. The braid
+sits beside the coil wherever the coil is: under <strong>+</strong>, <strong>−</strong> and <strong>keep
+inside</strong> (in the view and the node editor) to add a new braided part; as
+<strong>coil</strong> and <strong>braid</strong> side by side in a sweep's bar to wind or weave the
+selected sweep; and in the left panel, the braid box under the coil box. A
+braided part gets a <strong>Braid</strong> bar of its own in the view, as a coil gets
+its Coil bar; each starts with its own switch to make it a plain sweep
+again, and the node editor marks it ⨳ as it marks a coil ≀. The
+sweep's profile becomes each strand, woven round its spine (a flat spine,
+or one freed into 3D), and the scale graph tapers them all.</p>
+<ul>
+<li><strong>plait</strong>: three strands, each passing over one and under the next in
+  turn, like a hair braid or a plaited loaf.</li>
+<li><strong>rope</strong>: 2 to 8 strands twisted round each other, like a cord or a
+  rope; <strong>twisted the other way</strong> turns it left-handed.</li>
+<li><strong>repeats</strong>: how many times the weave repeats along the spine.</li>
+<li><strong>width</strong> and <strong>depth</strong>: how far the strands swing apart and how far
+  they go over and under. <strong>auto</strong> takes them from the strand's size.</li>
+<li><strong>gathered</strong>: the strands drawn together at both ends, over this share
+  of the length, as a braid is tied. <strong>open</strong> leaves the ends loose.</li>
+<li>Presets: a hair braid, a loose plait, a three-strand rope, a cord.</li>
+</ul>
+<p>The strands stay separate solids in one part. Where they press together
+they overlap a little, as soft strands do; a slicer joins them when you
+print. A sweep is a coil or a braid, not both.</p>
+<h4 id="a-sweeps-spine-freed-into-3d">A sweep's spine freed into 3D</h4>
+<p>Any sweep can leave its flat spine: click <strong>free the spine into 3D</strong> in
+its bar. It asks first, because the spine graph no longer edits it
+afterwards (the profile, scale, twist and end profile graphs still do;
+undo brings the flat spine back). The sweep stays exactly as it was, and
+its spine's points now stand in the 3D view to drag anywhere, as a drawn
+route's do.</p>
 <hr /></section><section class="sec" id="drop-onto-the-floor"><h3>Drop onto the floor</h3><p><strong>↧</strong> at the end of the align row, after distribute (or right-click &gt; the
 part &gt; drop onto the floor…): each selected object falls from where it is,
 as it is held, onto the floor or the objects below it. When it touches, it
@@ -5841,9 +5901,24 @@ page or the SVG.</p>
 </li>
 </ul>
 <p><strong>add a support box</strong> puts an open box round the mould, 15 mm clear of it, wall 3 mm: stand the mould in it and fill round it with sand or plaster, so a heavy pour does not burst a thin shell. It is two plain objects (an outer box with an inner one cut out), so resize it like any object.</p>
-<hr /></section><section class="sec" id="lenses-for-glasses-a-study-tool"><h3>Lenses for glasses (a study tool)</h3><p><strong>For designing frames only.</strong> These are lens <em>shapes</em> for designing a frame around - never make lenses from them to look through. Real spectacle lenses are made by a lens lab, in optical material, and ordered by an optician.</p>
+<hr /></section><h3 id="lenses-for-glasses-a-study-tool">Lenses for glasses (a study tool)</h3>
+<p><strong>For designing frames only.</strong> These are lens <em>shapes</em> for designing a frame around - never make lenses from them to look through. Real spectacle lenses are made by a lens lab, in optical material, and ordered by an optician.</p>
 <p>The ⚭ icon in the make-it group opens the lens panel. Type the prescription per eye - sphere, cylinder, axis, PD (from the nose line to the pupil), prism and its base, and the <strong>fitting height</strong> (<em>fit h</em>: the pupil above the bottom of the lens shape, as the optician measures it with the frame on - the optical centre goes there) - and the lens and fit: material (polycarbonate and Trivex do not shatter), front curve, minimum thickness, eye-to-lens distance (and the distance at the eye test, so the power is corrected), tilt and face wrap.</p>
 <p>Every change redraws both lenses in the 3D view a moment later, with the pupils marked. <strong>The face check</strong> turns each lens green when it fits and red when it does not, with the numbers: too close to the face, or the temple corner sticking out. It measures against a face curve, or against your own face scan (select it and click <em>use the selected object as the face</em>).</p>
+<p><strong>From a trial frame.</strong> An optician's trial frame on the face, with its
+two lens cells centred on the pupils, measures most of what a frame needs.
+Type its readings into the panel's <strong>from a trial frame</strong> box, as read:
+the <strong>PD</strong> on the right and left scales, how far the <strong>nose rest</strong> sits
+above the cells' centres (a ruler held against the frame), and, if your
+frame has the scales, the <strong>eye-to-lens</strong> distance, the <strong>tilt</strong> of the
+cells and the <strong>temple length</strong> to the bend over the ear. Add the <strong>width
+between the temples</strong> where they leave the front and how far the <strong>ears</strong>
+sit below the cells' centres if you measured them. Hover each box for where
+to read it. <strong>Take these into the panel</strong> sets the PDs, the nose, the
+vertex and tilt, the temples and the head width; anything left at "not
+read" keeps its number. Check the frame sits level before reading, and read
+each scale a few times. The nose's width and how its sides open are not on
+a trial frame: measure them, or take them from a face scan below.</p>
 <p><strong>From a face scan to a frame.</strong> Scan the face with a phone app (an iPhone's
 front camera: Scaniverse, Polycam, Heges...) or a 3D scanner and <strong>Import CAD,
 mesh or scan</strong> - PLY, GLB and glTF come in beside STL and OBJ, in millimetres
@@ -6499,7 +6574,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#actions-whole-moves">Actions</a></li>
 <li><a href="#a-stack-of-objects">Add a stack</a></li>
 <li><a href="#the-eggshell-mould">Add pour funnel</a></li>
-<li><a href="#lenses-for-glasses-a-study-tool">Add to scene</a></li>
+<li><a href="#the-eggshell-mould">Add to scene</a></li>
 <li><a href="#the-eggshell-mould">Add vents</a></li>
 <li><a href="#rigid-bodies-physics">Air resistance</a></li>
 <li><a href="#light-streaks-stars-rays-lens-flares">Anamorphic</a></li>
@@ -6541,10 +6616,11 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#importing-cad-parts-and-meshes">Body and its limbs</a></li>
 <li><a href="#skeletons">Bone&#x27;s axes and limits</a></li>
 <li><a href="#the-skeleton-s-node">Bone&#x27;s two ports</a></li>
-<li><a href="#the-border-where-two-parts-meet">Border where two parts meet</a></li>
+<li><a href="#drawing-on-the-surface">Border where two parts meet</a></li>
 <li><a href="#the-bottom-left-row-and-the-right-click-menu">Bottom-left row and the right-click menu</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Box</a> <a class="more" href="#stacked-sheets">2</a></li>
 <li><a href="#the-box-cage-bend-a-whole-object">Box cage</a></li>
+<li><a href="#routes">Braid</a></li>
 <li><a href="#hair-styles">Braids, twists and ponytails</a></li>
 <li><a href="#importing-cad-parts-and-meshes">Branching part</a></li>
 <li><a href="#exporting">BREP</a></li>
@@ -6646,6 +6722,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#lights">Drag the icon</a></li>
 <li><a href="#guides-measuring-to-another-object">Dragging</a></li>
 <li><a href="#drawing">Drawing</a> <a class="more" href="#exporting">2</a></li>
+<li><a href="#routes">Drawing a route by hand</a></li>
 <li><a href="#drawing-a-spine-or-a-profile">Drawing a spine or a profile</a></li>
 <li><a href="#drawing-on-the-surface">Drawing on the surface</a></li>
 <li><a href="#drivers">Driver icon</a></li>
@@ -6657,6 +6734,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#growing-arrays-spirals-pine-cones-trees-corals">Easiest way</a></li>
 <li><a href="#how-the-model-is-drawn">Edges</a></li>
 <li><a href="#editing-in-the-3d-view">Editing in the 3D view</a></li>
+<li><a href="#routes">Editing it</a></li>
 <li><a href="#routes">Editing its points</a></li>
 <li><a href="#editing-points-in-the-3d-view">Editing points in the 3D view</a></li>
 <li><a href="#weights-points-shared-between-bones">Editing the cage after</a></li>
@@ -6702,7 +6780,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#when-a-fillet-will-not-take">Fit the scale graph</a></li>
 <li><a href="#when-a-fillet-will-not-take">Fit the whole stack</a></li>
 <li><a href="#when-a-fillet-will-not-take">Fit to mesh</a></li>
-<li><a href="#lenses-for-glasses-a-study-tool">Fit to the face</a></li>
+<li><a href="#the-eggshell-mould">Fit to the face</a></li>
 <li><a href="#stats-and-checks">Fits in</a></li>
 <li><a href="#actions-whole-moves">Fixed points</a></li>
 <li><a href="#machine-parts-nozzles-gears-pulleys-a-snap-fit">Flat-belt pulley</a></li>
@@ -6724,6 +6802,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#smooth-curvature-continuous-fillets">Fullness</a></li>
 </ul>
 <h4 id="idx-G">G</h4><ul>
+<li><a href="#routes">Gathered</a></li>
 <li><a href="#the-3d-view-s-own-controls">Gear holds the Settings</a></li>
 <li><a href="#parts-catalogue">Gears and drives</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">General</a></li>
@@ -6813,8 +6892,8 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#placing-objects-exactly">Length</a></li>
 <li><a href="#draft-mode-when-the-scene-gets-heavy">Lens</a> <a class="more" href="#exporting">2</a></li>
 <li><a href="#light-streaks-stars-rays-lens-flares">Lens flare</a></li>
-<li><a href="#lenses-for-glasses-a-study-tool">Lens shape</a></li>
-<li><a href="#lenses-for-glasses-a-study-tool">Lenses for glasses</a></li>
+<li><a href="#the-eggshell-mould">Lens shape</a></li>
+<li><a href="#the-eggshell-mould">Lenses for glasses</a></li>
 <li><a href="#parameters">Levels</a></li>
 <li><a href="#cracks-with-light-bursting-out">Light cracks</a></li>
 <li><a href="#lights">Light filters</a></li>
@@ -6854,7 +6933,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#drivers">Make</a> <a class="more" href="#the-eggshell-mould">2</a></li>
 <li><a href="#make-it-with-ai">Make it with AI</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Make symmetric</a></li>
-<li><a href="#lenses-for-glasses-a-study-tool">Make the frame</a></li>
+<li><a href="#the-eggshell-mould">Make the frame</a></li>
 <li><a href="#materials-and-textures">Manikin from measurements</a></li>
 <li><a href="#bodies-and-animals">Markers</a></li>
 <li><a href="#rigid-bodies-physics">Material</a> <a class="more" href="#stats-and-checks">2</a></li>
@@ -6945,6 +7024,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#the-lattice-node">Place</a></li>
 <li><a href="#placing-a-section-as-a-profile">Placing a section as a profile</a></li>
 <li><a href="#placing-objects-exactly">Placing objects exactly</a></li>
+<li><a href="#routes">Plait</a></li>
 <li><a href="#machining-g-code-for-a-cnc">Plan and simulate</a></li>
 <li><a href="#extracting-a-line-from-a-surface">Plane</a></li>
 <li><a href="#routes">Plane per leg</a></li>
@@ -7003,6 +7083,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#rendering">Render more</a></li>
 <li><a href="#rendering">Rendering</a></li>
 <li><a href="#rendering">Rendering on several computers</a></li>
+<li><a href="#routes">Repeats</a></li>
 <li><a href="#the-lattice-node">Repeller point</a></li>
 <li><a href="#placing-objects-exactly">Repositioning</a></li>
 <li><a href="#animation">Restyle with AI</a></li>
@@ -7018,6 +7099,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#water-surfaces-waves-and-ripples">Ripples</a></li>
 <li><a href="#machine-parts-nozzles-gears-pulleys-a-snap-fit">Rocket nozzle</a></li>
 <li><a href="#twist-and-roll">Roll</a></li>
+<li><a href="#routes">Rope</a></li>
 <li><a href="#ropes-and-chains">Ropes and chains</a></li>
 <li><a href="#when-a-fillet-will-not-take">Rounded another way</a></li>
 <li><a href="#editing-in-the-3d-view">Rounded corners</a></li>
@@ -7033,7 +7115,7 @@ repeat under still goes through the pieces as before.</p>
 <h4 id="idx-S">S</h4><ul>
 <li><a href="#animation">Save</a></li>
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Save CSV</a></li>
-<li><a href="#lenses-for-glasses-a-study-tool">Save data sheet</a></li>
+<li><a href="#the-eggshell-mould">Save data sheet</a></li>
 <li><a href="#machining-g-code-for-a-cnc">Save G-code</a> <a class="more" href="#lathe">2</a></li>
 <li><a href="#rendering">Save picture</a></li>
 <li><a href="#assets">Save selected</a></li>
@@ -7139,6 +7221,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">SubD over a part</a></li>
 <li><a href="#the-lattice-node">Surface cages</a></li>
 <li><a href="#the-lattice-node">Surface patterns</a></li>
+<li><a href="#routes">Sweep&#x27;s spine freed into 3D</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Symmetry</a> <a class="more" href="#more-tools-for-building-and-posing">2</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Symmetry while drawing</a></li>
 </ul>
@@ -7228,6 +7311,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#liquids">Whitewater</a></li>
 <li><a href="#more-tools-for-building-and-posing">Whole skeleton</a></li>
 <li><a href="#when-a-fillet-will-not-take">Wider than the part</a></li>
+<li><a href="#routes">Width</a></li>
 <li><a href="#how-the-model-is-drawn">Wireframe</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Wisps are</a></li>
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Woodwork</a></li>
