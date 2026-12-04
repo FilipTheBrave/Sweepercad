@@ -126,12 +126,12 @@ figcaption { font-size: 13.5px; color: #777; margin-top: 8px; line-height: 1.5; 
 <div class="cover">
   <h1>SweeperCAD</h1>
   <div class="sub">User manual</div>
-  <div class="ver">version 0.12.2 &middot; sweepercad.com</div>
+  <div class="ver">version 0.12.3 &middot; sweepercad.com</div>
 </div>
 <div class="onscreen">
   <h1>User manual</h1>
   <p class="lead">Everything SweeperCAD does, in one page - the same text as the app's own help (the <b>?</b> in the 3D view),
-  with pictures. For version 0.12.2. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
+  with pictures. For version 0.12.3. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
   <p class="none" id="none">Nothing in the manual matches that.</p>
 </div>
 <details class="mtoc"></details>
@@ -4964,6 +4964,9 @@ moves, turns or is posed, and with the project. It is worked out on a fine
 mesh of the part (CAD faces have no texture layout): the view draws its
 colours, and a render gives the part one material for each look it ends up
 with. Fire's char and rust are drawn over paint when a part has them.</p>
+<p>Painting stays light: the part keeps its own mesh and is split only where the paint
+changes, along the edge of a stroke. While the brush is down the stroke is drawn
+roughly; it is drawn cleanly when you let go, and finer still in a render.</p>
 <hr /></section><section class="sec" id="wet-paint-prints-and-smudges"><h3>Wet paint - prints and smudges</h3><p>Select a part and <strong>Wet paint on it…</strong>: wherever it touches another part,
 it leaves its <strong>colour</strong> there, at that moment. Pressed down, it leaves a
 print. Dragged, it leaves a smudge that thins out as its <strong>load</strong> runs dry
