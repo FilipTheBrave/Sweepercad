@@ -126,12 +126,12 @@ figcaption { font-size: 13.5px; color: #777; margin-top: 8px; line-height: 1.5; 
 <div class="cover">
   <h1>SweeperCAD</h1>
   <div class="sub">User manual</div>
-  <div class="ver">version 0.12.1 &middot; sweepercad.com</div>
+  <div class="ver">version 0.12.2 &middot; sweepercad.com</div>
 </div>
 <div class="onscreen">
   <h1>User manual</h1>
   <p class="lead">Everything SweeperCAD does, in one page - the same text as the app's own help (the <b>?</b> in the 3D view),
-  with pictures. For version 0.12.1. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
+  with pictures. For version 0.12.2. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
   <p class="none" id="none">Nothing in the manual matches that.</p>
 </div>
 <details class="mtoc"></details>
@@ -2336,6 +2336,108 @@ deep: the material's bump depth, 0.3 mm to start). Like your own pictures,
 it is thrown on from three sides at the texture's size, no unwrapping, and
 kept inside the project. A set with a normal map but no height map gets
 its height worked back from the normal map, so its detail shows too.</p>
+<h4 id="materials-inside-a-combine">Materials inside a combine</h4>
+<p>Each part of a combine keeps its own material in the combined result: select the
+part (not the combine) and apply. A part without a material wears the combine's.
+The fillet or chamfer of a joint wears the combine's own material when it has one
+(a weld, a glue line), otherwise the material of the first part it joins.</p>
+<h4 id="a-manikin-from-measurements">A manikin from measurements</h4>
+<figure><a href="manual/manikin.jpg"><img src="manual/manikin.jpg" alt="The manikin's measurements"></a><figcaption>Each measurement has its box; the figure shows where the tape goes, the one being typed lit.</figcaption></figure>
+<p>The <strong>clothes</strong> icon in the view has <strong>Manikin from measurements</strong>: a figure built from
+what a tailor measures. Type each measurement in centimetres - height, neck, shoulders,
+chest, waist, hips, back length, arm length, upper arm, wrist, inside leg, thigh, calf,
+ankle, head; hover a box for how to hold the tape, and click in it to see on the figure
+where it goes. <strong>The rest by the height</strong> fills in what is usual for that height when you
+know little more. <strong>Make the manikin</strong> adds it as a SubD part (with a skeleton to pose
+it, if you tick that); select it and open the dialog again to change a number and
+<strong>Update</strong> it where it stands - clothes it wears are then hung again. The figure is right
+at the measured places - a tape laid tight round it reads what you typed - and smooth in
+between: a tailor's dummy, not a likeness. Dress it with <strong>Clothes from patterns</strong> and
+the pattern is that person's size.</p>
+<h4 id="clothes-from-patterns">Clothes from patterns</h4>
+<figure><a href="manual/clothes_bent.jpg"><img src="manual/clothes_bent.jpg" alt="A dressed character, a knee and an elbow bent"></a><figcaption>Trousers and a shirt on a character on a skeleton: the clothes follow the pose and fold at the bends.</figcaption></figure>
+<p>Select the part to dress and click the <strong>clothes</strong> icon in the view: <strong>Clothes from
+patterns</strong>. Pick a garment - a skirt, trousers, a shirt, a tube dress, a poncho, a draped sheet - and the
+dialog shows its flat pattern pieces with their sizes, the stitched edges in matching
+colours. <strong>Fit</strong> sets where it sits on the part, its length, its flare and how loose it
+is. The pattern is yours to change: drag a corner, drag the dot on an edge to
+curve it (a rounded hip, a dipped hem), double-click an edge for a new corner, Delete
+removes the corner you clicked. For a drawn curve, click a corner and press <strong>Curve</strong>: it
+becomes a smooth Bezier point with two handles - drag them to shape the curve through
+it (the other handle turns to keep the curve smooth; Alt-drag moves one alone, for a
+kink); <strong>Corner</strong> makes it a plain corner again. A new corner on a curved edge keeps
+the curve's shape. <strong>left = right</strong> and <strong>front = back</strong> keep it symmetric.
+With <strong>Stitch</strong> on, click an edge and then the edge to sew it to; a click on a sewn edge unpicks
+it. Each seam shows the length of its two edges. Two edges sewn together are kept
+the <strong>same length</strong>: change one and its partner's curve follows, so the seam lies
+flat. Click the length on a seam to let it <strong>gather</strong> instead: the edges may then
+differ, and the longer one is eased onto the shorter in small folds (a sleeve cap,
+a gathered yoke). <strong>Gathers</strong> in Fit cuts the pieces wider than the part and
+gathers them onto where the garment is held, so it hangs in regular folds - a
+little for a soft skirt, a lot for a pleated one. Cloth lies on cloth: folds pile on each other and do not pass through. Cut longer than the part
+(trousers past the feet, or sleeves past 100: longer than the arm, the cuff held at
+the wrist), the surplus stacks in folds: small folds for a soft fabric, broad ones for a stiff one - a higher
+<strong>detail</strong> shows finer folds. The hung garment is one surface: its seams do not show. On a body weighted to a
+skeleton, clothes <strong>fold at the bends and remember it</strong>: the first time you bend a
+joint well - a knee, an elbow - and let go, the cloth falls into its folds there
+(a moment's wait, once) and that is kept with the garment as a shape of that
+joint. Bending there again, or anywhere between that and straight, only blends
+the shape in: no wait, and the same when an animation plays. A joint keeps a few
+bends (half bent, fully bent); hanging the garment again forgets them. <strong>Make it
+a part</strong> has a wall thickness beside it: cloth is too thin to print, the part is
+a closed solid as thick as you set. Hung cloth is shown smooth: its
+own mesh is made finer and rounded for the view and the render, so no facets show. The dashed edge is where the garment is held. <strong>Elastic</strong> is a brush: paint on a piece and the
+cloth gives more there (pink) - a gusset at the crotch, a stretch panel, an elastic
+waist; hold Shift and it is firmer than the fabric instead (blue), as a waistband or a
+collar is. The small slider is the brush's size, the cross wipes the paint off; the
+fabric's own stretch still sets the rest. <strong>Dart</strong> cuts a dart
+where you click on an edge: a wedge taken out of the cloth, its two sides sewn
+together, so the piece narrows there (a waist) or curves over a hip or a bust. Drag
+the dart's point for its depth and the two corners of its mouth for its width; with
+left = right you get one each side. <strong>Fabric</strong> picks cotton, silk, jersey, linen, wool, denim, leather or tulle, or set
+stretch, stiffness, weight and drape yourself. <strong>Cut, stitch and hang it</strong> works the
+cloth out as real fabric: it hardly stretches along its threads, folds by its
+stiffness, and lies on the part. <strong>Trousers</strong> are two fronts and two backs, sewn at the sides, inside the legs and down
+the middle; the figure's legs are found by themselves when it stands feet down (a
+short length makes shorts, flare widens the legs). A <strong>shirt</strong> is a front and a back with armholes and
+a neckline, sewn at the sides and over the shoulders, and two sleeves sewn into the
+armholes; <strong>sleeves</strong> sets how far down the arm they reach (0: sleeveless). The arms are
+found when they hang down or a little out. A part can wear several garments - trousers
+and a shirt - each made in turn: the one made later lies over the others. <strong>Make it a part</strong> turns the hung garment into a SubD part of its own (its cage a light
+version of the cloth: a few hundred points, more of them round arms and legs, so fine
+folds are smoothed away), weighted to the
+skeleton the way the body under it is: from then on it follows the bones as an object
+(no cloth is worked out any more), and you can shape its cage and paint its weights
+like any part. Do it with the figure in the pose the garment was hung in. <strong>To sew</strong> sets what is
+left outside the stitching line: for seams, and wider for hems, cuffs and the waist,
+which are folded over - the dashed line round each piece in the dialog is where you
+cut. <strong>Export</strong>
+saves the pattern at true size - a PDF that tiles over A4 sheets (print at 100 %; the
+5 cm square checks the scale), an SVG drawing or a DXF for a cutter - with the seam
+allowance you give; <strong>Print</strong> sends it to your printer the same way. On paper the
+pieces are packed in rows to take the fewest sheets, blank sheets are left out, and
+pieces that are the same cut (the four of a pair of trousers, two sleeves) are drawn
+once with "cut 4" or "cut 2 (1 turned over)" on them; the SVG and the DXF keep every
+piece. Every seam has a short match mark on both of its pieces: lay mark on mark when
+you sew. Stitched edges
+carry matching colours and numbers, the dashed line is the stitching line. Hung clothes are tied to the
+part's surface: move the part, pose it or play its animation and the clothes go with
+it, eased at every frame so they neither stretch nor pass through the body (they
+follow; they do not swing or flutter of their own yet). If the part is rebuilt into a
+different shape altogether, hang the garment again. The cloth belongs to the part and is kept with the
+project; <strong>Take it off</strong> removes it. The same icon holds the tight clothes: a suit round
+the skeleton, and shrink to fit for a SubD part.</p>
+<figure><a href="manual/clothes_pattern.jpg"><img src="manual/clothes_pattern.jpg" alt="A shirt pattern on paper"></a><figcaption>A shirt pattern as it prints: the cutting line, the dashed stitching line, wider at the hems, a match mark on every seam, the sleeve drawn once.</figcaption></figure>
+<h4 id="clouds">Clouds</h4>
+<p>Give a part the <strong>cloud</strong> material and a render fills its shape with a real cloud:
+round puffs billowing out of the shape, smaller ones on those, a flat base, torn
+edges. The part is the cloud's body, so sculpt it: a SubD blob is ideal, and several
+blobs make a bank of cloud. In the materials panel, <strong>a cloud</strong> sets how far it
+billows, how wispy its edges are and how flat its base; <strong>drifting</strong> lets its puffs
+move and boil over the clip; <strong>density</strong> is the selected part's own and can be keyed
+(the diamond), so a cloud can form, thin out or vanish. Light it with the Sun and sky
+lights for a bright top and a shaded base. Presets: cloud, towering, wispy, storm;
+<strong>haze</strong> is the older even smoke with soft puffs.</p>
 <hr /></section><section class="sec" id="lights"><h3>Lights</h3><p>The <strong>💡 lights</strong> button, bottom right beside the display buttons, opens the
 lights panel. At the top, <strong>the sky seen from above</strong>: the model in the middle,
 the front at the bottom, each light a dot in its colour - round about where it
@@ -2371,7 +2473,7 @@ them, because a render works out real shadows and real occlusion itself.
 light objects (below) and the camera's lens and look (depth of field, glow,
 vignette): the view shows them as well as it can, and renders use them.
 <strong>The render</strong> - the Render window and the render manager.</p>
-<h4>Light objects: a bulb, a spot, a panel</h4>
+<h4 id="light-objects-a-bulb-a-spot-a-panel">Light objects: a bulb, a spot, a panel</h4>
 <p>A light can also be a thing <strong>in the scene</strong>, placed like a part: a bulb in
 a desk lamp, a spot on a statue, a softbox beside a product. The <strong>bulb
 with a plus</strong> - under the view, beside the lights icon - or the bulb button in
@@ -2379,6 +2481,10 @@ the node editor's toolbar adds one above and in front of the model;
 it shows in the view as an icon (a bulb, a cone, a panel), with a small ball
 where it points, and in the node editor as a <strong>light card</strong> with an amber
 glow. Click either to pick it - the icon turns orange and its settings open:</p>
+<p>Once the scene has a light object that is on, a render is lit by the light objects
+(and the panorama) alone: the lights of the Lights window are there to see the
+model while you work, and step aside. <strong>Lights &gt; In a render</strong> changes that: always
+add them, or never use them.</p>
 <ul>
 <li><strong>Type</strong>: a <strong>point</strong> is a bulb that shines all round (its <strong>bulb size</strong>
   softens its shadows), a <strong>spot</strong> throws a cone (its <strong>cone</strong> angle and its
@@ -2407,6 +2513,14 @@ a pool of light under the spot, the panel's glow on whatever faces it - and
 gives it its own layer. Light objects are kept with the project. They work
 with the panorama and your lights panel lights: turn those down (or the
 panorama off) for an evening scene, where only the lamp lights the room.</p>
+<h4 id="light-filters">Light filters</h4>
+<p>A light object can shine through a <strong>filter</strong> (its settings, the filter row): leaves,
+bare branches, blinds, a window's panes, a grid, soft dapples, a picture of your own,
+or one you <strong>paint</strong> - white lets the light through, black stops it, grey dims it; start
+from a pattern and paint over it. The filter's shadow falls on the scene in a render:
+sharp from a small light, soft from a big one. Size, soft, turned and strength shape
+it; <strong>sways</strong> moves it to and fro over the clip (leaves in a breeze), <strong>drifts</strong> slides
+it steadily across (clouds passing).</p>
 <hr /></section>
 <section class="sec" id="wrapping-a-part-onto-a-surface"><h3>Wrapping a part onto a surface</h3><p>A part modelled flat - standing on a flat floor - can be bent to lie on the
 part under it. In the placement settings pick a <strong>wrap</strong> picture (off, straight down, along the surface) and place it, or
@@ -6475,7 +6589,8 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#a-stack-of-sweeps-from-cuts">Close the ends</a></li>
 <li><a href="#node-groups">Closed</a></li>
 <li><a href="#rigid-bodies-physics">Cloth</a></li>
-<li><a href="#smoke-fire-and-explosions">Clouds</a></li>
+<li><a href="#materials-and-textures">Clothes from patterns</a></li>
+<li><a href="#materials-and-textures">Clouds</a> <a class="more" href="#smoke-fire-and-explosions">2</a></li>
 <li><a href="#flex-parts">Coil spring</a></li>
 <li><a href="#coils-springs-threads-shells-and-horns">Coils</a></li>
 <li><a href="#how-the-model-is-drawn">Colour</a></li>
@@ -6699,6 +6814,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#lenses-for-glasses-a-study-tool">Lenses for glasses</a></li>
 <li><a href="#parameters">Levels</a></li>
 <li><a href="#cracks-with-light-bursting-out">Light cracks</a></li>
+<li><a href="#lights">Light filters</a></li>
 <li><a href="#lights">Light objects</a></li>
 <li><a href="#light-streaks-stars-rays-lens-flares">Light streaks</a></li>
 <li><a href="#light-trails">Light trails</a></li>
@@ -6736,10 +6852,12 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#make-it-with-ai">Make it with AI</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Make symmetric</a></li>
 <li><a href="#lenses-for-glasses-a-study-tool">Make the frame</a></li>
+<li><a href="#materials-and-textures">Manikin from measurements</a></li>
 <li><a href="#bodies-and-animals">Markers</a></li>
 <li><a href="#rigid-bodies-physics">Material</a> <a class="more" href="#stats-and-checks">2</a></li>
 <li><a href="#machining-g-code-for-a-cnc">Material and stock</a></li>
 <li><a href="#materials-and-textures">Materials and textures</a></li>
+<li><a href="#materials-and-textures">Materials inside a combine</a></li>
 <li><a href="#routes">Max lean</a></li>
 <li><a href="#parts-catalogue">Mechanisms</a></li>
 <li><a href="#melting-ice-candles-chocolate">Melting</a></li>
