@@ -126,12 +126,12 @@ figcaption { font-size: 13.5px; color: #777; margin-top: 8px; line-height: 1.5; 
 <div class="cover">
   <h1>SweeperCAD</h1>
   <div class="sub">User manual</div>
-  <div class="ver">version 0.12.4 &middot; sweepercad.com</div>
+  <div class="ver">version 0.12.5 &middot; sweepercad.com</div>
 </div>
 <div class="onscreen">
   <h1>User manual</h1>
   <p class="lead">Everything SweeperCAD does, in one page - the same text as the app's own help (the <b>?</b> in the 3D view),
-  with pictures. For version 0.12.4. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
+  with pictures. For version 0.12.5. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
   <p class="none" id="none">Nothing in the manual matches that.</p>
 </div>
 <details class="mtoc"></details>
@@ -639,7 +639,36 @@ too: a casting's shrinkage, or a print's compensation, is then reported as
 a percentage instead of counted as error. <em>Which object is it?</em> tries every
 part in the scene and ranks them by match. <em>Put the scan back, uncoloured</em>
 returns it to where it was imported.</p>
-<p><em>Match photos of the print</em> does the same with photos instead of a scan.
+<p><strong>Scans in passes, point clouds and scanning straight in.</strong> <em>Import a scan</em> also reads
+point clouds (XYZ, TXT, CSV, PTS, ASC and PLY) and PLY meshes. Pick several files at once and each
+becomes a <strong>pass</strong> - one sweep of the scanner - listed under <em>scan passes</em> in its own colour, its
+tick showing or hiding it. A row of icons works on them: <strong>clean</strong> drops stray points and thins
+every pass to an even spacing; <strong>three spots</strong> places the selected pass by hand - click three
+spots on it (a tip, a corner, a mark), then the same three, in the same order, on the passes
+already placed or on the design itself; <strong>snap</strong> fits the selected pass exactly onto the others
+from where it is now, using only where they overlap, so a rough placing is enough; the
+<strong>sparkle</strong> tries to place all the passes on its own, by the shape of their surfaces (handy when
+they overlap well; one with little overlap may land wrong, so check and place it by hand);
+<strong>settle</strong> fits every pass once more against all the others, so small errors don't add up going
+round; the <strong>triangle</strong> makes a closed surface through them (a mesh scan, to compare or to
+rebuild with retopo); <strong>save</strong> writes them as one PLY. The <strong>folder</strong> icon keeps a live scan
+folder: pick the folder your scanner's software exports to, and every pass saved there comes
+straight in and finds its place if it can. The <strong>scanner</strong> icon scans straight in with scanners
+whose software is open (Intel RealSense, Orbbec - their Python library installed): a live view
+of what it sees, then <em>take pass</em>; a pretend scanner is there to try it without one. The passes
+are compared with a part just as a mesh scan is.</p>
+<p><strong>Fit.</strong> How the scan is laid on the design before it is measured. <em>Most points within
+tolerance</em> (the default) puts as much of the scan as possible exactly within your tolerance: the
+biggest part that is right fits, and a bent or warped part is left showing how far off it really
+is, instead of everything being half off. <em>The average over everything</em> is the plain best fit.
+<em>Resting on the bed side</em> fits on the face that lay on the build plate, and <em>resting on a face I
+click</em> on any face you click on the design: everything else is measured from there, the face's
+own flatness is given, and its worst spot is marked - how far a corner lifts. <strong>Where to bend?</strong>
+then takes the parts that are off, fits each on its own and gives the bend that brings it home:
+a dashed line on the part to bend about, its angle, an arrow showing which way and how far, and
+how much of that piece then fits. A piece that no single bend brings home is called what it is
+more likely to be - a dent, a bulge or missing material.</p>
+<p><em>Match photos of the print</em> does the same with photos instead of a scan. <strong>Match from the camera</strong> does it live: a webcam picture, the part on a plain background, one click on it. The photos (or the camera) are checked against the selected object, every object in the scene, or <strong>a folder of designs</strong>.
 Pick one or more photos and click on the part in each; the part's outline
 is cut out of the photo (a plain background behind it helps), and for each
 photo the camera is found - where it looked from, its roll and its field
@@ -3645,6 +3674,129 @@ spike), be a flat ribbon, or cut in as a groove when it is negative.</p>
   or open the loop. Points drawn on a part stay with that part when it
   moves or is posed.</li>
 </ul>
+<h4 id="generate">Generate: clouds, rocks, crystals, gemstones, grass</h4>
+<p>The <strong>generate</strong> icon (✨, in the view's icons beside the morph shapes)
+opens a gallery of things to make, each shown as a picture. Each one
+made from a <strong>seed</strong>: the same seed and settings make the same one again
+(the seed shows with its settings - type one in), and ↻ rolls a new one.</p>
+<p><strong>Nature</strong> makes an ordinary SubD part from a few numbers. Shape its
+cage afterwards like any SubD part. While the gallery is open its
+settings stay below the pictures, and <strong>↻ another one</strong> rolls a new one
+with the same settings, in the same place.</p>
+<ul>
+<li><strong>cloud</strong>: a cumulus heaped from big puffs with smaller puffs on them,
+  on a flat base, in the cloud material. A render fills it as a real
+  cloud. No lights are added. Settings: size, puffs, towering, flat base.</li>
+<li><strong>rock</strong>: a <strong>pebble</strong> worn smooth, a <strong>boulder</strong> broken by planes
+  with its edges worn or sharp, a <strong>jagged</strong> rock of sharp shards grown
+  together, or <strong>layered</strong> stone: slabs stacked with crisp ledges
+  between them, tilted. Settings: kind, size, broken, flat, sharp edges,
+  layers, tilt.</li>
+<li><strong>crystals</strong>: a cluster of six-sided crystals with pointed tips, in
+  quartz, every edge sharp. Settings: size, how many, spread, thickness.</li>
+<li><strong>gemstone</strong>: a faceted cut in eleven shapes (round brilliant, oval,
+  marquise, pear, cushion, princess, radiant, trillion, emerald, asscher,
+  baguette), brilliant or step cut, in diamond, ruby, sapphire, emerald,
+  amethyst or citrine. Every edge of its cage is creased, so it is flat
+  facets with crisp edges; lower the creases for a softer stone. Table,
+  crown and pavilion can differ from the cut's own proportions. ↻ picks
+  another cut and colour.</li>
+<li><strong>tree</strong>: a broad <strong>tree</strong>, a <strong>bush</strong> of many stems, a <strong>pine</strong> with
+  whorls of branches, or a <strong>bare</strong> tree in winter. Its trunk and
+  branches are one part (tapered, bending as they grow) and its leaves
+  another, as clumps where the branches end; they change and roll
+  together. Settings: kind, height, branching, spread, leaves, wind-bent.
+  The crown is one joined skin, and in a render it grows <strong>leaves</strong> over
+  it, as hair grows: thousands of small leaves of a leaf's shape, each
+  turned its own way and a shade of its own, the blob the dense inside
+  of the canopy. (Its material's leaves settings: how many, how long,
+  which shape, the colour.)</li>
+<li><strong>seashell</strong>: a shell grown the way shells grow, a ring widening by
+  the same factor each turn as it winds round: an <strong>ammonite</strong> coiled
+  flat, a <strong>snail</strong>, a <strong>conch</strong> with a tall spire, a <strong>turret</strong>.
+  Settings: kind, size, turns, widening, ribs, rib depth.</li>
+<li><strong>fish</strong>: a <strong>carp</strong>, a <strong>mackerel</strong>, an <strong>angelfish</strong> or an <strong>eel</strong>.
+  Its body is one clean part, deep and flattened at the sides; its fins
+  are thin plates shaped like fins (a swept dorsal, an anal fin, paired
+  pectorals and pelvics, a forked or rounded tail) set into it, a part of
+  their own; its eyes another. Settings: kind, length, depth, fin size,
+  how far its body bends as in a stroke.</li>
+<li><strong>leaf</strong>: a single leaf on its stalk, a thin blade with a raised
+  midrib: <strong>oval</strong> (beech), <strong>willow</strong>, <strong>heart</strong>, <strong>oak</strong> (rounded
+  lobes) or <strong>maple</strong> (five pointed lobes). Settings: kind, length, curl,
+  cup, thickness.</li>
+<li><strong>flower</strong>: a flower by its <strong>floral formula</strong>, as botanists write
+  it: <strong>K</strong> sepals, <strong>C</strong> petals, <strong>A</strong> stamens, <strong>G</strong> pistils (K5 C5 A∞
+  G1). Each whorl grows out of a collar round the receptacle, evenly or
+  along a <strong>spiral at the golden angle</strong> (137.5°); a composite's middle (a
+  daisy, a sunflower) is a disc of florets set out by that same spiral,
+  so the Fibonacci spirals show. The stem's leaves are <strong>alternate</strong>,
+  <strong>opposite</strong>, in <strong>whorls of three</strong> or in a golden-angle <strong>spiral</strong>.
+  Presets: daisy, tulip, rose, sunflower, buttercup, poppy, lily - each
+  number can be changed (0 keeps the flower's own), and the part's name
+  shows its formula. The stem and leaves, the sepals, the petals, the
+  stamens, the pistil and the disc are parts of their own, each in its
+  colour. Settings also for how open it is and the petals' colour.</li>
+<li><strong>mushroom</strong>: a <strong>toadstool</strong>, a <strong>porcini</strong>, a <strong>parasol</strong> or a
+  <strong>cluster</strong>; its cap is a part of its own, in its own colour.
+  Settings: kind, height, cap width, lean.</li>
+<li><strong>coral</strong>: <strong>staghorn</strong> (antler) coral, thick branches radiating up
+  and out and forking to round tips; <strong>brain</strong> coral, a dome of
+  maze-like ridges; <strong>tube</strong> coral, tubes of different widths leaning
+  out from a common foot, each with a flared lip; a <strong>sea fan</strong> (a
+  gorgonian), fine branches spread in one gently curved plane on a
+  holdfast; or an <strong>anemone</strong>, a column on a flared foot, a disc with a
+  mouth, and rings of thick curling tentacles.</li>
+<li><strong>sponge</strong>: a <strong>barrel</strong> sponge (a ribbed, thick-walled vase open at
+  the top), a cluster of <strong>tube</strong> sponges, or a <strong>ball</strong> sponge pitted
+  all over. Settings: kind, size, how many tubes or pits, how lumpy.</li>
+<li><strong>antlers</strong>: a pair, alike but not the same, as antlers grow: a
+  <strong>deer</strong>'s (a beam from a ridged burr, up and back and forward at the
+  top, a brow tine low and forward, bez and trez tines, a crown of points),
+  or an <strong>elk</strong>'s (a long beam sweeping back, the fourth tine longest).
+  Tines curve up to blunt
+  points. Settings: kind, size, tines, spread, thickness.</li>
+<li><strong>icicles</strong>: a row of icicles of uneven lengths hanging from a ridge
+  of ice, in ice. Settings: how many, the longest, the row's length,
+  thickness.</li>
+<li><strong>terrain</strong>: a patch of ground, a block whose top is shaped: rolling
+  <strong>hills</strong>, <strong>mountains</strong> with ridges, <strong>dunes</strong> (gentle on the windward
+  side, steep on the lee) or an <strong>island</strong>. Settings: kind, width, height,
+  rough, and how fine its cage is. Grass can grow on it.</li>
+<li><strong>chain</strong>: oval links, each turned a quarter to the next, <strong>straight</strong>
+  or <strong>hanging</strong> between its ends, in steel. Settings: links, link
+  length, wire thickness, sag.</li>
+<li><strong>stone wall</strong>: a <strong>dry-stone wall</strong> of uneven stones, a wall of <strong>cut
+  blocks</strong> laid in bond, or a <strong>cobbled path</strong>. Settings: length, height
+  (or the path's width), stone size, how uneven.</li>
+<li><strong>snowflake</strong>: an ice crystal, its six arms alike with branches
+  mirrored on both sides, or a broad six-sided plate. Settings: size,
+  branches, branch length, thickness.</li>
+<li><strong>grass</strong>: grass grows on the selected part; with nothing selected it
+  grows on a new patch of ground. It is the hair engine standing up
+  (lawn, meadow or dry tufts), and the wind moves it when you simulate
+  over the clip. Parts that move through it (a foot, a ball rolling
+  over it) push the blades aside, and they spring back: <strong>touch</strong> in the
+  hair settings, on by default (it works for hair and fur too). Its other
+  settings are the hair settings.</li>
+</ul>
+<p><strong>On the selected part</strong>: <strong>greeble</strong> covers the selected part with
+spaceship detail: panels with hatches, boxes, round vents, pipes lying
+along it and rows of ribs. Each piece stands on the surface, turned to
+it and lined up with the part's length (or across it), and they keep
+clear of each other. They come out as one SubD part of crisp pieces
+beside the hull, in its material: combine them with it, or keep them
+apart. Settings: which pieces (a mix or one kind), how many, size, the
+smallest against the biggest, height, and where (everywhere, only on
+surfaces facing up, only on the sides). ↻ scatters them again.</p>
+<p><strong>Along a line, and parts</strong>: braid, coil, stick figure, gear and
+thread start here too, as they do from their own places. The
+<strong>+ / − / ∩</strong> switch says whether a braid, coil, stick figure, gear or
+thread adds, cuts or keeps only where it overlaps.</p>
+<p><strong>Clothes and figures</strong>: clothes (the clothes menu: from patterns, take
+them off, a tight suit, shrink to fit), a manikin from measurements, and
+a tight suit round a skeleton. The generate icon took the clothes icon's
+place in the view.</p>
 <h4 id="a-braid">A braid</h4>
 <p>Any sweep can be woven into a <strong>braid</strong>, as a coil winds it. The braid
 sits beside the coil wherever the coil is: under <strong>+</strong>, <strong>−</strong> and <strong>keep
@@ -6583,6 +6735,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#animation-helpers">Animation helpers</a></li>
 <li><a href="#animation">Animation icon</a></li>
 <li><a href="#the-skeleton-s-node">Animation nodes</a></li>
+<li><a href="#routes">Antlers</a></li>
 <li><a href="#apply-a-scale-to-the-drawings">Apply a scale to the drawings</a></li>
 <li><a href="#an-arm-step-by-step">Arm, step by step</a></li>
 <li><a href="#what-a-click-selects">Arrange the nodes</a></li>
@@ -6644,6 +6797,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#stats-and-checks">Casting</a></li>
 <li><a href="#the-lattice-node">Cell, to handle</a></li>
 <li><a href="#the-lattice-node">Cells</a></li>
+<li><a href="#routes">Chain</a></li>
 <li><a href="#machine-parts-nozzles-gears-pulleys-a-snap-fit">Chain sprocket</a></li>
 <li><a href="#assemblies-joints-between-parts">Chains</a></li>
 <li><a href="#smoke-fire-and-explosions">Character on fire</a></li>
@@ -6668,7 +6822,9 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#a-stack-of-sweeps-from-cuts">Close the ends</a></li>
 <li><a href="#node-groups">Closed</a></li>
 <li><a href="#rigid-bodies-physics">Cloth</a></li>
+<li><a href="#routes">Clothes and figures</a></li>
 <li><a href="#materials-and-textures">Clothes from patterns</a></li>
+<li><a href="#routes">Cloud</a></li>
 <li><a href="#materials-and-textures">Clouds</a> <a class="more" href="#smoke-fire-and-explosions">2</a></li>
 <li><a href="#flex-parts">Coil spring</a></li>
 <li><a href="#coils-springs-threads-shells-and-horns">Coils</a></li>
@@ -6680,6 +6836,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#more-tools-for-building-and-posing">Constraints</a></li>
 <li><a href="#arrays-along-a-curve-or-on-a-surface">Copies</a></li>
 <li><a href="#particles">Copies of a part</a></li>
+<li><a href="#routes">Coral</a></li>
 <li><a href="#when-a-fillet-will-not-take">Cornered</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Corners</a></li>
 <li><a href="#cracks-with-light-bursting-out">Cracks with light bursting out</a></li>
@@ -6687,6 +6844,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#actions-whole-moves">Crawl, fall, go limp</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Crease</a></li>
 <li><a href="#what-the-app-notices-while-you-draw">Crossings</a></li>
+<li><a href="#routes">Crystals</a></li>
 <li><a href="#node-groups">Ctrl+Shift+G</a></li>
 <li><a href="#extracting-a-line-from-a-surface">Curve</a></li>
 <li><a href="#exporting">Curve on paper</a></li>
@@ -6776,6 +6934,8 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#more-tools-for-building-and-posing">Fingers and grip</a></li>
 <li><a href="#fire-that-spreads">Fire that spreads</a></li>
 <li><a href="#the-first-run-screen">First-run screen</a></li>
+<li><a href="#routes">Fish</a></li>
+<li><a href="#asymmetric-scale">Fit</a></li>
 <li><a href="#when-a-fillet-will-not-take">Fit everything</a></li>
 <li><a href="#when-a-fillet-will-not-take">Fit the scale graph</a></li>
 <li><a href="#when-a-fillet-will-not-take">Fit the whole stack</a></li>
@@ -6786,6 +6946,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#machine-parts-nozzles-gears-pulleys-a-snap-fit">Flat-belt pulley</a></li>
 <li><a href="#flex-parts">Flex parts</a></li>
 <li><a href="#flocks-birds-fish-bees">Flocks</a></li>
+<li><a href="#routes">Flower</a></li>
 <li><a href="#direct-editing-push-and-pull-the-model-itself">Flush faces together</a></li>
 <li><a href="#follow-through-balance-and-walking">Follow-through</a></li>
 <li><a href="#follow-through-balance-and-walking">Follow-through, balance and walking</a></li>
@@ -6805,12 +6966,15 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#routes">Gathered</a></li>
 <li><a href="#the-3d-view-s-own-controls">Gear holds the Settings</a></li>
 <li><a href="#parts-catalogue">Gears and drives</a></li>
+<li><a href="#routes">Gemstone</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">General</a></li>
+<li><a href="#routes">Generate</a></li>
 <li><a href="#how-the-model-is-drawn">Glass</a></li>
 <li><a href="#exporting-the-animation">GLB</a> <a class="more" href="#exporting">2</a></li>
 <li><a href="#exporting">Glow</a></li>
 <li><a href="#the-lattice-node">Gradient, to handle</a></li>
 <li><a href="#the-lattice-node">Grading</a></li>
+<li><a href="#routes">Grass</a></li>
 <li><a href="#how-the-model-is-drawn">Grey</a></li>
 <li><a href="#the-3d-view-s-own-controls">Grouped icons</a></li>
 <li><a href="#weights-points-shared-between-bones">Groups on the node</a></li>
@@ -6846,6 +7010,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#how-the-model-is-drawn">How the model is drawn</a></li>
 </ul>
 <h4 id="idx-I">I</h4><ul>
+<li><a href="#routes">Icicles</a></li>
 <li><a href="#the-3d-view-s-own-controls">Icon size</a></li>
 <li><a href="#exporting">IGES</a></li>
 <li><a href="#ik-a-chain-that-reaches">IK and FK together</a></li>
@@ -6887,6 +7052,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#asymmetric-scale">Layer jumps</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Layered effects</a></li>
 <li><a href="#animation">Layers</a> <a class="more" href="#painting-on-a-part">2</a></li>
+<li><a href="#routes">Leaf</a></li>
 <li><a href="#follow-through-balance-and-walking">Lean</a></li>
 <li><a href="#routes">Leaves</a></li>
 <li><a href="#placing-objects-exactly">Length</a></li>
@@ -6966,10 +7132,12 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Move</a></li>
 <li><a href="#moving-the-gizmo-for-a-moment">Moving the gizmo for a moment</a></li>
 <li><a href="#more-tools-for-building-and-posing">Moving the whole skeleton</a></li>
+<li><a href="#routes">Mushroom</a></li>
 </ul>
 <h4 id="idx-N">N</h4><ul>
 <li><a href="#bodies-and-animals">Natural skeleton</a></li>
 <li><a href="#reliefs-a-picture-or-a-height-map-raises-a-face">Natural surfaces</a></li>
+<li><a href="#routes">Nature</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Near side only</a></li>
 <li><a href="#offset-and-mirror-a-drawing-how-to-hollow-something">Negative offset</a></li>
 <li><a href="#routes">Never closer</a></li>
@@ -7097,6 +7265,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#machine-parts-nozzles-gears-pulleys-a-snap-fit">Ring gear</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Rings</a></li>
 <li><a href="#water-surfaces-waves-and-ripples">Ripples</a></li>
+<li><a href="#routes">Rock</a></li>
 <li><a href="#machine-parts-nozzles-gears-pulleys-a-snap-fit">Rocket nozzle</a></li>
 <li><a href="#twist-and-roll">Roll</a></li>
 <li><a href="#routes">Rope</a></li>
@@ -7133,6 +7302,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Seam</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Seam list</a></li>
 <li><a href="#stats-and-checks">Seams</a></li>
+<li><a href="#routes">Seashell</a></li>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Section on screen</a></li>
 <li><a href="#skeletons">Section&#x27;s limits</a></li>
 <li><a href="#animation">See the physics</a></li>
@@ -7177,6 +7347,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#flex-parts">Snap-fit pin</a></li>
 <li><a href="#drawing">Snapping and guides</a></li>
 <li><a href="#snow-that-builds-up">Snow that builds up</a></li>
+<li><a href="#routes">Snowflake</a></li>
 <li><a href="#thin-films">Soap bubbles</a></li>
 <li><a href="#the-sculpting-brush">Soft falloff</a></li>
 <li><a href="#rigid-bodies-physics">Soft parts</a></li>
@@ -7190,6 +7361,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#drawing">Spine presets</a></li>
 <li><a href="#flex-parts">Spiral spring</a></li>
 <li><a href="#the-splash-screen">Splash screen</a></li>
+<li><a href="#routes">Sponge</a></li>
 <li><a href="#a-stack-of-objects">Stack of objects</a></li>
 <li><a href="#a-stack-of-sweeps-from-cuts">Stack of sweeps from cuts</a></li>
 <li><a href="#stacked-sheets">Stacked sheets</a></li>
@@ -7207,6 +7379,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Stick figure</a></li>
 <li><a href="#exporting">STL</a></li>
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Stock and saw</a></li>
+<li><a href="#routes">Stone wall</a></li>
 <li><a href="#animation">Stopping and carrying on</a></li>
 <li><a href="#morph-shapes-and-the-morph-manager">Store shape</a></li>
 <li><a href="#routes">Straight between bends</a></li>
@@ -7232,6 +7405,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#drawing-on-the-surface">Tapered stroke ends</a></li>
 <li><a href="#lights">Temperature</a></li>
 <li><a href="#the-terms-updates-and-what-this-is-for">Terms, updates, and what this is for</a></li>
+<li><a href="#routes">Terrain</a></li>
 <li><a href="#text-on-a-part">Text on a part</a></li>
 <li><a href="#the-eggshell-mould">Thickness</a></li>
 <li><a href="#thin-films">Thin films</a></li>
@@ -7247,6 +7421,7 @@ repeat under still goes through the pieces as before.</p>
 <li><a href="#smoke-fire-and-explosions">Tornado</a></li>
 <li><a href="#follow-through-balance-and-walking">Trail</a></li>
 <li><a href="#tool-tray">Tray</a></li>
+<li><a href="#routes">Tree</a></li>
 <li><a href="#keep-only-what-s-inside">Trim blends</a></li>
 <li><a href="#assemblies-joints-between-parts">Try it</a></li>
 <li><a href="#routes">Tube radius</a></li>
