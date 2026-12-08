@@ -1815,14 +1815,14 @@
   {
    "date": "2026-12-08",
    "counts": {
-    "linux": 16653,
-    "mac-apple-silicon": 25957,
-    "mac-intel": 17825,
-    "windows": 17321
+    "linux": 16764,
+    "mac-apple-silicon": 26096,
+    "mac-intel": 17942,
+    "windows": 17433
    }
   }
  ],
- "updated": "2026-12-08T02:39Z",
+ "updated": "2026-12-08T07:18Z",
  "extra": {
   "github": {
    "stars": 0,
@@ -1844,8 +1844,8 @@
    }
   },
   "changes": {
-   "week": 287,
-   "month": 1078,
+   "week": 290,
+   "month": 1080,
    "daily": [
     {
      "date": "2026-11-09",
@@ -1965,16 +1965,16 @@
     },
     {
      "date": "2026-12-08",
-     "count": 2
+     "count": 5
     }
    ]
   },
   "goat": {
-   "updated": "2026-12-07T02:54Z",
+   "updated": "2026-12-08T07:18Z",
    "countries": [
     {
      "name": "Belgium",
-     "count": 949
+     "count": 951
     },
     {
      "name": "United States",
@@ -1990,7 +1990,7 @@
     },
     {
      "name": "Netherlands",
-     "count": 31
+     "count": 34
     },
     {
      "name": "Italy",
@@ -2024,7 +2024,7 @@
    "browsers": [
     {
      "name": "Safari",
-     "count": 984
+     "count": 987
     },
     {
      "name": "Firefox",
@@ -2032,7 +2032,7 @@
     },
     {
      "name": "Chrome",
-     "count": 163
+     "count": 165
     }
    ],
    "systems": [
@@ -2042,11 +2042,11 @@
     },
     {
      "name": "macOS",
-     "count": 537
+     "count": 540
     },
     {
      "name": "Windows",
-     "count": 69
+     "count": 71
     },
     {
      "name": "Android",
@@ -2068,14 +2068,14 @@
     },
     {
      "name": "desktop",
-     "count": 509
+     "count": 511
     },
     {
      "name": "large desktop",
-     "count": 107
+     "count": 110
     }
    ],
-   "total": 1402,
+   "total": 1407,
    "daily": [
     {
      "date": "2026-10-13",
@@ -2299,10 +2299,14 @@
     },
     {
      "date": "2026-12-07",
-     "count": 0
+     "count": 5
     },
     {
      "date": "2026-12-08",
+     "count": 0
+    },
+    {
+     "date": "2026-12-09",
      "count": 0
     }
    ],
@@ -2680,12 +2684,27 @@
     "date": "2026-12-05",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "date": "2026-12-06",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "date": "2026-12-07",
+    "count": 1,
+    "uniques": 1
    }
   ],
   "referrers": [
    {
     "site": "search.brave.com",
     "count": 2,
+    "uniques": 1
+   },
+   {
+    "site": "sweepercad.com",
+    "count": 1,
     "uniques": 1
    }
   ]
