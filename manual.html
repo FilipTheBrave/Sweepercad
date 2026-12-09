@@ -3341,7 +3341,11 @@ finds are drawn in place - the chosen one bright, the others dim. <strong>Tab</s
 picks between them, <strong>Enter</strong> makes the chosen one the selected object's
 profile, and <strong>S</strong> saves it to your curve library, where it is offered
 like any other saved curve.</p>
-<p><strong>Measure's settings stand at the left of the 3D view</strong> while it is on, as icons, with <strong>✓ Done</strong> at the top: what it counts (a list), <strong>link</strong> - the distance kept as a Link node - with <strong>relative or absolute</strong> and <strong>the angle too</strong>, and <strong>clear</strong>. Under the bar: the reading, and which part a typed distance moves.</p>
+<p><strong>Measure's settings stand at the left of the 3D view</strong> while it is on, as
+icons, with <strong>✓ Done</strong> at the top: what it counts (a list), <strong>link</strong> - the
+distance kept as a Link node - with <strong>relative or absolute</strong> and <strong>the angle
+too</strong>, and <strong>clear</strong>. Under the bar: the reading, and which part a typed
+distance moves.</p>
 <p>The measure bar offers a <strong>lock</strong> (what it counts): the straight line between the two
 points, or only the distance along X, Y or Z, or the distance ignoring
 one axis ("ignore Z" is the horizontal distance between two things at
@@ -3423,13 +3427,12 @@ sizes show beside the shape as you go. Once the footprint is down you can
 <strong>type a number</strong> for the size that is lit - the height first - press
 <strong>Tab</strong> for the next one, <strong>Enter</strong> when done; <strong>Esc</strong> gives the size up
 and leaves you placing. Two small switches at the top left, beside the
-drawing switches, decide the rest, and are remembered:</p>
-<ul>
-<li><strong>drag: size / drag: draw / from the face</strong> - what a drag does. <em>From
+drawing switches, decide the rest, and are remembered:
+- <strong>drag: size / drag: draw / from the face</strong> - what a drag does. <em>From
   the face</em> is on at first; where there is no flat face under the pointer
   it behaves as <em>size</em>. On <em>draw</em> a drag draws a spine or a profile on the
-  face, as before.</li>
-<li><strong>from the face</strong> - push and pull. Point at a <strong>flat face</strong> and its own
+  face, as before.
+- <strong>from the face</strong> - push and pull. Point at a <strong>flat face</strong> and its own
   outline lights up; click it (or press and drag) and the new object has
   exactly that outline as its profile, while the pointer pulls its height -
   a boss with <strong>+</strong>, a pocket of that depth with <strong>−</strong>. Click to finish, or
@@ -3452,11 +3455,11 @@ drawing switches, decide the rest, and are remembered:</p>
   outline only); the new object is a copy of the outline and does not
   follow the part afterwards; and it reads exact CAD faces only - on a
   curved face, a mesh or the ground, nothing lights up and a click places
-  the ordinary object.</li>
-<li><strong>from: auto / centre / corner</strong> - where the footprint grows from. <em>auto</em>
+  the ordinary object.
+- <strong>from: auto / centre / corner</strong> - where the footprint grows from. <em>auto</em>
   grows a round object from its centre, a box from corner to corner, and
-  anything from its centre when the drag starts on a centre snap.</li>
-<li><strong>keep proportions</strong> - the footprint keeps the profile's own shape: a
+  anything from its centre when the drag starts on a centre snap.
+- <strong>keep proportions</strong> - the footprint keeps the profile's own shape: a
   square stays square, a 2:1 slot stays 2:1, and the drag (or one typed
   size) sets how big.
 The footprint lies in the face it was started on, so a boss dragged on a
@@ -3464,8 +3467,7 @@ slanted side stands square to it. <strong>A − placed on a face runs into it</s
 clicked or dragged - starting a hair above the face so the cut comes
 cleanly through; the pointer then sets its depth. A + grows out of the
 face, as always; on the ground both stand up. What you get is an ordinary
-object: its profile and spine are in the graphs as always.</li>
-</ul>
+object: its profile and spine are in the graphs as always.</p>
 <p><strong>What a new object joins</strong> is auto-combine's doing (<strong>A=</strong>, on the = icon;
 a green A says it is on). With it on, an object placed, pulled or drawn
 <strong>on a face</strong> joins the part that face belongs to - a + becomes part of it,
@@ -3482,14 +3484,13 @@ identical on screen and blends nothing.</p>
 <p>If the app says <strong>nothing to blend</strong>, the two objects are not actually
 overlapping — they may look as though they touch while sharing no
 volume at all. Move one into the other a little.</p>
-<p>Other things that stop a fillet:</p>
-<ul>
-<li><strong>stacking blends</strong> — a radius that reaches an existing fillet
-  surface</li>
-<li><strong>objects that barely touch</strong> — move them into each other a little</li>
-<li><strong>forcing it</strong> — the 'force' tick makes it try anyway, which can fail
-  loudly instead of leaving the edge sharp</li>
-</ul>
+<p>Other things that stop a fillet:
+- <strong>stacking blends</strong> — a radius that reaches an existing fillet
+  surface
+- <strong>objects that barely touch</strong> — move them into each other a little
+- <strong>forcing it</strong> — the 'force' tick makes it try anyway, which can fail
+  loudly instead of leaving the edge sharp</p>
+<hr />
 <hr /></section></section>
 <section class="chapter" id="ch6"><h2>6. Surfaces, routes and more</h2><section class="sec" id="drawing-on-the-surface"><h3>Drawing on the surface</h3><p><strong>✎</strong> in the 3D view draws on a part like a pencil, and the strokes
 become <strong>wires</strong>. Select the part, click ✎, and:</p>
@@ -3611,15 +3612,13 @@ the bends and the wander - what it is made with, remembered for the next
 one - and under it what to click next. <strong>✓ Done</strong> stops picking.</p>
 <p><strong>Editing its points.</strong> Select the route and its points show in the 3D
 view: the <strong>start</strong> green, the points it passes through blue, the <strong>end</strong>
-orange, and a small <strong>+</strong> halfway between each two.</p>
-<ul>
-<li><strong>Drag</strong> a point to move it. It stays in the route's plane, and a point
+orange, and a small <strong>+</strong> halfway between each two.
+- <strong>Drag</strong> a point to move it. It stays in the route's plane, and a point
   that sat on a part stays with that part. Hold <strong>Ctrl</strong> while dragging
-  to drop it onto the surface under the cursor instead.</li>
-<li><strong>Click a +</strong> to add a point there, then drag it where you want it.</li>
-<li><strong>Click a point</strong> for more: type its position, remove it (points in
-  between only), let go of its part, or pick all the points again.</li>
-</ul>
+  to drop it onto the surface under the cursor instead.
+- <strong>Click a +</strong> to add a point there, then drag it where you want it.
+- <strong>Click a point</strong> for more: type its position, remove it (points in
+  between only), let go of its part, or pick all the points again.</p>
 <p>It stays in <strong>one plane</strong>, so its spine is an ordinary spine you can edit
 in the spine graph. By default the plane is vertical, through both ends;
 it can be horizontal instead, or <strong>best</strong>: a few tilts about the line
@@ -3634,28 +3633,27 @@ smoothly - no kink, no ball. With vertical legs that line is vertical, so
 the tube turns while rising or falling. Drag a corner's dot to move it
 (both legs follow); a setting changed on one leg goes to them all. To add
 or remove a corner, pick the points again.</p>
-<p>In the <strong>route</strong> panel:</p>
-<ul>
-<li><strong>live</strong>: it is found again whenever its ends or the parts around it
+<p>In the <strong>route</strong> panel:
+- <strong>live</strong>: it is found again whenever its ends or the parts around it
   change. Its ends remember the part they were clicked on and follow it.
   Off, it is an ordinary object you edit by hand, and <strong>re-route</strong> finds
-  it again once.</li>
-<li><strong>tube radius</strong>: the profile circle.</li>
-<li><strong>style</strong>: <strong>smooth</strong> takes any angle; <strong>square</strong> keeps to straight runs
-  along the plane's two axes with as few turns as it can, like pipework.</li>
-<li><strong>wander</strong>: meanders instead of taking the tightest way, still around
-  the parts and under the rules. <strong>another</strong> gives a different meander.</li>
-<li><strong>keep away</strong>: how far to stay from other geometry <em>where possible</em>. It
-  squeezes closer where it has to; <strong>0 creeps</strong> along the surface.</li>
-<li><strong>never closer</strong>: a hard limit. The ends are exempt, since that is where
-  it touches.</li>
-<li><strong>min bend radius</strong>: straight runs are fine, but every bend is at least
-  this round.</li>
-<li><strong>straight between bends</strong>: to bend the route from real tube or bar, set
+  it again once.
+- <strong>tube radius</strong>: the profile circle.
+- <strong>style</strong>: <strong>smooth</strong> takes any angle; <strong>square</strong> keeps to straight runs
+  along the plane's two axes with as few turns as it can, like pipework.
+- <strong>wander</strong>: meanders instead of taking the tightest way, still around
+  the parts and under the rules. <strong>another</strong> gives a different meander.
+- <strong>keep away</strong>: how far to stay from other geometry <em>where possible</em>. It
+  squeezes closer where it has to; <strong>0 creeps</strong> along the surface.
+- <strong>never closer</strong>: a hard limit. The ends are exempt, since that is where
+  it touches.
+- <strong>min bend radius</strong>: straight runs are fine, but every bend is at least
+  this round.
+- <strong>straight between bends</strong>: to bend the route from real tube or bar, set
   the bend radius to the bending die's and this to the straight the
   bender's clamp needs: runs too short to hold both bends and the clamp
-  are flagged under the route.</li>
-<li><strong>Lay it on the surface…</strong>: the route's points joined OVER the part they
+  are flagged under the route.
+- <strong>Lay it on the surface…</strong>: the route's points joined OVER the part they
   sit on - the shortest way across its surface, a tube's radius off it
   (plus the "never closer" gap) - made of straights and bends at the bend
   radius, a gentle curve as several small bends. It is built as STACKED
@@ -3663,26 +3661,25 @@ or remove a corner, pick the points again.</p>
   stays editable, and the pieces meet in the middle of a straight. The route
   itself is hidden. A tube can only approximate a surface curved two ways;
   the bending tool (⌒) reads the pieces as one tube and tells you how far
-  it strays.</li>
-<li><strong>direction</strong> with its rules:</li>
-<li><strong>one way</strong>: never go back against the direction.</li>
-<li><strong>max lean</strong>: never lean more than this from the direction.</li>
-<li><strong>min slope</strong>: e.g. a drain that is never flat.</li>
-<li><strong>ends</strong>: <strong>at the point</strong> you clicked, or only on the plane it sits on:
+  it strays.
+- <strong>direction</strong> with its rules:
+  - <strong>one way</strong>: never go back against the direction.
+  - <strong>max lean</strong>: never lean more than this from the direction.
+  - <strong>min slope</strong>: e.g. a drain that is never flat.
+- <strong>ends</strong>: <strong>at the point</strong> you clicked, or only on the plane it sits on:
   <strong>anywhere on its surface's plane</strong>, or <strong>anywhere at its height</strong>. The
-  route then arrives wherever on that plane is easiest.</li>
-<li><strong>cling</strong>: within this distance of a surface the route may break the
+  route then arrives wherever on that plane is easiest.
+- <strong>cling</strong>: within this distance of a surface the route may break the
   direction rules, creeping along it like a vine - under a lip, along
-  the floor, into a crevasse. In free air the rules hold.</li>
-<li><strong>inside the part - a channel</strong>: runs <em>through</em> the parts instead of
+  the floor, into a crevasse. In free air the rules hold.
+- <strong>inside the part - a channel</strong>: runs <em>through</em> the parts instead of
   around them and is cut out of them: the route turns negative and joins
   the part it starts on. <strong>keep away</strong> is then the wall it leaves to the
   outside. Both ends run on a little past the surface so the channel
-  opens cleanly. (Holes already cut into the part are not avoided yet.)</li>
-<li><strong>leaves</strong> / <strong>arrives</strong>: free, square to the surface, vertical,
-  horizontal, or along or against the direction.</li>
-<li><strong>stay above the floor</strong>.</li>
-</ul>
+  opens cleanly. (Holes already cut into the part are not avoided yet.)
+- <strong>leaves</strong> / <strong>arrives</strong>: free, square to the surface, vertical,
+  horizontal, or along or against the direction.
+- <strong>stay above the floor</strong>.</p>
 <p>If no route exists under the rules, it says so and keeps the last one;
 relax a rule or add a point to pass through.</p>
 <h4 id="drawing-a-route-by-hand">Drawing a route by hand</h4>
@@ -3711,7 +3708,7 @@ spike), be a flat ribbon, or cut in as a groove when it is negative.</p>
   or open the loop. Points drawn on a part stay with that part when it
   moves or is posed.</li>
 </ul>
-<h4 id="generate">Generate: clouds, rocks, crystals, gemstones, grass</h4>
+<h4 id="generate-clouds-rocks-crystals-gemstones-grass">Generate: clouds, rocks, crystals, gemstones, grass</h4>
 <p>The <strong>generate</strong> icon (✨, in the view's icons beside the morph shapes)
 opens a gallery of things to make, each shown as a picture. Each one
 made from a <strong>seed</strong>: the same seed and settings make the same one again
@@ -3723,7 +3720,10 @@ with the same settings, in the same place.</p>
 <ul>
 <li><strong>cloud</strong>: a cumulus heaped from big puffs with smaller puffs on them,
   on a flat base, in the cloud material. A render fills it as a real
-  cloud. No lights are added. Settings: size, puffs, towering, flat base.</li>
+  cloud. No lights are added. Settings: size, puffs, towering, flat base.
+  <strong>Start from: plain cage to model</strong> gives a simple SubD cage instead -
+  a squat ball of a few faces, already in the cloud material - to push and
+  pull into any cloud yourself.</li>
 <li><strong>rock</strong>: a <strong>pebble</strong> worn smooth, a <strong>boulder</strong> broken by planes
   with its edges worn or sharp, a <strong>jagged</strong> rock of sharp shards grown
   together, or <strong>layered</strong> stone: slabs stacked with crisp ledges
@@ -3858,7 +3858,7 @@ or one freed into 3D), and the scale graph tapers them all.</p>
 <li>Presets: a hair braid, a loose plait, a three-strand rope, a cord.</li>
 </ul>
 <p>The strands stay separate solids in one part. Where they press together
-they overlap a little, as soft strands do; a slicer joins them when you
+they overlap a little, as soft strands do; the printing software joins them when you
 print. A sweep is a coil or a braid, not both.</p>
 <h4 id="a-sweeps-spine-freed-into-3d">A sweep's spine freed into 3D</h4>
 <p>Any sweep can leave its flat spine: click <strong>free the spine into 3D</strong> in
@@ -7052,13 +7052,10 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#animation-helpers">Clean up keys</a></li>
 <li><a href="#the-lattice-node">Clear</a></li>
 <li><a href="#drawing-a-spine-or-a-profile">Click</a></li>
-<li><a href="#routes">Click a +</a></li>
-<li><a href="#routes">Click a point</a></li>
 <li><a href="#circular-arcs">Click a segment</a></li>
 <li><a href="#circular-arcs">Click an arc</a></li>
 <li><a href="#drawing-on-the-surface">Click points</a></li>
 <li><a href="#coils-springs-threads-shells-and-horns">Climb</a></li>
-<li><a href="#routes">Cling</a></li>
 <li><a href="#animation">Clips and blocks</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Close an opening</a></li>
 <li><a href="#a-stack-of-sweeps-from-cuts">Close the ends</a></li>
@@ -7103,7 +7100,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#stats-and-checks">Design rules</a></li>
 <li><a href="#twist-and-roll">Dials</a></li>
 <li><a href="#direct-editing-push-and-pull-the-model-itself">Direct editing</a></li>
-<li><a href="#how-the-model-is-drawn">Direction</a> <a class="more" href="#routes">2</a> <a class="more" href="#stats-and-checks">3</a></li>
+<li><a href="#how-the-model-is-drawn">Direction</a> <a class="more" href="#stats-and-checks">2</a></li>
 <li><a href="#stats-and-checks">Direction view</a></li>
 <li><a href="#speed-and-quality-settings">Display detail</a></li>
 <li><a href="#the-skeleton-s-node">Distance links</a></li>
@@ -7114,7 +7111,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#draft-sides-that-lean-so-it-comes-out-of-a-mould">Draft</a></li>
 <li><a href="#draft-mode-when-the-scene-gets-heavy">Draft mode</a></li>
 <li><a href="#effects-where-they-are-and-the-preview">Drafts</a></li>
-<li><a href="#drawing">Drag</a> <a class="more" href="#drawing-a-spine-or-a-profile">2</a> <a class="more" href="#node-groups">3</a> <a class="more" href="#when-a-fillet-will-not-take">4</a></li>
+<li><a href="#drawing">Drag</a> <a class="more" href="#drawing-a-spine-or-a-profile">2</a> <a class="more" href="#node-groups">3</a> <a class="more" href="#drawing-on-the-surface">4</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Drag a point</a></li>
 <li><a href="#circular-arcs">Drag a segment</a></li>
 <li><a href="#direct-editing-push-and-pull-the-model-itself">Drag a side face</a></li>
@@ -7148,7 +7145,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-eggshell-mould">Eggshell mould</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Emits</a></li>
 <li><a href="#parts-catalogue">Enclosures and fixings</a></li>
-<li><a href="#routes">Ends</a></li>
 <li><a href="#energy-bursts">Energy bursts</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Eraser</a></li>
 <li><a href="#apply-a-scale-to-the-drawings">Even scale</a></li>
@@ -7200,7 +7196,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#ik-a-chain-that-reaches">Foot roll</a></li>
 <li><a href="#particles">Force fields</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Forces</a></li>
-<li><a href="#when-a-fillet-will-not-take">Forcing it</a></li>
 <li><a href="#muscles-fat-and-bone-under-the-skin">Forearm that twists</a></li>
 <li><a href="#the-lattice-node">Form</a></li>
 <li><a href="#animation">Formulas</a></li>
@@ -7279,7 +7274,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-lattice-node">Infill</a></li>
 <li><a href="#the-lattice-node">Infill and surface patterns</a></li>
 <li><a href="#materials-and-textures">Inner colour</a></li>
-<li><a href="#routes">Inside the part</a></li>
 <li><a href="#reliefs-a-picture-or-a-height-map-raises-a-face">Invert</a></li>
 </ul>
 <h4 id="idx-J">J</h4><ul>
@@ -7291,10 +7285,8 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#rigid-bodies-physics">Joints survive</a></li>
 </ul>
 <h4 id="idx-K">K</h4><ul>
-<li><a href="#routes">Keep away</a></li>
 <li><a href="#animation-helpers">Keep balance while posing</a></li>
 <li><a href="#keep-only-what-s-inside">Keep only what&#x27;s inside</a></li>
-<li><a href="#when-a-fillet-will-not-take">Keep proportions</a></li>
 <li><a href="#mirroring-an-object">Keep the original</a></li>
 <li><a href="#keep-this-frame-as-a-part">Keep this frame as a part</a></li>
 <li><a href="#weights-points-shared-between-bones">Keeping the volume</a></li>
@@ -7312,7 +7304,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#animation">Layers</a> <a class="more" href="#painting-on-a-part">2</a></li>
 <li><a href="#routes">Leaf</a></li>
 <li><a href="#follow-through-balance-and-walking">Lean</a></li>
-<li><a href="#routes">Leaves</a></li>
 <li><a href="#placing-objects-exactly">Length</a></li>
 <li><a href="#draft-mode-when-the-scene-gets-heavy">Lens</a> <a class="more" href="#exporting">2</a></li>
 <li><a href="#light-streaks-stars-rays-lens-flares">Lens flare</a></li>
@@ -7341,7 +7332,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#liquids">Liquids</a></li>
 <li><a href="#liquids">Liquids push parts</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">List</a></li>
-<li><a href="#routes">Live</a> <a class="more" href="#face-capture-onto-morph-shapes">2</a></li>
+<li><a href="#face-capture-onto-morph-shapes">Live</a></li>
 <li><a href="#guides-measuring-to-another-object">Live reference that moves</a></li>
 <li><a href="#flex-parts">Living hinge</a></li>
 <li><a href="#what-gets-exported">Locked</a></li>
@@ -7368,7 +7359,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#machining-g-code-for-a-cnc">Material and stock</a></li>
 <li><a href="#materials-and-textures">Materials and textures</a></li>
 <li><a href="#materials-and-textures">Materials inside a combine</a></li>
-<li><a href="#routes">Max lean</a></li>
 <li><a href="#parts-catalogue">Mechanisms</a></li>
 <li><a href="#melting-ice-candles-chocolate">Melting</a></li>
 <li><a href="#slime-one-icon-for-all-of-it">Membranes</a></li>
@@ -7377,8 +7367,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#speed-and-quality-settings">Mesh export</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Metal</a></li>
 <li><a href="#importing-cad-parts-and-meshes">Method</a></li>
-<li><a href="#routes">Min bend radius</a></li>
-<li><a href="#routes">Min slope</a></li>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Mirror</a> <a class="more" href="#mirroring-an-object">2</a> <a class="more" href="#muscles-fat-and-bone-under-the-skin">3</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Mirror editing</a></li>
 <li><a href="#a-qr-code">Mirrored</a></li>
@@ -7405,7 +7393,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#routes">Nature</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Near side only</a></li>
 <li><a href="#offset-and-mirror-a-drawing-how-to-hollow-something">Negative offset</a></li>
-<li><a href="#routes">Never closer</a></li>
 <li><a href="#parts-catalogue">New</a></li>
 <li><a href="#node-groups">Node groups</a></li>
 <li><a href="#nodes">Nodes</a></li>
@@ -7416,7 +7403,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <h4 id="idx-O">O</h4><ul>
 <li><a href="#exporting">OBJ</a></li>
 <li><a href="#arrays-along-a-curve-or-on-a-surface">Object being repeated</a></li>
-<li><a href="#when-a-fillet-will-not-take">Objects that barely touch</a></li>
 <li><a href="#offset-and-mirror-a-drawing-how-to-hollow-something">Offset and mirror a drawing</a></li>
 <li><a href="#assets">Online library</a></li>
 <li><a href="#motion-capture">Onto the skeleton</a></li>
@@ -7637,14 +7623,12 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#a-stack-of-objects">Stack of objects</a></li>
 <li><a href="#a-stack-of-sweeps-from-cuts">Stack of sweeps from cuts</a></li>
 <li><a href="#stacked-sheets">Stacked sheets</a></li>
-<li><a href="#when-a-fillet-will-not-take">Stacking blends</a></li>
 <li><a href="#bodies-and-animals">Standard humanoid limits</a></li>
 <li><a href="#light-streaks-stars-rays-lens-flares">Star</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Start from</a></li>
 <li><a href="#rigid-bodies-physics">Start push</a></li>
 <li><a href="#assets">Starter shelf</a></li>
 <li><a href="#stats-and-checks">Stats and checks</a></li>
-<li><a href="#routes">Stay above the floor</a></li>
 <li><a href="#exporting">STEP</a></li>
 <li><a href="#importing-cad-parts-and-meshes">STEP, IGES, BREP</a></li>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Stick ends</a></li>
@@ -7654,14 +7638,12 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#routes">Stone wall</a></li>
 <li><a href="#animation">Stopping and carrying on</a></li>
 <li><a href="#morph-shapes-and-the-morph-manager">Store shape</a></li>
-<li><a href="#routes">Straight between bends</a></li>
 <li><a href="#wrapping-a-part-onto-a-surface">Straight down</a></li>
 <li><a href="#direct-editing-push-and-pull-the-model-itself">Straight side</a></li>
 <li><a href="#light-streaks-stars-rays-lens-flares">Strength</a> <a class="more" href="#morph-shapes-and-the-morph-manager">2</a> <a class="more" href="#stats-and-checks">3</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Stretch</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Strip</a></li>
 <li><a href="#rendering">Studio reflections</a></li>
-<li><a href="#routes">Style</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">SubD</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">SubD box</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">SubD over a part</a></li>
@@ -7702,7 +7684,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#routes">Tree</a></li>
 <li><a href="#keep-only-what-s-inside">Trim blends</a></li>
 <li><a href="#assemblies-joints-between-parts">Try it</a></li>
-<li><a href="#routes">Tube radius</a></li>
 <li><a href="#hair-in-volumes-a-sweep-filled-with-hair">Turned</a></li>
 <li><a href="#slime-one-icon-for-all-of-it">Turned into slime</a></li>
 <li><a href="#coils-springs-threads-shells-and-horns">Turns</a></li>
@@ -7737,7 +7718,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#actions-whole-moves">Walk styles and speed</a></li>
 <li><a href="#the-lattice-node">Walls</a></li>
 <li><a href="#stats-and-checks">Walls and cavities</a></li>
-<li><a href="#routes">Wander</a></li>
 <li><a href="#make-it-with-ai">Want it different?</a></li>
 <li><a href="#water-surfaces-waves-and-ripples">Water surfaces</a></li>
 <li><a href="#water-surfaces-waves-and-ripples">Waves</a></li>
