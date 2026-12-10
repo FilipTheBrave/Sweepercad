@@ -298,8 +298,8 @@ for printing). <strong>Starts</strong>: gradually (the default) - a bolt's tip i
 a half, so the thread grows in instead of starting as a sharp full tooth, and a nut's hole gets a
 countersunk entry so the bolt finds it; gradually at both ends; or cut straight off. With a straight
 part selected it takes that part's start, direction and length - draw the shank, then add its
-thread; otherwise it stands on the origin along Z. (Under the <strong>−</strong> icons the thread
-cutter's place is now the <strong>screw hole</strong>; the inside thread is one of its kinds.)</p>
+thread; otherwise it stands on the origin along Z. (Under the <strong>−</strong> icons the inside thread is one of the
+<strong>screw hole</strong>'s kinds.)</p>
 <p><strong>The same gestures on every graph.</strong> Click a point to select it (and drag
 it). <strong>Double-click</strong> on the curve to insert a point there, or in empty
 space on an open curve to add one at the end - a new point matches the one
@@ -668,7 +668,10 @@ then takes the parts that are off, fits each on its own and gives the bend that 
 a dashed line on the part to bend about, its angle, an arrow showing which way and how far, and
 how much of that piece then fits. A piece that no single bend brings home is called what it is
 more likely to be - a dent, a bulge or missing material.</p>
-<p><em>Match photos of the print</em> does the same with photos instead of a scan. <strong>Match from the camera</strong> does it live: a webcam picture, the part on a plain background, one click on it. The photos (or the camera) are checked against the selected object, every object in the scene, or <strong>a folder of designs</strong>.
+<p><em>Match photos of the print</em> does the same with photos instead of a scan. <strong>Match from the camera</strong> does
+it live: a webcam picture, the part on a plain background, one click on it. The photos (or the
+camera) are checked against the selected object, every object in the scene, or <strong>a folder of
+designs</strong> - a build's parts, or the nest step's <em>nested</em> folder.
 Pick one or more photos and click on the part in each; the part's outline
 is cut out of the photo (a plain background behind it helps), and for each
 photo the camera is found - where it looked from, its roll and its field
@@ -681,6 +684,22 @@ chooses whether they are compared with the selected object or with every
 object in the scene, ranked. A photo shows the outline only, and a
 symmetric part can fit from more than one side: more photos from other
 sides check more.</p>
+<!-- feature:orient -->
+<p><strong>Part orienter.</strong> The stats panel's section of that name turns a part to
+the way up that scores best on what you weigh. Each criterion has a
+slider (0 = it does not count): smallest footprint, largest area on the
+floor, lowest height, smallest bounding box, smoothest layer transitions,
+the smallest overall cross-section (its biggest layer),
+least overhang (from the angle you set), fewest islands, least cupping
+(hollows facing up, or facing the floor), most stable (how far it can lean
+before it tips), centre of gravity over the middle of its base, and the
+lowest centre of gravity. Size limits per axis are not weights: a way up
+that does not fit is not offered. <em>Ignore detail below</em> leaves struts,
+pores and fins thinner than that out of the judgement, so a lattice part
+is oriented by its body. <em>Find the best orientation</em> works on the selected
+part(s), or every part when nothing is selected; with one part you get a
+short list, best first - double-click another to turn the part to it. The
+part turns about its centre of gravity and, ticked, lands on the floor.<!-- /feature --></p>
 <p><strong>Layer jumps.</strong> Under the cross-section graph: the height to measure
 over and the change (in % of the section's area) that is too much. The
 graph gets a strip from cool to red, and the stretches past the threshold
@@ -2099,8 +2118,8 @@ input joins with its <strong>flat end that faces the others</strong> (a sweep's 
 end), and the bridge leaves every one of them <strong>tangent</strong>: the result is one
 solid with no seam to round.</p>
 <p><strong>The = does this by itself</strong> for parts that stand apart (see <em>Bridging
-under =</em>), so the bridge node is no longer in the toolbars; a file that has
-one keeps it, with the same dials and ports. A bridge has a port for every
+under =</em>), so the bridge node is not in the toolbars; a bridge in a file
+keeps its dials and ports. A bridge has a port for every
 input and <strong>one free port</strong> below them - wire another object into it to
 add it, or drag a wire off a port to take that input out again.</p>
 <p><strong>One input</strong> closes its end with a smooth <strong>dome</strong>, tangent all round - a
@@ -2686,9 +2705,13 @@ its direction. Let go and the faces under it are shaped by the letters, and
 a small panel opens under it: <strong>type the text</strong>, pick its <strong>font</strong>, <strong>B</strong> for
 bold, <strong>raised / sunk</strong> and how <strong>deep</strong> - the part follows a moment after
 you stop typing (a build takes a few seconds). Enter, or ✓, closes the panel.</p>
-<p>It is a <strong>relief on the part's own faces</strong>, the same as <em>Relief or pattern</em>
-on the face nets: no new object, and the part stays <strong>exact CAD</strong> - it
-exports to STEP with the letters in it. The text runs over every face its
+<p>On a <strong>flat face</strong> the letters are <strong>exact</strong>: their own outlines, the font's
+curves, pushed straight out of the face (or cut into it) - sharp edges, true
+letter shapes, the holes in an "o" kept - and cut off where the face ends.
+On a <strong>curved face</strong> it is a <strong>relief on the part's own faces</strong>, the same as
+<em>Relief or pattern</em> on the face nets, so the letters follow the curve. Either
+way there is no new object, and the part stays <strong>exact CAD</strong> - it exports to
+STEP with the letters in it. The text runs over every face its
 frame falls on. The letters fit the frame you dragged: a longer text has
 smaller letters. Like every relief their edges are softly rounded, and they
 read from about 6 mm tall on a hand-sized part.</p>
@@ -2700,7 +2723,7 @@ again, and <strong>×</strong> beside it takes it off. Each is one undo.</p>
 as they were. For letters as separate exact parts, see <strong>text</strong> in the parts
 catalogue.)</p>
 <hr /></section>
-<section class="sec" id="machine-parts-nozzles-gears-pulleys-a-snap-fit"><h3>Machine parts — nozzles, gears, pulleys, a snap fit</h3><p>The <strong>machine parts</strong> - now in Make › <strong>parts</strong>, the catalogue - make a whole part from one form, as
+<section class="sec" id="machine-parts-nozzles-gears-pulleys-a-snap-fit"><h3>Machine parts — nozzles, gears, pulleys, a snap fit</h3><p>The <strong>machine parts</strong> - in Make › <strong>parts</strong>, the catalogue - make a whole part from one form, as
 ordinary objects (a sweep, or a few in a combine): afterwards edit their
 graphs, move them, cut them, give them a draft like anything else. Each
 form says the numbers worth knowing as you type. From a script:
@@ -3990,14 +4013,16 @@ part of your model - not just something to look at.</p>
   lost - into a light cage of four-sided faces, whose points are laid back
   on the mesh. Each of those faces is one CAD patch: many times fewer than
   the mesh had faces. It goes on merging for as long as the smooth surface
-  stays as close to the mesh as the <strong>detail</strong> you chose asks, so a plain
-  shape ends with few patches and a detailed one with more. The note after
-  the import says how many faces it had and how many patches it has now.
+  stays as close to the mesh as the <strong>detail</strong> you chose asks (about a
+  thousandth of the part's size on average at Standard), so a plain shape
+  ends with few patches and a detailed one with more. The note after the
+  import says how many it had and how many it has now.
   A coarse cage - a low-poly model that stands for the smooth shape - is
   never simplified: it comes in face for face.
   <strong>Every face</strong>, the last detail choice, keeps a quad mesh's own faces as
-  the cage, however fine: its holes are closed where they are and the
-  smooth surface is made to pass through its points.
+  the cage, however fine: its holes are closed where they are, a
+  many-sided end face becomes quads, and the smooth surface is made to
+  pass through its points.
   The status bar says what was done. Sharp edges come out rounded - it is
   a smooth surface.</p>
 </li>
@@ -4013,12 +4038,16 @@ part of your model - not just something to look at.</p>
 turn it, scale it, add it or cut with it. <strong>File &gt; Reload imported part
 from source</strong> re-reads the file and keeps where you put it.</p>
 <!-- feature:mesh_sweeps -->
-<h3>A mesh as editable sweeps (beta)</h3>
+<h4 id="a-mesh-as-editable-sweeps-beta">A mesh as editable sweeps (beta)</h4>
 <p>The third answer for an STL or OBJ, <strong>Editable sweeps</strong> - and <strong>Convert to
 sweeps…</strong> for a mesh already loaded as a reference (in the references list,
 and at the bottom of the <em>fit to mesh</em> menu) - rebuilds the mesh as ordinary
 SweeperCAD objects: sweeps and combines you edit like anything you drew.</p>
-<p><strong>Made for hard parts.</strong> Flat faces, holes, cylinders, drafts and roundings convert well. A mesh that reads as organic — a sculpted or scanned form that bends two ways nearly everywhere, like a hand or a face — is offered <strong>Draw SubD over it</strong> instead: the mesh stays as a reference and every point you place lands on it. <strong>Convert anyway</strong> is still there.</p>
+<p><strong>Made for hard parts.</strong> Flat faces, holes, cylinders, drafts and roundings
+convert well. A mesh that reads as organic - a sculpted or scanned form
+that bends two ways nearly everywhere, like a hand or a face - is offered
+<strong>Draw SubD over it</strong> instead: the mesh stays as a reference and every
+point you place lands on it. <strong>Convert anyway</strong> is still there.</p>
 <p><strong>Method: sections along the spines</strong> (the default). Every part of the mesh
 - the trunk and each limb or branch - becomes one sweep whose profiles are
 the mesh's own cross-sections, cut square to the part's centreline at
@@ -4100,7 +4129,7 @@ with bores come out well; a soft, sculpted shape (an arm, a figure) comes
 out recognisable but rough - each sweep has one profile at each end, and a
 long part that changes its shape along the way is simplified. For a
 sculpted mesh, the import's <strong>Smooth CAD surface</strong> answer follows it far
-better for now.</p>
+better.</p>
 <ul>
 <li><strong>A body and its limbs</strong> (a hand, a figure): the thick body is found first -
   everything thinner than about half of it is taken off - and every piece
@@ -4157,6 +4186,8 @@ as one group, laid out - one undo takes it back. A spine lies in one plane,
 so a limb that twists through 3D is flattened into its best plane (the
 status bar says which, and by how much).</p>
 <!-- /feature -->
+
+<hr />
 <p>An imported reference <strong>reloads when its file changes on disk</strong>.
 Export over the same file from Blender, ZBrush, a scanner, anything -
 and it updates here within a couple of seconds, with your section
@@ -4540,30 +4571,124 @@ auto-rig makes a humanoid.</p>
 later (and through C, D... on the way if you like) - it just slides. Then <strong>turn the keyed slide into a walk</strong>
 (Actions): the creature goes that way with your timing - steps on two legs (a run where it is fast), its gait on
 four or eight, a slither for a snake - feet planted under the path, turning with it.</p>
-<hr /></section><section class="sec" id="muscles-fat-and-bone-under-the-skin"><h3>Muscles, fat and bone under the skin</h3><p>The <strong>muscles icon</strong> (a flexed arm, beside the skeleton's) takes you straight there: into the skeleton's Bind with the muscles shown - placed and sized to the body the first time - and their tools and the fat brush in the bar. Click it again to hide them. The body must be weighted to the skeleton (skinned) first: muscles push its skin.</p>
-<p><strong>Muscles.</strong> A muscle runs from where it starts on one bone to where it ends on another and keeps its volume: when the joint brings its ends closer it shortens and thickens, pulled apart it thins. It pushes the skin over it out (or in) by how much it changed from the rest pose - at rest, with no tension, nothing moves, so the body stays exactly as you made it. Tight clothes weighted to the same bones swell with it.</p>
-<ul>
-<li><strong>✚ muscles</strong> places the main ones: biceps, triceps, forearms, deltoids, chest, buttocks, the fronts and backs of the thighs, calves.</li>
-<li><strong>Show</strong> draws them see-through, the body faint round them. Click a muscle's <strong>dot</strong> to choose it (yellow).</li>
-<li><strong>Shape</strong>: a spindle (biceps, calf), a fan (the chest, the deltoid) or a flat strap (the thighs). <strong>Depth</strong>, <strong>width</strong> and <strong>bulge</strong> set its size and how strongly it swells.</li>
-<li>A fan is <strong>one wedge-shaped sheet</strong>, as a real chest muscle is: wide and fairly thin along its origin, thickest before its middle, narrowing into a flat tendon. It starts from a <strong>line of points, each on its own bone</strong>: the chest runs along the breastbone and the collarbone and ends on the upper arm. <strong>Origin point +</strong> adds a point; drag it onto the next bone.</li>
-<li><strong>Sections along its length</strong>: a teardrop, a long tendon, two bellies, an even strap, or five stations set by hand. The <strong>cross-section</strong> icon opens a small window where you drag the outline's points - flat against the bone, a crest, or your own.</li>
-<li><strong>Draw a muscle</strong>: click on the body where it starts, then where it ends. It attaches to the bones nearest to each click; <strong>starts on</strong> and <strong>ends on</strong> list the bones to choose another, and dragging an end near another bone attaches it there. The chosen muscle's ends are tied to their bones in the view by dashed lines with the bones' names.</li>
-<li><strong>Guide points</strong> are the sleeves a muscle or its tendon runs through, as at the wrist: it turns the corner with the joint instead of cutting straight across it.</li>
-<li><strong>Wrap with the twist</strong> (optional, per muscle): along a bone that twists along its length - a forearm turning the hand over - the muscle winds round it instead of running straight.</li>
-<li><strong>Tension</strong> flexes a muscle without moving a joint; <strong>key</strong> it at the clock and it tenses and relaxes over the clip. <strong>Flex as it bends</strong> tenses it by itself as its joint closes.</li>
-<li><strong>Tendon mm</strong> makes its tendon stand out under the skin as it tenses.</li>
-<li><strong>Mirror</strong> copies the chosen muscle to the body's other side.</li>
-</ul>
-<p><strong>In any pose.</strong> Muscles are kept in the skeleton's rest pose, but you need not work there: in Pose, draw a muscle or drag its ends on the body as it stands - a triceps is easiest on a bent arm. <strong>Slack in this pose</strong> and <strong>Tense in this pose</strong> mark the two ends of a muscle's range: pose the body so it hangs loose and click the first, pose it fully flexed and click the second; in between it goes from relaxed to flexed by itself.</p>
-<p><strong>Fat.</strong> The <strong>fat brush</strong> paints fat on the skin - thicker with each stroke, Shift takes it off. Fat softens the muscles beneath it, <strong>jiggles</strong> as the body moves (lagging, overshooting, settling - as firm and as quickly settling as you set) and <strong>sags</strong> towards the floor as the body leans or lies down. Standing as modelled, it changes nothing. The jiggle runs while the clock runs - played or filmed.</p>
-<p><strong>Three icons.</strong> Muscles, fat and hard places each have an icon beside the skeleton's. Each opens its own tools in a small block at the side; the three buttons at its top switch between them.</p>
-<p><strong>The skin lies over muscles and bone.</strong> Skin that would lie inside a muscle or a hard place is lifted onto its outer side. A muscle is never seen through the skin, a bent elbow shows as a corner, and a muscle made bigger than the limb lifts the skin over it - at rest too, so muscles shape the body. Muscles you place or draw are set just under the skin, so placing them changes nothing. The <strong>skin over</strong> step turns it off at 0. A muscle from one bone to the next, like a biceps, keeps its belly along its bone as the joint bends; only its tendon swings over.</p>
-<p><strong>Fat as a soft lump.</strong> Model a shape, paint fat over it, and in Pose it is let go: it hangs by its weight, keeps its volume, spreads when laid flat, rests on the body under it, on other fat and on other parts, and bounces and settles while the clock runs. Build and Bind show the body as you modelled it. Thin fat holds on to the body by itself and thick fat is free; the <strong>pin</strong> brush fastens thick fat where it should stay. Its settings: <strong>mass</strong>, <strong>stiffness</strong>, <strong>inner tension</strong> (low can wrinkle, high moves as one smooth mass), <strong>skin</strong>, <strong>volume</strong>, <strong>inflate</strong>, <strong>damping</strong>, and <strong>modelled hanging</strong> (0: modelled weightless, so it hangs standing too; 1: modelled as it hangs, so only the change counts). Setting <strong>soft lump</strong> to 0 gives the simple sag and jiggle. Clothes weighted to the same skeleton and lying on the body go with the fat under them and stay as far off the skin as they were modelled.</p>
-<p><strong>Fat bodies.</strong> In the fat tools, <strong>put in a fat body</strong>: two clicks on the body put a full round shape under the skin, like a water balloon, on the bone nearest the first click. The skin is lifted over it - in Bind too, since it is modelling - and what it lifts is fat: in Pose it hangs, keeps its volume and bounces. Choose it by its dot and shape it with the muscles' tools: its ends, depth, width and outline. Two bodies close together still merge into one mound.</p>
-<p><strong>Hard places by hand.</strong> In the hard places' tools, two clicks on the body draw a bone under the skin, carried by the bone nearest the first click.</p>
-<p><strong>A forearm that twists.</strong> Make the bone a multi-bone and press <strong>twist only</strong> beside its segments. It stays straight and turns at its joint as one piece, and only its twist is spread along it.</p>
-<p><strong>Bone under the skin.</strong> Hard places - hip crests, collarbones, elbows, kneecaps, shins - are short rods on one bone, drawn ivory. The skin over them does not swell, jiggle or sag, and goes exactly where that bone goes. The starter set places them; for your own, draw a muscle and choose the shape <strong>bone</strong>.</p>
+<hr /></section><section class="sec" id="muscles-fat-and-bone-under-the-skin"><h3>Muscles, fat and bone under the skin</h3><p>The <strong>muscles icon</strong> (a flexed arm, beside the skeleton's and the skin's) takes you straight there: into the
+skeleton's Bind with the muscles shown - placed and sized for you the first time - and their tools and the fat
+brush in the bar. Click it again to hide them.</p>
+<p>In <strong>Bind</strong>, the muscle row: <strong>✚ muscles</strong> places a body's main muscles on its bones and sizes them to the skin
+round them - biceps, triceps, forearms, deltoids, chest, buttocks, the fronts and backs of the thighs, calves. A
+muscle runs from where it starts on one bone to where it ends on another and keeps its volume: when the joint
+brings its ends closer it shortens and thickens, pulled apart it thins. It pushes the skin over it out (or in) by
+how much it changed from the rest pose - in the rest pose, with no tension, nothing moves, so the body stays exactly
+as you made it. Where two overlap, the skin takes their pushes together without stacking them into a lump. Only
+skin that the muscle's own bones move is pushed, and tight clothes weighted to the same bones swell with it.</p>
+<p>Shapes: a <strong>spindle</strong> (round, thickest in its belly - biceps, calf), a <strong>fan</strong> (from a line to a point - the chest
+from the breastbone, the deltoid round the shoulder, the buttock - its fibres each pushing, so it swells as a sheet)
+or <strong>flat</strong> (a wide strap - the thighs). <strong>Show</strong> draws them see-through, the body faint round them; click a
+muscle's <strong>dot</strong> to choose it (yellow), then its <strong>shape</strong>, <strong>depth</strong>, <strong>width</strong> (across, against its depth),
+<strong>bulge</strong> (how strongly it swells as it shortens; 1 is its volume alone) and <strong>tension</strong> (flexed without moving a
+joint - also in Pose) and <strong>flex as it bends</strong> (it tenses by itself as its joint closes, the way a bent arm holds
+rather than hangs; 0 leaves only its volume). <strong>Skin slide</strong> lets the skin glide over the muscles: a bulge rises
+smoothly from the skin round it instead of only right over the muscle. <strong>Draw a muscle</strong> makes your own: click on the body where it starts, then where it ends - it is set under the skin
+there, attached to the bone nearest to each click. Which bones carry it is yours to choose: <strong>starts on</strong> and
+<strong>ends on</strong> list the skeleton's bones (the joint between the two is the one that makes it swell), the chosen
+muscle's ends are tied to their bones in the view by dashed lines with the bones' names, and dragging an end near
+another bone attaches it there. <strong>Mirror</strong> copies the chosen muscle - shape, size, ends - to the body's other side.
+<strong>Key</strong> sets its tension at the clock: move the clock, set the tension, key again, and it tenses and relaxes over
+the clip. Fans and flat muscles lift the skin along their own outward side, so a chest swells forward as a sheet.
+A fan is <strong>one wedge-shaped sheet</strong>, as a real chest muscle is: wide and fairly thin along its origin, thickest before its middle, narrowing into a flat tendon where it ends. A fan's origin is a <strong>line of points, each on its own bone</strong>: the chest starts along the breastbone and out along
+the collarbone, and ends on the upper arm. <strong>Origin point +</strong> adds a point to the line - drag it onto the next bone
+and it is carried by that bone - and ✕ beside it takes the last one off. A muscle's <strong>sections along its length</strong>
+are yours too: a spindle, a teardrop (its belly near one end), a long tendon, two bellies or an even strap, or each
+of five stations (start, ¼, middle, ¾, end) set by hand, a smooth curve through them; <strong>width</strong> makes every section
+an oval. Its <strong>cross-section</strong> can be drawn: the section icon opens a small window with the outline - the skin
+above, the bone below - and a point to drag in or out every 30°. Ready shapes: round, a <strong>D</strong> (flat against the
+bone), a <strong>ridge</strong> (a crest outward), a <strong>kidney</strong> (hollow towards the bone), a <strong>lens</strong> (thin edges). <em>Both sides
+alike</em> moves a point's twin with it. The muscle is drawn with that section, and it pushes the skin by it: further
+where the section reaches further.
+<strong>Guide points</strong> are the sleeves a muscle or its tendon runs through, as at the wrist: a point on its course,
+carried by its own bone, that it must pass through - so it turns the corner with the joint instead of cutting
+straight across it, and its length (and so its swelling) follows that course. <strong>Guide point +</strong> adds one on its
+longest stretch; drag it to the joint (it rides on the bone nearest to it), ✕ beside takes the last off. The starter
+forearm muscles run through one at the wrist, the front thigh muscles over the knee. <strong>Wrap with the twist</strong> (optional, per muscle): where a muscle lies along one bone that twists along its
+length - a forearm turning the hand over - it winds round the bone with the twist instead of running straight.
+<strong>Tendon mm</strong> makes its tendon
+stand out under the skin as it tenses - a thin cord over the last <strong>tendon length</strong> of the muscle, rising that many
+mm at full tension (it needs a cage fine enough there to show a cord a few mm wide).
+<strong>Hard places</strong> are bone just under the skin - a hip crest, a collarbone, an elbow, a kneecap, a shin. A hard place
+is a short rod on one bone (the shape <strong>bone</strong>, drawn ivory). The skin over it does not swell, jiggle or sag, and
+goes exactly where that bone goes, so those places stay hard and clear while the flesh round them moves. The
+starter set places hip crests, collarbones, elbows, kneecaps and shins; make your own by drawing a muscle and
+choosing the shape <strong>bone</strong>, then its bone, its ends and its <strong>depth</strong> (its radius). <strong>Bulge</strong> below 1 holds the
+skin less firmly.
+<strong>In any pose.</strong> Muscles are kept in the skeleton's rest pose, but you need not work there: in <strong>Pose</strong>, draw a
+muscle on the body as it is posed, or drag its ends, and each point is carried back to the rest pose by its bone -
+a triceps is easiest drawn on a bent arm, a biceps on a straight one. <strong>Slack in this pose</strong> sets the length at
+which the chosen muscle is relaxed: pose the body so it hangs loose and click; its swelling and flexing are counted
+from that length (click again: slack at the rest pose). <strong>Tense in this pose</strong> marks the other end of its range: pose
+the body so the muscle is fully flexed and click; between its slack pose and that one it goes from relaxed to fully
+flexed by itself (click again to clear it). What a muscle pushes is always the change from the rest
+pose, so the body as modelled never changes.
+<strong>Ends</strong> shows where it starts and ends as handles to drag; ✕ takes it off (none chosen:
+all). Muscles are saved with the skeleton.</p>
+<p><strong>Fat</strong>, in the same bar: the <strong>fat brush</strong> paints it on the body's skin - each stroke adds a third of the
+<strong>fat mm</strong> asked, up to it, with a <strong>brush</strong> of the size set; Shift-drag takes it off, ✕ takes it all off. Fat
+never flexes. It <strong>softens</strong> the muscles beneath it (a thick layer blurs and lowers their bulge, a thin one shows
+it crisply), it <strong>jiggles</strong> - lagging behind when the body moves, overshooting and settling, as <strong>firm</strong> and as
+quickly settling as you set, by its thickness (a belly, a chest, cheeks, the backs of the arms) - and it <strong>sags</strong>
+towards the floor as the body leans or lies down; standing as modelled it changes nothing. The jiggle runs when the
+clock runs (played or filmed); scrubbing back starts it again at rest. Tight clothes weighted to the same bones move
+with it.</p>
+<p>Fat <strong>touches things</strong> (the <strong>contact</strong> step, 0 to 1; 0 turns it off). As the body is posed, fatty skin is pressed
+out of the body's own limbs (an arm against the chest, thigh against thigh), off other fat it runs into (the two
+sides of a chest keep apart) and out of the other visible parts in the scene (a table, a prop). It gives way by no
+more than its own thickness - what lies under it is not soft - and standing as modelled it changes nothing. It is
+a pressing-out, not a full soft body: the fat does not bulge sideways where it is squeezed.</p>
+<p><strong>Three icons beside the skeleton's</strong>: <strong>muscles</strong>, <strong>fat</strong> and <strong>hard places</strong>. Each opens the skeleton's Bind with
+its own tools; the three small buttons at the top of the block switch between them.</p>
+<p><strong>The skin lies over muscles and bone</strong> (the <strong>skin over</strong> step; switched on when you place or draw muscles, 0 turns
+it off). Skin that would lie inside a muscle or a hard place is lifted onto its outer side, measured on the smooth
+skin: a muscle is never seen through the skin, a bent elbow shows as a corner, and a muscle made bigger than the
+limb lifts the skin over it - at rest too, so muscles shape the body. Muscles you place or draw are set just under
+the skin, so placing them changes nothing. A muscle from one bone to the next (a biceps) gets a guide point just
+before the joint: its belly stays along its bone and only its tendon swings over.</p>
+<p><strong>Fat as a soft lump</strong> (the <strong>soft lump</strong> step; 0 gives a simple sag and jiggle). Model the shape, paint fat over it, and in Pose it is let go: it hangs by its weight, keeps its
+volume (pulled down it bulges below, laid flat it spreads), rests on the body under it, on other fat and on other
+parts, and when the clock runs it lags, swings and settles. Build and Bind show the body as modelled. Its settings:
+<strong>mass</strong> (how far gravity pulls it), <strong>stiffness</strong> (0 a bag of water, 1 firm), <strong>inner tension</strong> (low can wrinkle,
+high moves as one smooth mass), <strong>skin</strong> (how little the skin stretches), <strong>volume</strong>, <strong>inflate</strong> (fuller or
+emptier than modelled), <strong>damping</strong>, and <strong>modelled hanging</strong> (0: modelled weightless, it hangs standing too; 1:
+modelled as it hangs when standing, only the change counts). Thin fat holds on to the body by itself and thick fat
+is free; the <strong>pin</strong> brush fastens thick fat where it should stay. <strong>Clothes</strong> weighted to the same skeleton and lying
+on the body go with the fat under them and stay as far off the skin as they were modelled.</p>
+<p><strong>Fat bodies</strong> (in the fat tools: <strong>put in a fat body</strong>): two clicks on the body put a full round shape under the
+skin on the bone nearest the first click, like a water balloon. The skin is lifted over it - shown in Bind too, since
+it is modelling - and what it lifts is fat: in Pose it hangs, keeps its volume and bounces. Choose it by its dot and
+shape it with the muscles' tools: its ends, depth, width, outline, and <strong>round</strong> (0 a hill on the body, 1 a balloon
+standing on it, its sides overhanging). <strong>Firmer</strong> is that body's own firmness against the figure's fat settings: 1 as they
+say, 2 gives half as much to gravity and to a jolt (a belly beside a chest), 0.5 twice as much. Each body is its own volume: two side by side stay two, with a cleft, and
+rest against each other. A new fat body is taken as modelled the way it hangs when the figure stands (<strong>modelled
+hanging</strong> 1): standing it is exactly as you shaped it, and it hangs, spreads and falls to the side as the body
+bends or lies down. It starts soft and elastic (mass 2, stiffness 0.12, inner tension 0.45, skin stiffness 0.3, damping 0.6);
+firmer and lighter barely moves, softer and heavier is a water balloon. The skin needs points where a body stands: on a part of the
+body with few points the result is angular.</p>
+<p><strong>The skin</strong> over muscles, bone and fat has its own settings: <strong>skin tightness</strong> (loose hugs every lump and dips in
+between, tight spans from one to the next), <strong>skin thickness</strong> (how deep muscles and bone lie under it: thin shows
+every one as soon as it swells - a lean body - thick hides them) and <strong>skin stiffness</strong> (how little it stretches;
+it never stretches or gathers past a limit, so a hard landing does not tear or crumple it).</p>
+<p><strong>In motion</strong> the fat is carried with the body and thrown by its starts and stops: it lags as the body shoots up,
+floats while it falls, slams down on landing, bounces a few times and comes to rest. <strong>Swing</strong> scales this (1 is natural - soft tissue gives slowly to
+gravity but answers a jolt more stiffly - more is exaggerated, 0 it hardly lags).</p>
+<p><strong>Clothes over fat</strong>: a part worn over a fat body is clothes, not skin - it is not lifted again, it goes with the
+fat under it and stays off the skin. <strong>Clothes hold</strong> keeps the fat under what is worn close to where it was
+modelled (0 the clothes only go along, 1 held as in Lycra). <strong>Clothes squeeze</strong> presses the fat under what is worn
+tight in and together, and since the fat keeps its volume it comes out where nothing is worn: up, and towards the
+middle - the more of it the garment covers, the better this works. Both are one setting for the whole figure.
+Loose, simulated cloth bumps into each fat body as well as into the limbs.</p>
+<p><strong>Hard places by hand</strong>: in the hard places' tools, two clicks on the body draw a bone under the skin, carried by
+the bone nearest the first click.</p>
+<p><strong>A multi-bone that only twists</strong> (a forearm): the <strong>twist only</strong> button beside its segments (or every section's
+bend limit at 0). It then stays straight and turns
+at its joint as one piece, and only its end's twist is spread along it.</p>
 <hr /></section><section class="sec" id="the-skeleton-s-node"><h3>The skeleton's node</h3><p><strong>The skeleton's node.</strong> Each skeleton has a node in the node editor with a row for every bone, a socket on the
 left of each row and an arrow on its right. Drag any node's output - a part, a combine, an array, an import - onto a bone's row and it rides on that
 bone, kept where it stands; as many as you like on one bone. Press a bone's port to pick its last wire up: drop
@@ -4593,7 +4718,7 @@ a number to change it, double-click it to type one, click a word to pick from a 
 change goes to all of them; with symmetry on, the twin follows. Each setting has its own small icon, and hovering
 one says what it does. With follow-through on, <strong>more</strong> also shows its spring, weight, damping, elastic and recovery.
 On the row itself the same icons show what is set: sections (with their number), follow-through, and a bone that may
-not stretch. These settings are no longer on the Skeleton bar, which keeps the tools for building.</p>
+not stretch. These settings are not on the Skeleton bar, which keeps the tools for building.</p>
 <p><strong>A bone's two ports.</strong> Each bone's row has a round <strong>socket</strong> on its left - attach: drop a part's output or a point
 group's wire there and it rides on the bone - and an <strong>arrow</strong> on its right: the bone itself, into an IK's target or pole
 or a Link. The line over the rows says so, and hovering a port tells you. While you carry a wire only
@@ -7025,7 +7150,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#reliefs-a-picture-or-a-height-map-raises-a-face">Blank for a face</a></li>
 <li><a href="#bodies-and-animals">Bodies and animals</a></li>
 <li><a href="#importing-cad-parts-and-meshes">Body and its limbs</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Bone under the skin</a></li>
 <li><a href="#skeletons">Bone&#x27;s axes and limits</a></li>
 <li><a href="#the-skeleton-s-node">Bone&#x27;s two ports</a></li>
 <li><a href="#drawing-on-the-surface">Border where two parts meet</a></li>
@@ -7080,6 +7204,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#rigid-bodies-physics">Cloth</a></li>
 <li><a href="#routes">Clothes and figures</a></li>
 <li><a href="#materials-and-textures">Clothes from patterns</a></li>
+<li><a href="#muscles-fat-and-bone-under-the-skin">Clothes over fat</a></li>
 <li><a href="#routes">Cloud</a></li>
 <li><a href="#materials-and-textures">Clouds</a> <a class="more" href="#smoke-fire-and-explosions">2</a></li>
 <li><a href="#dust-and-cobwebs">Cobwebs</a></li>
@@ -7138,7 +7263,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#morph-shapes-and-the-morph-manager">Drag on the part</a></li>
 <li><a href="#lights">Drag the icon</a></li>
 <li><a href="#guides-measuring-to-another-object">Dragging</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Draw a muscle</a></li>
 <li><a href="#drawing">Drawing</a> <a class="more" href="#exporting">2</a></li>
 <li><a href="#routes">Drawing a route by hand</a></li>
 <li><a href="#drawing-a-spine-or-a-profile">Drawing a spine or a profile</a></li>
@@ -7215,7 +7339,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#ik-a-chain-that-reaches">Foot roll</a></li>
 <li><a href="#particles">Force fields</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Forces</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Forearm that twists</a></li>
 <li><a href="#the-lattice-node">Form</a></li>
 <li><a href="#animation">Formulas</a></li>
 <li><a href="#the-four-graphs">Four graphs</a></li>
@@ -7245,7 +7368,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#weights-points-shared-between-bones">Groups on the node</a></li>
 <li><a href="#grow-on-it-crystals-grass-frost-a-vine">Grow on it</a></li>
 <li><a href="#growing-arrays-spirals-pine-cones-trees-corals">Growing arrays</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Guide points</a></li>
 <li><a href="#guides-measuring-to-another-object">Guides</a> <a class="more" href="#placing-objects-exactly">2</a> <a class="more" href="#effects-where-they-are-and-the-preview">3</a></li>
 </ul>
 <h4 id="idx-H">H</h4><ul>
@@ -7386,7 +7508,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#speed-and-quality-settings">Mesh export</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Metal</a></li>
 <li><a href="#importing-cad-parts-and-meshes">Method</a></li>
-<li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Mirror</a> <a class="more" href="#mirroring-an-object">2</a> <a class="more" href="#muscles-fat-and-bone-under-the-skin">3</a></li>
+<li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Mirror</a> <a class="more" href="#mirroring-an-object">2</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Mirror editing</a></li>
 <li><a href="#a-qr-code">Mirrored</a></li>
 <li><a href="#mirroring-an-object">Mirroring an object</a></li>
@@ -7402,7 +7524,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Move</a></li>
 <li><a href="#moving-the-gizmo-for-a-moment">Moving the gizmo for a moment</a></li>
 <li><a href="#more-tools-for-building-and-posing">Moving the whole skeleton</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Muscles</a></li>
+<li><a href="#muscles-fat-and-bone-under-the-skin">Multi-bone that only twists</a></li>
 <li><a href="#muscles-fat-and-bone-under-the-skin">Muscles, fat and bone under the skin</a></li>
 <li><a href="#routes">Mushroom</a></li>
 </ul>
@@ -7576,7 +7698,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#stats-and-checks">Seams</a></li>
 <li><a href="#routes">Seashell</a></li>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Section on screen</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Sections along its length</a></li>
 <li><a href="#skeletons">Section&#x27;s limits</a></li>
 <li><a href="#animation">See the physics</a></li>
 <li><a href="#lights">Seen in the render</a></li>
@@ -7589,13 +7710,13 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-3d-view-s-own-controls">Settings in the view</a> <a class="more" href="#placing-objects-exactly">2</a></li>
 <li><a href="#parts-catalogue">Shafts and bearings</a></li>
 <li><a href="#lip-sync">Shake</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Shape</a> <a class="more" href="#rigid-bodies-physics">2</a></li>
+<li><a href="#rigid-bodies-physics">Shape</a></li>
 <li><a href="#assets">Sharing a part</a></li>
 <li><a href="#the-bridge-node">Sharp corners</a></li>
 <li><a href="#shatter-break-a-part-into-pieces">Shatter</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Sheet metal</a></li>
 <li><a href="#particles">Shockwave</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Show</a> <a class="more" href="#the-eggshell-mould">2</a></li>
+<li><a href="#the-eggshell-mould">Show</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Show the cage</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Shrink to fit</a></li>
 <li><a href="#animation-helpers">Silhouette</a></li>
@@ -7605,6 +7726,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-skeleton-s-node">Skeleton&#x27;s node</a></li>
 <li><a href="#the-skeleton-s-node">Skeleton&#x27;s type</a></li>
 <li><a href="#make-it-with-ai">Sketch it</a></li>
+<li><a href="#muscles-fat-and-bone-under-the-skin">Skin</a></li>
 <li><a href="#materials-and-textures">Skin look</a></li>
 <li><a href="#materials-and-textures">Skin look, and an inner colour</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Slide</a></li>
@@ -7678,8 +7800,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Tangent to the balls</a></li>
 <li><a href="#drawing-on-the-surface">Tapered stroke ends</a></li>
 <li><a href="#lights">Temperature</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Tendon mm</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Tension</a></li>
 <li><a href="#the-terms-updates-and-what-this-is-for">Terms, updates, and what this is for</a></li>
 <li><a href="#routes">Terrain</a></li>
 <li><a href="#text-on-a-part">Text on a part</a></li>
@@ -7687,7 +7807,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-eggshell-mould">Thickness</a></li>
 <li><a href="#thin-films">Thin films</a></li>
 <li><a href="#hair-in-volumes-a-sweep-filled-with-hair">Thins out along it</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Three icons</a></li>
 <li><a href="#mirroring-an-object">Through</a></li>
 <li><a href="#animation-helpers">Throw</a></li>
 <li><a href="#what-the-app-notices-while-you-draw">Tight bends</a></li>
@@ -7771,7 +7890,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#how-the-model-is-drawn">Wireframe</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Wisps are</a></li>
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Woodwork</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Wrap with the twist</a></li>
 <li><a href="#wrapping-a-part-onto-a-surface">Wrapping a part onto a surface</a></li>
 </ul>
 <h4 id="idx-Z">Z</h4><ul>
