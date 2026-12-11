@@ -766,8 +766,7 @@ rates, profiles that differ where two ends touch, or a twist on a loop, are
 refused with the reason. A combine left with one input collapses into it,
 so the graph stays tidy.</p>
 <hr /></section>
-<section class="sec" id="coils-springs-threads-shells-and-horns"><h3>Coils — springs, threads, shells and horns</h3><p>Every sweep - adding or cutting - has a <strong>coil</strong> box with a tick: tick it and that sweep's own profile winds round its own spine; untick it for a plain sweep again (the winding is kept). A cutting sweep wound round makes a thread's groove. The ≀ icon (in the stick figure's corner group, beside the route tool; also on the node editor's row) is the quick way to a new one - a <strong>coil</strong>: an object whose wire winds round its spine. It is the one object whose path is not drawn in a plane — everything else about it is a sweep's: the profile and the scale graph are drawn as usual, it combines, cuts and exports like any object, and its node carries the ≀ mark in its sign's colour.</p>
-<p><strong>In the 3D view.</strong> With a coil selected a short bar stands at the left:
+<section class="sec" id="coils-springs-threads-shells-and-horns"><h3>Coils — springs, threads, shells and horns</h3><p><strong>In the 3D view.</strong> With a coil selected a short bar stands at the left:
 <strong>presets</strong> (a list to start from - spring, thread, shell, horn...),
 <strong>left-handed</strong>, <strong>the profile grows</strong>, <strong>straighten the spine</strong>, and
 <strong>turns</strong>, <strong>pitch</strong>, <strong>radius</strong> (and <strong>grow / turn</strong> when the radius grows)
@@ -775,6 +774,7 @@ with <strong>−</strong> and <strong>+</strong> - each number can be clicked an
 coil box's own settings. While the bar is up a click beside the coil does
 not let go of it; the green <strong>✓ Done</strong> at the top of the view leaves, and
 <strong>✎ edit coil</strong> at the left - or a click on the coil - brings it back.</p>
+<p>Every sweep - adding or cutting - has a <strong>coil</strong> box with a tick: tick it and that sweep's own profile winds round its own spine; untick it for a plain sweep again (the winding is kept). A cutting sweep wound round makes a thread's groove. The ≀ icon (in the stick figure's corner group, beside the route tool; also on the node editor's row) is the quick way to a new one - a <strong>coil</strong>: an object whose wire winds round its spine. It is the one object whose path is not drawn in a plane — everything else about it is a sweep's: the profile and the scale graph are drawn as usual, it combines, cuts and exports like any object, and its node carries the ≀ mark in its sign's colour.</p>
 <ul>
 <li><strong>The spine is the axis.</strong> A new coil starts on a straight spine exactly as long as it climbs: a plain spring. Bend the spine and the coil follows it — a phone cord, a ram's horn. <em>Straighten the spine to the climb</em> puts it back.</li>
 <li><strong>Preset</strong>: spring, thread, conical spring, shell, ammonite, golden, horn. Every number stays editable afterwards.</li>
@@ -2268,11 +2268,11 @@ panel, under "place on":</p>
   <strong>Depth</strong> sinks each copy into the surface (negative lifts it off);
   <strong>random twist</strong> turns each about its own axis.</li>
 </ul>
-<p><strong>A line or a circle.</strong> In the array's bar, <strong>along a line</strong> makes the curve a straight row and <strong>round a circle</strong> a ring round the object, each with its one number beside it - the <strong>length</strong> of the row, the <strong>radius</strong> of the ring - with − and +, or click the number and type it. (Any other curve is still drawn in the array's graph; there the <strong>R</strong> on a circle can be clicked and typed too.)</p>
 <p>Each copy is placed by <strong>its own origin</strong> - the point the object was drawn
 around - not by the world's origin, so it does not matter where the object
 sits before you array it. The copies follow when the surface changes.
-To leave single copies out, click <strong>leave copies out</strong> in the array's bar: a dot stands on every copy, a click on a dot takes that copy away (the dot goes hollow), a click on it again brings it back. The same list is in the left panel as "copies shown".</p>
+<strong>A line or a circle.</strong> In the array's bar, <strong>along a line</strong> makes the curve a straight row and <strong>round a circle</strong> a ring round the object, each with its one number beside it - the <strong>length</strong> of the row, the <strong>radius</strong> of the ring - with − and +, or click the number and type it. (Any other curve is still drawn in the array's graph; there the <strong>R</strong> on a circle can be clicked and typed too.)</p>
+<p>To leave single copies out, click <strong>leave copies out</strong> in the array's bar: a dot stands on every copy, a click on a dot takes that copy away (the dot goes hollow), a click on it again brings it back. The same list is in the left panel as "copies shown".</p>
 <p><strong>Where the curve sits.</strong> An <strong>open</strong> curve starts at the object's origin:
 the first copy is where the object was. A <strong>closed</strong> curve goes <strong>round</strong>
 the object: its middle (the middle of its extent) is on the object's
@@ -2296,8 +2296,15 @@ it like any object; the copies follow.</p>
 <p><strong>The original as well.</strong> The copies replace the object. Tick <strong>"keep the
 original too"</strong> to keep one more exactly where the object is - a hub inside
 a ring of copies. It is not added twice when a copy already sits there.</p>
-<hr />
-<hr /></section><section class="sec" id="growing-arrays-spirals-pine-cones-trees-corals"><h3>Growing arrays — spirals, pine cones, trees, corals</h3><p><strong>The easiest way: place the second copy by hand.</strong> In the array panel, click <strong>✋ place the 2nd copy by hand</strong>: a copy of your part appears where the second copy is. Move, turn and scale it with the usual tools - the whole array follows as you go, every next copy taking the same step. Click anything else when it looks right; the helper copy goes and the step stays. The array's own <strong>copies</strong> says how many times the step is repeated (with branches, the generations) - one count, so you always know how many there are.</p><p>When you make an array, the dialog asks where the copies go — <strong>along a curve</strong>, <strong>on a surface</strong> or <strong>grown</strong>, each with its icon — and for grown, what to <strong>grow like</strong> (pine cone, spiral, coil, tree, coral, flower, burst). Later, in the array panel, <strong>place on: grown</strong>. One step, again and again: each
+<hr /></section><section class="sec" id="growing-arrays-spirals-pine-cones-trees-corals"><h3>Growing arrays — spirals, pine cones, trees, corals</h3><p><strong>The easiest way: place the second copy by hand.</strong> In the array panel, click
+<strong>✋ place the 2nd copy by hand</strong>: a copy of your part appears where the second
+copy is. Move, turn and scale it with the usual tools - the whole array follows
+as you go, every next copy taking the same step. Click anything else when it
+looks right; the helper copy goes and the step stays. The array's own <strong>copies</strong> says how many times the step
+is repeated (with branches, the generations) - one count, so you always know how many there are.</p>
+<p>When you make an array, the dialog asks where the copies go - <strong>along a curve</strong>, <strong>on a surface</strong> or <strong>grown</strong>,
+each with its icon - and for grown, what to grow like (pine cone, spiral, coil, tree, coral, flower, burst).
+Later, in the array panel, <strong>place on: grown</strong>. One step, again and again: each
 copy stands to the next as the first stands to the second - <strong>moved</strong>,
 <strong>turned</strong> and <strong>scaled</strong> by the same amounts, in the copy's own frame, so
 the step shrinks as the copies do. <strong>Start from</strong> fills in a starting point:
@@ -2313,6 +2320,7 @@ each a little different, as things grow; <strong>seed</strong> picks which way. 
 grows from the origin and turns about its Z axis. Up to 1500 copies - each the
 same shape reused, so it stays quick. From a script:
 <code>model.grow(branch, "tree", generations=7)</code>.</p>
+<hr />
 <hr /></section><section class="sec" id="materials-and-textures"><h3>Materials and textures</h3><p>The <strong>● materials</strong> button, bottom right beside the lights, opens the
 project's materials, each shown on a little ball. Pick one and <strong>✔ Apply to
 the selected</strong> - the selected objects wear it; <strong>none</strong> puts them back to
@@ -2605,6 +2613,11 @@ a pool of light under the spot, the panel's glow on whatever faces it - and
 gives it its own layer. Light objects are kept with the project. They work
 with the panorama and your lights panel lights: turn those down (or the
 panorama off) for an evening scene, where only the lamp lights the room.</p>
+<p><strong>A light for some parts only (light linking).</strong> In a light's settings, <strong>lights: only the selected parts</strong> makes it
+light just the parts selected now (and what is inside them) - a key or rim light for the hero alone; every other part
+renders as if that light were off. <strong>Everything</strong> makes it light all again. It works in renders (the view shows the
+light everywhere, roughly); the parts keep the light where the camera sees them, so a linked light's reflection in
+another part's mirror does not show.</p>
 <h4 id="light-filters">Light filters</h4>
 <p>A light object can shine through a <strong>filter</strong> (its settings, the filter row): leaves,
 bare branches, blinds, a window's panes, a grid, soft dapples, a picture of your own,
@@ -2675,12 +2688,11 @@ draft and how much of the surface falls short. A two-part mould split at
 the widest section, from the shape alone - a first look. From a script:
 <code>model.draft_check(part, 1.0)</code>; for an AI app, <code>sweepercad_check</code> with
 <code>draft</code>.</p>
-<p><strong>Screw holes.</strong> The <strong>screw hole</strong> icon under the <strong>−</strong>
-icons (or Make › parts › screws and holes) adds a ready hole as a negative object:
-<strong>M2 to M12</strong>, <strong>clearance</strong> (the screw passes through), <strong>countersunk</strong>
-(a flat head sits flush, 90°), <strong>counterbored</strong> (a socket head sits below the surface), a
-<strong>tap drill</strong> (to cut a thread in) or <strong>threaded</strong> (a printed inside thread - it
-opens the thread cutter), at the depth you give. Its top sits at the surface
+<p><strong>Screw holes.</strong> The <strong>screw hole</strong> icon under the <strong>−</strong> icons (or <strong>Make › parts › screws and holes</strong>) adds a
+ready hole as a negative object: <strong>M2 to M12</strong>, <strong>clearance</strong> (the screw
+passes through), <strong>countersunk</strong> (a flat head sits flush, 90°),
+<strong>counterbored</strong> (a socket head sits below the surface), a <strong>tap drill</strong>
+(to cut a thread in) or <strong>threaded</strong> (a printed inside thread - it opens the thread cutter), at the depth you give. Its top sits at the surface
 (it reaches a hair above, so the cut opens cleanly) and it goes down;
 combine it with the part, move it, or place it on a face with + while it
 is selected. Typical workshop values - check them against your screws.
@@ -3838,8 +3850,17 @@ with the same settings, in the same place.</p>
   mirrored on both sides, or a broad six-sided plate. Settings: size,
   branches, branch length, thickness.</li>
 <li><strong>grass</strong>: grass grows on the selected part; with nothing selected it
-  grows on a new patch of ground. It is the hair engine standing up
-  (lawn, meadow or dry tufts), and the wind moves it when you simulate
+  grows on a new patch of ground, and only where the ground faces up.
+  It is the hair engine standing up, and a render draws it as real
+  blades: flat, widest at the foot and running to a point, each turned
+  its own way, darker at the foot and lighter at the tip, light shining
+  through. Kinds: <strong>lawn</strong> (with mown stripes), <strong>meadow</strong> (seed heads
+  and flowers), <strong>wild grass</strong>, <strong>reeds</strong> (with cattails), <strong>wheat</strong>
+  (with ears), <strong>savanna</strong>, <strong>dry tufts</strong>, <strong>cartoon</strong> (few fat round
+  blades in two flat greens) and <strong>moss</strong>. <strong>Flowers</strong> in it: daisies,
+  dandelions, poppies, clover or a mix, growing in drifts. Sliders:
+  <strong>dry</strong>, <strong>seed heads</strong>, <strong>stripes</strong>, <strong>how many flowers</strong> and <strong>blade
+  width</strong>. The wind moves it when you simulate
   over the clip. Parts that move through it (a foot, a ball rolling
   over it) push the blades aside, and they spring back: <strong>touch</strong> in the
   hair settings, on by default (it works for hair and fur too). Its other
@@ -3993,6 +4014,11 @@ clip's folder.</p>
 <p>The renderer is LuxCoreRender (Apache 2.0). On a Mac with Apple Silicon it
 needs macOS 14 or newer; on an Intel Mac it may not run on every macOS
 version - Render then says so.</p>
+<p><strong>Motion blur.</strong> Beside the picture time, choose <strong>motion blur (half a frame, as film)</strong> or <strong>strong motion blur (a
+whole frame)</strong>. Each picture is then rendered at several moments while the shutter is open - six, or eight for
+strong - and they are averaged, so whatever moves smears as it does on film: a body bending, a part flying past,
+the camera panning, an effect. Each moment gets its share of the picture's time, so a picture takes about as
+long; the model is built that many times.</p>
 <hr /></section><section class="sec" id="importing-cad-parts-and-meshes"><h3>Importing CAD parts and meshes</h3><p><strong>⤓</strong> (or File &gt; Import CAD or mesh) brings in another program's work as a
 part of your model - not just something to look at.</p>
 <p><strong>Scans</strong> come in too: a PLY, GLB or glTF from a phone app or a 3D scanner, beside STL and OBJ - in millimetres (phone apps write metres), turned Z up, stray bits dropped and a very heavy scan thinned. An open scan surface (a face) asks for a thickness, so it becomes a solid skin. To design glasses on a face scan, see <em>From a face scan to a frame</em> in the lens chapter.</p>
@@ -6558,7 +6584,9 @@ page or the SVG.</p>
 <p>The <strong>cut list</strong> is the table: name, quantity, sizes, the grain (<em>length</em> - the long side runs along the stock's grain; <em>any</em> - the part may turn), and whether it wants a <strong>board</strong> or a <strong>sheet</strong> (a part wider than <em>sheets from</em> asks for sheet stock). Correct anything in the table; the numbers follow. Under it: the parts, the <strong>board feet</strong>, the square metres and the litres of wood, grouped by thickness.</p>
 <p><strong>Stock and saw</strong> is your yard: boards and sheets with their length, width and <strong>actual</strong> thickness (what the calliper says - the <em>nominal</em> is only a label), what a piece costs you, and how many you have (0 = as many as needed). It starts with the usual metric sizes; edit it, and the app remembers. The <strong>kerf</strong> is what every cut turns to dust; <em>thickness within</em> is how close stock must be to a part's thickness; <em>plane thicker stock down</em> lets a thinner part come from the thinnest stock that is thicker; <em>edge trim</em> takes a strip off every edge first.</p>
 <p>The <strong>cutting diagrams</strong> lay every part on a piece of stock, the kerf between them, the grain respected: boards are cut along their length (two narrow parts side by side when they fit across), sheets in rows. Each piece says how many parts it holds and how much is waste; what no stock fits is said in red letters, not dropped.</p>
-<p><strong>Save CSV…</strong> is the list and the stock for a spreadsheet. <strong>Save sheet PDF…</strong> is one document for the bench: the table, then every board and sheet drawn with its parts and their labels. <strong>Save diagrams SVG…</strong> writes every piece at 1:1 in mm, one file each, for a laser or a plotter.</p><h4 id="joints-between-two-boards">Joints between two boards</h4><p>Joinery changes the parts, so it lives in Make › <strong>parts</strong> › <strong>joints between two boards</strong>, beside the machine parts. Select the two boards (the first selected is the one that <em>goes in</em> - the rail, the board with the tails; the second <em>receives</em> - the leg, the board with the pins; the form lets you swap them), pick the joint, set the few numbers, and both boards are cut - or added to - to match, as ordinary negative and positive objects in a combine that keeps the board's name. Everything is read off the two boards' own boxes: which end meets which face, the thickness, the width. The <strong>fit</strong> is how much bigger the hole is than what goes in it; change it later in the negative's own box. One undo takes a joint back.</p>
+<p><strong>Save CSV…</strong> is the list and the stock for a spreadsheet. <strong>Save sheet PDF…</strong> is one document for the bench: the table, then every board and sheet drawn with its parts and their labels. <strong>Save diagrams SVG…</strong> writes every piece at 1:1 in mm, one file each, for a laser or a plotter.</p>
+<h4 id="joints-between-two-boards">Joints between two boards</h4>
+<p>Joinery changes the parts, so it lives in <strong>Make › parts › joints between two boards</strong>, beside the machine parts. Select the two boards (the first selected is the one that <em>goes in</em> - the rail, the board with the tails; the second <em>receives</em> - the leg, the board with the pins; the form lets you swap them), pick the joint, set the few numbers, and both boards are cut - or added to - to match, as ordinary negative and positive objects in a combine that keeps the board's name. Everything is read off the two boards' own boxes: which end meets which face, the thickness, the width. The <strong>fit</strong> is how much bigger the hole is than what goes in it; change it later in the negative's own box. One undo takes a joint back.</p>
 <ul>
 <li><strong>Mortise and tenon</strong> - the tenon a third of the rail's thickness and most of its width, two thirds into the leg (or <em>through</em>). Boards that touch get the tenon <strong>added</strong> to the rail; a rail you already ran into the leg has its end <strong>cut down</strong> to a tenon as long as the run-in.</li>
 <li><strong>Dowels</strong> - a row across the first board's end: the holes in both, and the pegs as parts of their own, so they turn up on the cut list.</li>
@@ -6568,6 +6596,14 @@ page or the SVG.</p>
 <li><strong>Housing (dado)</strong> - the first board's end in a groove across the second, a third of the thickness deep; stopped or through.</li>
 </ul>
 <p>The cut list sees the boards as they are after the joint - a rail with its tenons is listed at its full length, as a joiner cuts it.</p>
+<p><strong>Trees: leaves and bark.</strong> A generated tree's crown is filled with leaves on twigs all through its outer depth - in
+clumps, with sky showing between them (<strong>gaps</strong>), thin twigs back to the branches, leaves facing the light and
+glowing a little when the sun is behind them, darker deeper in. <strong>Season</strong> colours them: spring, summer, late
+summer, autumn or dry. In the view the crown shows as a faint haze with its leaves dotted over it and its twigs
+drawn; a render grows them all. The trunk and branches wear <strong>bark</strong> - as the tree's kind, or oak (thick ridges,
+deep furrows), pine (plates), birch (white with dark marks), beech (smooth grey), cherry (rings of marks), plane
+(flaking patches), willow (criss-crossing furrows) or palm (leaf-scar rings) - its colours and relief running up the
+trunk. The same eight barks are in the relief patterns too, for any part.</p>
 <hr /></section><section class="sec" id="lathe"><h3>Lathe</h3><p>A part that is round about a straight axis - a round profile on a straight spine shaped by its scale graph, a revolve, an imported turned part - can be turned. Select it and click the ⌀ icon in the make-it group. The axis is found by itself (the part is sliced along it and every slice must be a circle); a part that is not round says so.</p>
 <figure><a href="manual/lathe_panel.jpg"><img src="manual/lathe_panel.jpg" style="max-width:380px" alt="The lathe panel: the work, the tools and the output." loading="lazy"></a><figcaption>The lathe panel: the work, the tools and the output.</figcaption></figure><p>Lathe coordinates: <strong>Z</strong> along the axis, 0 at the free end (the tailstock side), minus toward the chuck; <strong>X</strong> the diameter. Tick <strong>chuck at the other end</strong> to hold it the other way round. Set the <strong>material</strong>, the <strong>stock diameter</strong> (automatic: the part's largest diameter plus 2 mm), and how much to <strong>face off</strong> the end.</p>
 <p><strong>The tools.</strong> The turning tool's <strong>nose radius</strong> (the program gives the usual imaginary tip, touched off on the diameter and on the face, so tapers and curves come out true without nose compensation). <strong>Follows slopes down to</strong>: where the part narrows toward the chuck behind a bulge, the back of the tool hits the work - it can follow a slope only down to about its back clearance (a 35° insert: about 30°). What it cannot reach shows red and is reported, to finish with a neutral or left-hand tool. The <strong>depth of cut</strong> per roughing pass (or from the material), what is <strong>left for the finish</strong>, the <strong>top spindle speed</strong>, and <strong>part off</strong> with the blade width.</p>
@@ -6834,61 +6870,61 @@ suite builds every run, so it cannot quietly stop being true.</p>
 <hr />
 <hr /></section><section class="sec" id="scripting"><h3>Scripting</h3><p>The <strong>AI</strong> button, or <strong>Script → Build with AI / script editor…</strong> (Ctrl+R). The document is available as
 <code>model</code>, and <code>math</code> and <code>numpy</code> are already imported.</p>
-<p>```python
-a = model.add("+", "body")
+<pre><code class="language-python">a = model.add(&quot;+&quot;, &quot;body&quot;)
 model.profile(a, model.ngon(6, 20))
 model.twist(a, 90)
-model.round_rims(a, 0, 2)              # the top rim rounded 2 mm</p>
-<p>for i in range(8):                    # a bolt circle
-    h = model.add("-")
+model.round_rims(a, 0, 2)              # the top rim rounded 2 mm
+
+for i in range(8):                    # a bolt circle
+    h = model.add(&quot;-&quot;)
     model.profile(h, model.circle(3))
     ang = i * 2 * math.pi / 8
-    model.move(h, x=30<em>math.cos(ang), y=30</em>math.sin(ang))
-```</p>
+    model.move(h, x=30*math.cos(ang), y=30*math.sin(ang))
+</code></pre>
 <p>Useful calls: <code>add</code>, <code>combine</code>, <code>duplicate</code>, <code>delete</code>, <code>find</code>, <code>link</code>,
 <code>unlink</code>,
 <code>objects</code>, <code>move</code>, <code>rotate</code>, <code>scale</code>, <code>profile</code>, <code>spine</code>, <code>scale_graph</code>,
 <code>twist</code>, <code>offset</code>, <code>mirror</code>, <code>volume</code>, and curve helpers <code>line</code>,
 <code>circle</code>, <code>polyline</code>, <code>ngon</code>, <code>star</code>, <code>curve_from</code>.</p>
 <p>The newer tools have calls too, so a script - or an AI - can use them:</p>
-<p><code>python
-c = model.combine(a, b, "joined")
-model.blend(c, 3)                          # its seams rounded 3 mm ("chamfer" for a bevel)
-model.bridge([arm, hand], "wrist")         # parts apart joined by one smooth piece
+<pre><code class="language-python">c = model.combine(a, b, &quot;joined&quot;)
+model.blend(c, 3)                          # its seams rounded 3 mm (&quot;chamfer&quot; for a bevel)
+model.bridge([arm, hand], &quot;wrist&quot;)         # parts apart joined by one smooth piece
 row = model.array(peg, 5, model.line((0, 0), (100, 0)))   # 5 in a row along X
 ring = model.array(tooth, 8, model.circle(40))            # 8 in a ring round it
 model.hollow(vase, 2)                      # 2 mm walls, closed all round
-for f in model.faces(a): print(f["name"], f["what"])      # its faces, by name
-model.push(f"n{a.id}.seg1", 5)             # a side pushed out 5 mm
-model.round_edge(f"n{a.id}.seg0", f"n{a.id}.seg1", 3)     # the edge between them rounded
-model.net(f"n{a.id}.cap1", 3)              # a 3 x 3 net on its end...
-model.net_point(f"n{a.id}.cap1", 1, 1, 6)  # ...its middle lifted 6 mm
+for f in model.faces(a): print(f[&quot;name&quot;], f[&quot;what&quot;])      # its faces, by name
+model.push(f&quot;n{a.id}.seg1&quot;, 5)             # a side pushed out 5 mm
+model.round_edge(f&quot;n{a.id}.seg0&quot;, f&quot;n{a.id}.seg1&quot;, 3)     # the edge between them rounded
+model.net(f&quot;n{a.id}.cap1&quot;, 3)              # a 3 x 3 net on its end...
+model.net_point(f&quot;n{a.id}.cap1&quot;, 1, 1, 6)  # ...its middle lifted 6 mm
 model.cage(ring, 3)                        # a box cage round the whole ring...
 model.cage_point(ring, 1, 1, 2, z=10)      # ...its top middle point 10 mm up
-part = model.import_file("bracket.step")   # a CAD file as a part</code></p>
+part = model.import_file(&quot;bracket.step&quot;)   # a CAD file as a part
+</code></pre>
 <p>Machine parts, castings and other everyday CAD go faster with these:</p>
-<p><code>python
-plate = model.extrude(model.rounded_rect(80, 50, 6), 8, name="plate")   # an outline, 8 mm thick
+<pre><code class="language-python">plate = model.extrude(model.rounded_rect(80, 50, 6), 8, name=&quot;plate&quot;)   # an outline, 8 mm thick
 side = model.extrude(model.rounded([(0, 0), (50, 0), (50, 5), (5, 5), (5, 40), (0, 40)], [8, 0, 0, 3, 0, 0]),
-                     30, axis="x")                     # a bent sheet: x along world Y, y up
-key = model.extrude(model.slot(40, 8), 10, at=(75, 0, 11), sign="-")   # a keyway cutter
-shaft = model.turned([(0, 9), (1, 10), (25, 10), (25, 15), (125, 15)], axis="x")   # (position, radius)
-h = model.hole("M6", "countersunk", 9, at=(20, 0, 8))  # any size ("M3.5", 3.5), direction="-x" ...
+                     30, axis=&quot;x&quot;)                     # a bent sheet: x along world Y, y up
+key = model.extrude(model.slot(40, 8), 10, at=(75, 0, 11), sign=&quot;-&quot;)   # a keyway cutter
+shaft = model.turned([(0, 9), (1, 10), (25, 10), (25, 15), (125, 15)], axis=&quot;x&quot;)   # (position, radius)
+h = model.hole(&quot;M6&quot;, &quot;countersunk&quot;, 9, at=(20, 0, 8))  # any size (&quot;M3.5&quot;, 3.5), direction=&quot;-x&quot; ...
 holes = model.around(h, 6, center=(0, 0))              # six of it in a circle
-end = model.thread("M12", 30)                          # a real ISO thread; sign="-" cuts one in a nut
+end = model.thread(&quot;M12&quot;, 30)                          # a real ISO thread; sign=&quot;-&quot; cuts one in a nut
 gear = model.extrude(model.gear(40, 2), 20)            # a spur gear; model.gear_distance(40, 15, 2)
-model.blend_all(casting, 3)                            # every join that made it rounded 3 mm</code></p>
+model.blend_all(casting, 3)                            # every join that made it rounded 3 mm
+</code></pre>
 <p>Parts by name, and reliefs:</p>
-<p><code>python
-with model.part("Shade", form="turned"):    # everything made in the block belongs to "Shade"
+<pre><code class="language-python">with model.part(&quot;Shade&quot;, form=&quot;turned&quot;):    # everything made in the block belongs to &quot;Shade&quot;
     shade = model.turned([(0, 80), (110, 4)], at=(400, 0, 300))
-with model.part("Shade", replace=True):     # ...made again later: the old Shade goes first
+with model.part(&quot;Shade&quot;, replace=True):     # ...made again later: the old Shade goes first
     shade = model.turned([(0, 70), (110, 4)], at=(400, 0, 300))
 print(model.plan())                        # each part: its form, objects and size
-model.relief(f"n{plate.id}.cap1", "logo.png", depth=2)        # a picture raises the face, lighter higher
-model.relief(f"n{plate.id}.cap1", "map.png", depth=3, level=0.5)   # both ways round mid-grey
-print(model.face_size(f"n{plate.id}.cap1"))                   # the face's size in mm
-model.relief_blank(f"n{plate.id}.cap1", "blank.png")          # a picture made to fit the face</code></p>
+model.relief(f&quot;n{plate.id}.cap1&quot;, &quot;logo.png&quot;, depth=2)        # a picture raises the face, lighter higher
+model.relief(f&quot;n{plate.id}.cap1&quot;, &quot;map.png&quot;, depth=3, level=0.5)   # both ways round mid-grey
+print(model.face_size(f&quot;n{plate.id}.cap1&quot;))                   # the face's size in mm
+model.relief_blank(f&quot;n{plate.id}.cap1&quot;, &quot;blank.png&quot;)          # a picture made to fit the face
+</code></pre>
 <p><code>extrude</code> lays the outline as a view shows it: axis <code>"z"</code> as the top view (x, y), <code>"y"</code> as the front
 view (x, z), <code>"x"</code> with its x along world Y and its y up. In <code>at</code> the outline's (0, 0) lands, and a
 turned part's position 0. A cutter (<code>sign="-"</code>) has to reach past every face it opens.</p>
@@ -6905,6 +6941,7 @@ back from.</p>
 than pretended otherwise — a restricted namespace is not a security
 boundary, and one that looks like a sandbox invites misplaced trust.
 Only run scripts you would be willing to run in a terminal.</p>
+<hr />
 <hr /></section><section class="sec" id="make-it-with-ai"><h3>Make it with AI</h3><p>Any AI you already use - ChatGPT, Claude, Gemini, a local one - can build
 things in SweeperCAD for you, and you do not need to write any code. Press
 the <strong>AI</strong> button (top left of the 3D view, or <strong>Script → Build with AI…</strong>).
@@ -6933,6 +6970,18 @@ remembers which way you chose. Press ③ with the wrong thing copied and it
 says what happened: nothing copied yet, the message for the AI itself (not
 sent to your AI yet), or plain text that is no script (copy the code box -
 or ask the AI for "the SweeperCAD script").</p>
+<p><strong>More than shapes.</strong> The AI can set up the whole scene: lights (bulbs,
+spots, soft panels, in kelvin or colour), the light set, the sky, cameras
+and shots, and ray-traced pictures through a camera. It can make trees,
+rocks, terrain, flowers and the other natural things with their settings,
+grass with flowers, hair and fur, and clothes hung on a body. It can build
+skeletons, make a body bend with them, and animate (walks, jumps, lip
+sync). It can add sound too: effects at the right moment, footsteps where
+the feet land, engines, rain and crowds, effects chains, and lines spoken
+by your computer's voices. Ask for it in plain words, for example "a cosy
+evening scene: warm lamp, cool window light, a camera low by the table".
+What an AI app sends to the window brings its lights, cameras, shots,
+sky, skeletons and sounds along.</p>
 <p><strong>Not quite right?</strong> Describe the change in the row under it and build
 again - by itself, or copy it into the <em>same</em> chat and paste the answer; the
 new version replaces the last one.</p>
@@ -7650,7 +7699,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#more-tools-for-building-and-posing">Limits as numbers</a></li>
 <li><a href="#posing">Limits on the ball</a></li>
 <li><a href="#exporting">Line art</a></li>
-<li><a href="#arrays-along-a-curve-or-on-a-surface">Line or a circle</a></li>
 <li><a href="#stacked-sheets">Lining the layers up</a></li>
 <li><a href="#drawing">Lining up</a></li>
 <li><a href="#the-skeleton-s-node">Links</a></li>
@@ -7704,7 +7752,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#coils-springs-threads-shells-and-horns">Morph</a></li>
 <li><a href="#morph-shapes-and-the-morph-manager">Morph shapes and the morph manager</a></li>
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Mortise and tenon</a></li>
-<li><a href="#exporting">Motion blur</a></li>
+<li><a href="#rendering">Motion blur</a> <a class="more" href="#exporting">2</a></li>
 <li><a href="#motion-capture">Motion capture</a></li>
 <li><a href="#the-eggshell-mould">Mould settings</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Move</a></li>
@@ -8012,6 +8060,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#follow-through-balance-and-walking">Trail</a></li>
 <li><a href="#tool-tray">Tray</a></li>
 <li><a href="#routes">Tree</a></li>
+<li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Trees</a></li>
 <li><a href="#keep-only-what-s-inside">Trim blends</a></li>
 <li><a href="#assemblies-joints-between-parts">Try it</a></li>
 <li><a href="#hair-in-volumes-a-sweep-filled-with-hair">Turned</a></li>
