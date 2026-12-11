@@ -1932,14 +1932,14 @@
   {
    "date": "2026-12-11",
    "counts": {
-    "linux": 18329,
-    "mac-apple-silicon": 28040,
-    "mac-intel": 19608,
-    "windows": 19007
+    "linux": 18442,
+    "mac-apple-silicon": 28178,
+    "mac-intel": 19729,
+    "windows": 19120
    }
   }
  ],
- "updated": "2026-12-11T01:40Z",
+ "updated": "2026-12-11T11:11Z",
  "extra": {
   "github": {
    "stars": 0,
@@ -1961,8 +1961,8 @@
    }
   },
   "changes": {
-   "week": 246,
-   "month": 1130,
+   "week": 256,
+   "month": 1134,
    "daily": [
     {
      "date": "2026-11-12",
@@ -2082,12 +2082,12 @@
     },
     {
      "date": "2026-12-11",
-     "count": 4
+     "count": 14
     }
    ]
   },
   "goat": {
-   "updated": "2026-12-10T09:59Z",
+   "updated": "2026-12-11T11:11Z",
    "countries": [
     {
      "name": "Belgium",
@@ -2103,7 +2103,7 @@
     },
     {
      "name": "Netherlands",
-     "count": 53
+     "count": 56
     },
     {
      "name": "Austria",
@@ -2141,7 +2141,7 @@
    "browsers": [
     {
      "name": "Safari",
-     "count": 1010
+     "count": 1013
     },
     {
      "name": "Firefox",
@@ -2159,7 +2159,7 @@
     },
     {
      "name": "macOS",
-     "count": 566
+     "count": 569
     },
     {
      "name": "Windows",
@@ -2185,14 +2185,14 @@
     },
     {
      "name": "desktop",
-     "count": 531
+     "count": 534
     },
     {
      "name": "large desktop",
      "count": 116
     }
    ],
-   "total": 1437,
+   "total": 1440,
    "daily": [
     {
      "date": "2026-10-13",
@@ -2428,10 +2428,14 @@
     },
     {
      "date": "2026-12-10",
-     "count": 4
+     "count": 7
     },
     {
      "date": "2026-12-11",
+     "count": 0
+    },
+    {
+     "date": "2026-12-12",
      "count": 0
     }
    ],
@@ -2824,6 +2828,11 @@
     "date": "2026-12-08",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "date": "2026-12-09",
+    "count": 6,
+    "uniques": 3
    }
   ],
   "referrers": [
@@ -2834,7 +2843,7 @@
    },
    {
     "site": "sweepercad.com",
-    "count": 1,
+    "count": 2,
     "uniques": 1
    }
   ]
