@@ -1953,14 +1953,14 @@
   {
    "date": "2026-12-12",
    "counts": {
-    "linux": 18555,
-    "mac-apple-silicon": 28316,
-    "mac-intel": 19850,
-    "windows": 19233
+    "linux": 18668,
+    "mac-apple-silicon": 28454,
+    "mac-intel": 19971,
+    "windows": 19346
    }
   }
  ],
- "updated": "2026-12-12T07:48Z",
+ "updated": "2026-12-12T11:32Z",
  "extra": {
   "github": {
    "stars": 0,
@@ -1982,8 +1982,8 @@
    }
   },
   "changes": {
-   "week": 222,
-   "month": 1138,
+   "week": 227,
+   "month": 1139,
    "daily": [
     {
      "date": "2026-11-13",
@@ -2103,16 +2103,16 @@
     },
     {
      "date": "2026-12-12",
-     "count": 4
+     "count": 9
     }
    ]
   },
   "goat": {
-   "updated": "2026-12-11T11:11Z",
+   "updated": "2026-12-12T11:32Z",
    "countries": [
     {
      "name": "Belgium",
-     "count": 951
+     "count": 957
     },
     {
      "name": "United States",
@@ -2124,7 +2124,7 @@
     },
     {
      "name": "Netherlands",
-     "count": 56
+     "count": 57
     },
     {
      "name": "Austria",
@@ -2151,26 +2151,26 @@
      "count": 17
     },
     {
-     "name": "Japan",
-     "count": 9
+     "name": "Mexico",
+     "count": 10
     },
     {
-     "name": "Thailand",
-     "count": 7
+     "name": "Japan",
+     "count": 9
     }
    ],
    "browsers": [
     {
      "name": "Safari",
-     "count": 1013
+     "count": 1014
     },
     {
      "name": "Firefox",
-     "count": 255
+     "count": 259
     },
     {
      "name": "Chrome",
-     "count": 172
+     "count": 178
     }
    ],
    "systems": [
@@ -2180,7 +2180,7 @@
     },
     {
      "name": "macOS",
-     "count": 569
+     "count": 574
     },
     {
      "name": "Windows",
@@ -2188,7 +2188,7 @@
     },
     {
      "name": "Android",
-     "count": 40
+     "count": 46
     },
     {
      "name": "Linux",
@@ -2198,7 +2198,7 @@
    "screens": [
     {
      "name": "phone",
-     "count": 774
+     "count": 780
     },
     {
      "name": "tablet",
@@ -2206,14 +2206,14 @@
     },
     {
      "name": "desktop",
-     "count": 534
+     "count": 539
     },
     {
      "name": "large desktop",
      "count": 116
     }
    ],
-   "total": 1440,
+   "total": 1451,
    "daily": [
     {
      "date": "2026-10-13",
@@ -2453,10 +2453,14 @@
     },
     {
      "date": "2026-12-11",
-     "count": 0
+     "count": 10
     },
     {
      "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-13",
      "count": 0
     }
    ],
@@ -2854,17 +2858,27 @@
     "date": "2026-12-09",
     "count": 6,
     "uniques": 3
+   },
+   {
+    "date": "2026-12-10",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "date": "2026-12-11",
+    "count": 0,
+    "uniques": 0
    }
   ],
   "referrers": [
    {
-    "site": "search.brave.com",
+    "site": "sweepercad.com",
     "count": 2,
     "uniques": 1
    },
    {
-    "site": "sweepercad.com",
-    "count": 2,
+    "site": "search.brave.com",
+    "count": 1,
     "uniques": 1
    }
   ]
