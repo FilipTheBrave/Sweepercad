@@ -2724,8 +2724,15 @@ dark. Then:</p>
 <ul>
 <li><strong>tone</strong>: pale, fair, light, medium, tan, brown, deep - each its own colour and the red beneath it;</li>
 <li><strong>its colour</strong> and <strong>deep inside</strong>: any colour for each - a green alien with blue blood;</li>
-<li><strong>light goes through</strong>, <strong>how deep</strong>, <strong>inside: clear → cloudy</strong>, <strong>shine: matte → oily</strong> and <strong>smooth → soft</strong>.</li>
+<li><strong>light goes through</strong>, <strong>how deep</strong>, <strong>inside: clear → cloudy</strong>, <strong>shine: matte → oily</strong> and <strong>smooth → soft</strong>;</li>
+<li><strong>colour: even → blotchy</strong> - skin is not one colour: redder patches a hand wide and a finer mottle over them;</li>
+<li><strong>surface: polished → fine lines</strong> - pores and the little criss-cross lines of skin, over soft unevenness; they
+  show close up, and in how the shine breaks up;</li>
+<li><strong>shine: even → patchy</strong> - oilier here, drier there. With any of these three up, the skin also gets a thin oily
+  shine over its soft one.</li>
 </ul>
+<p><strong>Paint over skin</strong>: the paint tools lay their colour over the skin's own - a blush, freckles, a tan line - and the
+skin's shine and its inner light stay on top of them.</p>
 <p>The <em>skin</em> material in the library is this skin too.</p>
 <p><strong>An inner colour.</strong> Any material that lets light in (<strong>light inside</strong> - wax, jade, marble, milk) can have a colour
 deep inside of its own: <strong>inner colour…</strong> beside <em>light inside</em> in the materials panel. Light that travels far into
@@ -2971,6 +2978,13 @@ from a pattern and paint over it. The filter's shadow falls on the scene in a re
 sharp from a small light, soft from a big one. Size, soft, turned and strength shape
 it; <strong>sways</strong> moves it to and fro over the clip (leaves in a breeze), <strong>drifts</strong> slides
 it steadily across (clouds passing).</p>
+<p><strong>A sky dome of your own.</strong> The button beside the panorama list in the lights panel makes a panorama that really
+lights the scene, from one of five things: a <strong>360 picture</strong>, a <strong>360 video</strong>, <strong>the same view at several
+exposures</strong>, <strong>ordinary photos taken all round</strong>, or <strong>this 3D scene</strong> rendered all round from a spot you choose.
+A camera burns the sun and lamps out to white; they are found and given their strength back, so shadows have an
+edge again. Sliders set how strong the <strong>sun</strong>, the <strong>sky</strong> and the <strong>lamps</strong> are, how much of the dome the
+pictures <strong>cover</strong> and where the <strong>horizon</strong> lies. <strong>Save and use</strong> keeps it with your panoramas and lights the
+scene with it.</p>
 <hr /></section>
 <section class="sec" id="wrapping-a-part-onto-a-surface"><h3>Wrapping a part onto a surface</h3><p>A part modelled flat - standing on a flat floor - can be bent to lie on the
 part under it. In the placement settings pick a <strong>wrap</strong> picture (off, straight down, along the surface) and place it, or
@@ -5413,7 +5427,9 @@ It is keyed like a turn; IK feet stay where their targets are.</p>
 <p><strong>Ballistic arcs.</strong> Key a take-off and a landing (the skeleton's root, or a part's place), put the clock
 between them and press the arc button on the Pose bar - or, for a part, Node &gt; <strong>Ballistic arc</strong>: in
 between it flies as things do, steady sideways and on a true gravity parabola up and down (one second
-in the air rises 1.23 m). The two keys stay.</p>
+in the air rises 1.23 m). The two keys stay. <strong>The arc shows at once</strong>: with the two keys there and the clock
+between them it is drawn dashed in the view - a dot a frame, the top marked - before you press the button (for a
+skeleton in Pose, for a part with the timeline open).</p>
 <p><strong>Motion path and onion skins.</strong> Two switches on the Pose bar, once the skeleton has keys: the
 selected bone's path over the clip (a dot a frame, bigger at its keys, white now), and faint copies
 of the skeleton at the frames before (warm) and after (cool) the clock. In Pose a click on a part that
@@ -5565,6 +5581,22 @@ it never stretches or gathers past a limit, so a hard landing does not tear or c
 <p><strong>In motion</strong> the fat is carried with the body and thrown by its starts and stops: it lags as the body shoots up,
 floats while it falls, slams down on landing, bounces a few times and comes to rest. <strong>Swing</strong> scales this (1 is natural - soft tissue gives slowly to
 gravity but answers a jolt more stiffly - more is exaggerated, 0 it hardly lags).</p>
+<p><strong>True-to-life fat</strong> (the switch beside <em>soft lump</em>): the lump is filled with a soft solid under a skin. As you
+modelled it is how it sits upright; turn the body and it hangs, lay it down and it settles, make it jump and it
+lags, swings and comes back - keeping its volume, staying smooth, never trailing far. Four kinds, each a button:
+<strong>natural</strong>, <strong>perky</strong>, <strong>droopy</strong> and <strong>implant</strong> (a firm round core under soft fat). It works on painted fat and
+on fat bodies, on fine and on coarse cages.</p>
+<ul>
+<li><strong>It rests on things</strong>: against the body it is on, against other fat and against other parts - also while the
+  body moves. Pressed against a board or pushed apart by a rod it flattens and comes back; it stops a hair off what
+  it touches.</li>
+<li><strong>By its size, by itself</strong>: a very deep lump is firmer and held on a shorter way in proportion to its size, so
+  it swings like a smaller one. The settings mean the same at every size.</li>
+<li><strong>How long it takes</strong>: the status bar says when the fat is being worked out and how long it took. While you drag
+  a bone it settles roughly and at once, in full when you let go. With the clock running each frame takes a moment
+  the first time; <strong>make every frame ready</strong> (on the play bar) works them all out once, and after that the clip
+  plays at full speed.</li>
+</ul>
 <p><strong>Clothes over fat</strong>: a part worn over a fat body is clothes, not skin - it is not lifted again, it goes with the
 fat under it and stays off the skin. <strong>Clothes hold</strong> keeps the fat under what is worn close to where it was
 modelled (0 the clothes only go along, 1 held as in Lycra). <strong>Clothes squeeze</strong> presses the fat under what is worn
@@ -5683,6 +5715,22 @@ it never stretches or gathers past a limit, so a hard landing does not tear or c
 <p><strong>In motion</strong> the fat is carried with the body and thrown by its starts and stops: it lags as the body shoots up,
 floats while it falls, slams down on landing, bounces a few times and comes to rest. <strong>Swing</strong> scales this (1 is natural - soft tissue gives slowly to
 gravity but answers a jolt more stiffly - more is exaggerated, 0 it hardly lags).</p>
+<p><strong>True-to-life fat</strong> (the switch beside <em>soft lump</em>): the lump is filled with a soft solid under a skin. As you
+modelled it is how it sits upright; turn the body and it hangs, lay it down and it settles, make it jump and it
+lags, swings and comes back - keeping its volume, staying smooth, never trailing far. Four kinds, each a button:
+<strong>natural</strong>, <strong>perky</strong>, <strong>droopy</strong> and <strong>implant</strong> (a firm round core under soft fat). It works on painted fat and
+on fat bodies, on fine and on coarse cages.</p>
+<ul>
+<li><strong>It rests on things</strong>: against the body it is on, against other fat and against other parts - also while the
+  body moves. Pressed against a board or pushed apart by a rod it flattens and comes back; it stops a hair off what
+  it touches.</li>
+<li><strong>By its size, by itself</strong>: a very deep lump is firmer and held on a shorter way in proportion to its size, so
+  it swings like a smaller one. The settings mean the same at every size.</li>
+<li><strong>How long it takes</strong>: the status bar says when the fat is being worked out and how long it took. While you drag
+  a bone it settles roughly and at once, in full when you let go. With the clock running each frame takes a moment
+  the first time; <strong>make every frame ready</strong> (on the play bar) works them all out once, and after that the clip
+  plays at full speed.</li>
+</ul>
 <p><strong>Clothes over fat</strong>: a part worn over a fat body is clothes, not skin - it is not lifted again, it goes with the
 fat under it and stays off the skin. <strong>Clothes hold</strong> keeps the fat under what is worn close to where it was
 modelled (0 the clothes only go along, 1 held as in Lycra). <strong>Clothes squeeze</strong> presses the fat under what is worn
@@ -7837,6 +7885,9 @@ part of what you made.</p>
   or dragging something; it does not mean it is not there.</li>
 <li>Objects consumed by a combine or an array are not exported separately —
   they are already inside their result.</li>
+<li><strong>Posed and animated parts</strong> are written as they are at this moment of the clock: posed, with their muscles and
+  fat. <strong>As the view shows it now</strong> (in the Export menu) writes every mesh the view draws at this moment as one
+  OBJ, whatever made it.</li>
 </ul>
 <hr />
 <p>Exported STL and STEP files carry a line in their header saying they
@@ -8334,7 +8385,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <div class="idx">
 <h4 id="idx-0-9">0-9</h4><ul>
 <li><a href="#parameters">Ƒ chip</a></li>
-<li><a href="#machining-g-code-for-a-cnc">3D detail</a></li>
+<li><a href="#drawing-on-the-surface">3D detail</a> <a class="more" href="#machining-g-code-for-a-cnc">2</a></li>
 <li><a href="#assets">3D view</a></li>
 <li><a href="#the-3d-view-s-own-controls">3D view&#x27;s own controls</a></li>
 </ul>
@@ -8347,6 +8398,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-eggshell-mould">Add vents</a></li>
 <li><a href="#rigid-bodies-physics">Air resistance</a></li>
 <li><a href="#light-streaks-stars-rays-lens-flares">Anamorphic</a></li>
+<li><a href="#node-materials">Animated</a></li>
 <li><a href="#make-it-with-ai">Animating with AI</a></li>
 <li><a href="#animation">Animation</a></li>
 <li><a href="#animation-helpers">Animation helpers</a></li>
@@ -8354,6 +8406,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-skeleton-s-node">Animation nodes</a></li>
 <li><a href="#routes">Antlers</a></li>
 <li><a href="#apply-a-scale-to-the-drawings">Apply a scale to the drawings</a></li>
+<li><a href="#drawing-on-the-surface">Areas</a></li>
 <li><a href="#an-arm-step-by-step">Arm, step by step</a></li>
 <li><a href="#what-a-click-selects">Arrange the nodes</a></li>
 <li><a href="#arrays-along-a-curve-or-on-a-surface">Arrays</a></li>
@@ -8370,7 +8423,6 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#assemblies-joints-between-parts">Axis</a></li>
 </ul>
 <h4 id="idx-B">B</h4><ul>
-<li><a href="#cloth-pieces">Blankets</a></li>
 <li><a href="#drawing-a-spine-or-a-profile">Backspace</a></li>
 <li><a href="#uv-maps-pictures-and-movies-baking">Bake maps</a></li>
 <li><a href="#follow-through-balance-and-walking">Balance</a></li>
@@ -8383,7 +8435,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#editing-in-the-3d-view">Bezier handles</a></li>
 <li><a href="#water-surfaces-waves-and-ripples">Big wave</a></li>
 <li><a href="#the-skeleton-s-node">Binding in any pose</a></li>
-<li><a href="#reliefs-a-picture-or-a-height-map-raises-a-face">Blank for a face</a></li>
+<li><a href="#editing-in-the-3d-view">Blank for a face</a> <a class="more" href="#reliefs-a-picture-or-a-height-map-raises-a-face">2</a></li>
 <li><a href="#bodies-and-animals">Bodies and animals</a></li>
 <li><a href="#importing-cad-parts-and-meshes">Body and its limbs</a></li>
 <li><a href="#skeletons">Bone&#x27;s axes and limits</a></li>
@@ -8391,7 +8443,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-border-where-two-parts-meet">Border where two parts meet</a> <a class="more" href="#drawing-on-the-surface">2</a></li>
 <li><a href="#the-bottom-left-row-and-the-right-click-menu">Bottom-left row and the right-click menu</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Box</a> <a class="more" href="#stacked-sheets">2</a></li>
-<li><a href="#the-box-cage-bend-a-whole-object">Box cage</a></li>
+<li><a href="#editing-in-the-3d-view">Box cage</a> <a class="more" href="#the-box-cage-bend-a-whole-object">2</a></li>
 <li><a href="#routes">Braid</a></li>
 <li><a href="#hair-styles">Braids, twists and ponytails</a></li>
 <li><a href="#importing-cad-parts-and-meshes">Branching part</a></li>
@@ -8401,12 +8453,13 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-bridge-node">Bridge node</a></li>
 <li><a href="#bridging-under-parts-apart-joined-by-one-smooth-piece">Bridging under =</a></li>
 <li><a href="#lights">Brightness</a></li>
+<li><a href="#painting-on-a-part">Brush</a></li>
 <li><a href="#skeletons">Build</a></li>
 <li><a href="#building-it-from-struts">Build as struts</a></li>
 <li><a href="#building-it-from-struts">Building it from struts</a></li>
+<li><a href="#fireworks">Bursts</a></li>
 </ul>
 <h4 id="idx-C">C</h4><ul>
-<li><a href="#cloth-pieces">Curtains</a></li>
 <li><a href="#hair-in-volumes-a-sweep-filled-with-hair">Calculated highlights</a></li>
 <li><a href="#motion-capture">Calibrated cameras</a></li>
 <li><a href="#animation">Camera</a> <a class="more" href="#exporting">2</a></li>
@@ -8423,7 +8476,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#machine-parts-nozzles-gears-pulleys-a-snap-fit">Chain sprocket</a></li>
 <li><a href="#assemblies-joints-between-parts">Chains</a></li>
 <li><a href="#smoke-fire-and-explosions">Character on fire</a></li>
-<li><a href="#assemblies-joints-between-parts">Check</a></li>
+<li><a href="#assemblies-joints-between-parts">Check</a> <a class="more" href="#drawing-on-the-surface">2</a></li>
 <li><a href="#assemblies-joints-between-parts">Check collisions</a></li>
 <li><a href="#how-the-model-is-drawn">Chrome</a></li>
 <li><a href="#smoke-fire-and-explosions">Cigarette and incense smoke</a></li>
@@ -8434,28 +8487,29 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#drawing-a-spine-or-a-profile">Click</a></li>
 <li><a href="#circular-arcs">Click a segment</a></li>
 <li><a href="#circular-arcs">Click an arc</a></li>
-<li><a href="#drawing-on-the-surface">Click points</a></li>
 <li><a href="#coils-springs-threads-shells-and-horns">Climb</a></li>
 <li><a href="#animation">Clips and blocks</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Close an opening</a></li>
 <li><a href="#a-stack-of-sweeps-from-cuts">Close the ends</a></li>
 <li><a href="#node-groups">Closed</a></li>
 <li><a href="#rigid-bodies-physics">Cloth</a></li>
+<li><a href="#cloth-pieces">Cloth pieces</a></li>
 <li><a href="#routes">Clothes and figures</a></li>
 <li><a href="#materials-and-textures">Clothes from patterns</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Clothes over fat</a></li>
+<li><a href="#more-tools-for-building-and-posing">Clothes over fat</a> <a class="more" href="#muscles-fat-and-bone-under-the-skin">2</a></li>
 <li><a href="#routes">Cloud</a></li>
 <li><a href="#materials-and-textures">Clouds</a> <a class="more" href="#smoke-fire-and-explosions">2</a></li>
 <li><a href="#dust-and-cobwebs">Cobwebs</a></li>
 <li><a href="#flex-parts">Coil spring</a></li>
 <li><a href="#coils-springs-threads-shells-and-horns">Coils</a></li>
-<li><a href="#how-the-model-is-drawn">Colour</a></li>
+<li><a href="#how-the-model-is-drawn">Colour</a> <a class="more" href="#materials-and-textures">2</a></li>
 <li><a href="#exporting">Colour in exports</a></li>
-<li><a href="#flocks-birds-fish-bees">Colours</a></li>
+<li><a href="#fireworks">Colours</a> <a class="more" href="#flocks-birds-fish-bees">2</a></li>
 <li><a href="#more-tools-for-building-and-posing">Combine on a bone</a></li>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Commit as sweeps</a></li>
 <li><a href="#cutting-and-joining-sweeps">Connect</a></li>
 <li><a href="#more-tools-for-building-and-posing">Constraints</a></li>
+<li><a href="#drawing-on-the-surface">Convert</a></li>
 <li><a href="#arrays-along-a-curve-or-on-a-surface">Copies</a></li>
 <li><a href="#particles">Copies of a part</a></li>
 <li><a href="#routes">Coral</a></li>
@@ -8480,9 +8534,9 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-lattice-node">Decal</a></li>
 <li><a href="#what-a-click-selects">Deleting</a></li>
 <li><a href="#exporting">Depth of field</a></li>
-<li><a href="#stats-and-checks">Design rules</a></li>
+<li><a href="#drawing-on-the-surface">Design rules</a> <a class="more" href="#stats-and-checks">2</a></li>
 <li><a href="#twist-and-roll">Dials</a></li>
-<li><a href="#direct-editing-push-and-pull-the-model-itself">Direct editing</a></li>
+<li><a href="#editing-in-the-3d-view">Direct editing</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
 <li><a href="#how-the-model-is-drawn">Direction</a> <a class="more" href="#stats-and-checks">2</a></li>
 <li><a href="#stats-and-checks">Direction view</a></li>
 <li><a href="#speed-and-quality-settings">Display detail</a></li>
@@ -8494,12 +8548,12 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#draft-sides-that-lean-so-it-comes-out-of-a-mould">Draft</a></li>
 <li><a href="#draft-mode-when-the-scene-gets-heavy">Draft mode</a></li>
 <li><a href="#effects-where-they-are-and-the-preview">Drafts</a></li>
-<li><a href="#drawing">Drag</a> <a class="more" href="#drawing-a-spine-or-a-profile">2</a> <a class="more" href="#node-groups">3</a> <a class="more" href="#drawing-on-the-surface">4</a></li>
+<li><a href="#drawing">Drag</a> <a class="more" href="#drawing-a-spine-or-a-profile">2</a> <a class="more" href="#node-groups">3</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Drag a point</a></li>
 <li><a href="#circular-arcs">Drag a segment</a></li>
-<li><a href="#direct-editing-push-and-pull-the-model-itself">Drag a side face</a></li>
-<li><a href="#direct-editing-push-and-pull-the-model-itself">Drag an edge</a></li>
-<li><a href="#direct-editing-push-and-pull-the-model-itself">Drag an end cap</a></li>
+<li><a href="#editing-in-the-3d-view">Drag a side face</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
+<li><a href="#editing-in-the-3d-view">Drag an edge</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
+<li><a href="#editing-in-the-3d-view">Drag an end cap</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
 <li><a href="#morph-shapes-and-the-morph-manager">Drag on the part</a></li>
 <li><a href="#lights">Drag the icon</a></li>
 <li><a href="#guides-measuring-to-another-object">Dragging</a></li>
@@ -8543,24 +8597,26 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#extracting-a-line-from-a-surface">Extracting a line from a surface</a></li>
 </ul>
 <h4 id="idx-F">F</h4><ul>
-<li><a href="#cloth-pieces">Flags</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Fabric / leather</a></li>
 <li><a href="#face-capture-onto-morph-shapes">Face capture onto morph shapes</a></li>
-<li><a href="#face-nets-shape-a-face-by-a-net-of-points">Face nets</a></li>
+<li><a href="#editing-in-the-3d-view">Face nets</a> <a class="more" href="#face-nets-shape-a-face-by-a-net-of-points">2</a></li>
 <li><a href="#particles">Falling like a feather</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Falloff</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Fat</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Fat bodies</a></li>
+<li><a href="#more-tools-for-building-and-posing">Fat</a> <a class="more" href="#muscles-fat-and-bone-under-the-skin">2</a></li>
+<li><a href="#more-tools-for-building-and-posing">Fat bodies</a> <a class="more" href="#muscles-fat-and-bone-under-the-skin">2</a></li>
+<li><a href="#routes">Feather</a></li>
 <li><a href="#lip-sync">Feelings</a></li>
-<li><a href="#face-capture-onto-morph-shapes">File</a></li>
+<li><a href="#drawing-on-the-surface">Filament</a></li>
+<li><a href="#drawing-on-the-surface">File</a> <a class="more" href="#face-capture-onto-morph-shapes">2</a></li>
 <li><a href="#uv-maps-pictures-and-movies-baking">File &gt; Export textured</a></li>
 <li><a href="#rendering">File &gt; Render</a></li>
+<li><a href="#drawing-on-the-surface">File routes</a></li>
 <li><a href="#liquids">Fill it</a></li>
-<li><a href="#drawing-on-the-surface">Fillet</a></li>
 <li><a href="#a-fillet-that-changes-along-the-seam">Fillet that changes along the seam</a></li>
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Finger  joint</a></li>
 <li><a href="#more-tools-for-building-and-posing">Fingers and grip</a></li>
 <li><a href="#fire-that-spreads">Fire that spreads</a></li>
+<li><a href="#fireworks">Fireworks</a></li>
 <li><a href="#the-first-run-screen">First-run screen</a></li>
 <li><a href="#routes">Fish</a></li>
 <li><a href="#asymmetric-scale">Fit</a></li>
@@ -8570,12 +8626,13 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#when-a-fillet-will-not-take">Fit to mesh</a></li>
 <li><a href="#lenses-for-glasses-a-study-tool">Fit to the face</a> <a class="more" href="#the-eggshell-mould">2</a></li>
 <li><a href="#stats-and-checks">Fits in</a></li>
+<li><a href="#drawing-on-the-surface">Fix</a></li>
 <li><a href="#actions-whole-moves">Fixed points</a></li>
 <li><a href="#machine-parts-nozzles-gears-pulleys-a-snap-fit">Flat-belt pulley</a></li>
 <li><a href="#flex-parts">Flex parts</a></li>
 <li><a href="#flocks-birds-fish-bees">Flocks</a></li>
 <li><a href="#routes">Flower</a></li>
-<li><a href="#direct-editing-push-and-pull-the-model-itself">Flush faces together</a></li>
+<li><a href="#editing-in-the-3d-view">Flush faces together</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
 <li><a href="#follow-through-balance-and-walking">Follow-through</a></li>
 <li><a href="#follow-through-balance-and-walking">Follow-through, balance and walking</a></li>
 <li><a href="#ik-a-chain-that-reaches">Foot roll</a></li>
@@ -8586,6 +8643,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-four-graphs">Four graphs</a></li>
 <li><a href="#bodies-and-animals">Four legs</a></li>
 <li><a href="#rigid-bodies-physics">Friction</a></li>
+<li><a href="#drawing-on-the-surface">Fripple</a></li>
 <li><a href="#grow-on-it-crystals-grass-frost-a-vine">Frost</a></li>
 <li><a href="#smooth-curvature-continuous-fillets">Fullness</a></li>
 <li><a href="#hair-in-volumes-a-sweep-filled-with-hair">Fur</a></li>
@@ -8597,6 +8655,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#routes">Gemstone</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">General</a></li>
 <li><a href="#routes">Generate</a></li>
+<li><a href="#materials-and-textures">Ghosts</a></li>
 <li><a href="#how-the-model-is-drawn">Glass</a></li>
 <li><a href="#exporting">GLB</a></li>
 <li><a href="#exporting">Glow</a></li>
@@ -8621,7 +8680,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Half lap</a></li>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Handles on a bend</a></li>
 <li><a href="#animation-helpers">Hands and toes</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Hard places by hand</a></li>
+<li><a href="#more-tools-for-building-and-posing">Hard places by hand</a> <a class="more" href="#muscles-fat-and-bone-under-the-skin">2</a></li>
 <li><a href="#parts-catalogue">Hardware</a></li>
 <li><a href="#coils-springs-threads-shells-and-horns">Heading</a></li>
 <li><a href="#lip-sync">Hear the words</a></li>
@@ -8632,7 +8691,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#machine-parts-nozzles-gears-pulleys-a-snap-fit">Helical gear pair</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Hem</a></li>
 <li><a href="#what-gets-exported">Hidden</a></li>
-<li><a href="#direct-editing-push-and-pull-the-model-itself">Hole</a></li>
+<li><a href="#editing-in-the-3d-view">Hole</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
 <li><a href="#importing-cad-parts-and-meshes">Holes</a></li>
 <li><a href="#when-something-will-not-build">Holes in a solid</a></li>
 <li><a href="#hollow">Hollow</a></li>
@@ -8641,7 +8700,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#holograms-and-scan-lines">Holograms and scan lines</a></li>
 <li><a href="#guides-measuring-to-another-object">Horizontal</a></li>
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Housing</a></li>
-<li><a href="#direct-editing-push-and-pull-the-model-itself">Hover</a></li>
+<li><a href="#editing-in-the-3d-view">Hover</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
 <li><a href="#how-the-model-is-drawn">How the model is drawn</a></li>
 </ul>
 <h4 id="idx-I">I</h4><ul>
@@ -8651,13 +8710,14 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#ik-a-chain-that-reaches">IK and FK together</a></li>
 <li><a href="#posing">IK handles on something</a></li>
 <li><a href="#the-skeleton-s-node">IK, under its bone</a></li>
-<li><a href="#direct-editing-push-and-pull-the-model-itself">Imported CAD part</a></li>
+<li><a href="#editing-in-the-3d-view">Imported CAD part</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
 <li><a href="#importing-cad-parts-and-meshes">Importing CAD parts and meshes</a></li>
 <li><a href="#mirroring-an-object">Include everything feeding it</a></li>
 <li><a href="#the-lattice-node">Infill</a></li>
 <li><a href="#the-lattice-node">Infill and surface patterns</a></li>
 <li><a href="#materials-and-textures">Inner colour</a></li>
-<li><a href="#reliefs-a-picture-or-a-height-map-raises-a-face">Invert</a></li>
+<li><a href="#node-materials">Inputs</a></li>
+<li><a href="#editing-in-the-3d-view">Invert</a> <a class="more" href="#reliefs-a-picture-or-a-height-map-raises-a-face">2</a></li>
 </ul>
 <h4 id="idx-J">J</h4><ul>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Join two openings</a></li>
@@ -8683,13 +8743,17 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#lathe">Lathe</a></li>
 <li><a href="#exporting">Lattices</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Lay on</a></li>
+<li><a href="#painting-on-a-part">Layer</a></li>
+<li><a href="#drawing-on-the-surface">Layer files</a></li>
 <li><a href="#asymmetric-scale">Layer jumps</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Layered effects</a></li>
 <li><a href="#animation">Layers</a> <a class="more" href="#painting-on-a-part">2</a></li>
+<li><a href="#drawing-on-the-surface">Layers and light</a></li>
+<li><a href="#drawing-on-the-surface">Layers and travel</a></li>
 <li><a href="#routes">Leaf</a></li>
 <li><a href="#follow-through-balance-and-walking">Lean</a></li>
 <li><a href="#placing-objects-exactly">Length</a></li>
-<li><a href="#draft-mode-when-the-scene-gets-heavy">Lens</a> <a class="more" href="#exporting">2</a></li>
+<li><a href="#draft-mode-when-the-scene-gets-heavy">Lens</a> <a class="more" href="#rendering">2</a> <a class="more" href="#exporting">3</a></li>
 <li><a href="#light-streaks-stars-rays-lens-flares">Lens flare</a></li>
 <li><a href="#lenses-for-glasses-a-study-tool">Lens shape</a> <a class="more" href="#the-eggshell-mould">2</a></li>
 <li><a href="#lenses-for-glasses-a-study-tool">Lenses for glasses</a> <a class="more" href="#the-eggshell-mould">2</a></li>
@@ -8726,13 +8790,14 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#animation">Loops</a></li>
 </ul>
 <h4 id="idx-M">M</h4><ul>
-<li><a href="#machining-g-code-for-a-cnc">Machine</a></li>
+<li><a href="#drawing-on-the-surface">Machine</a> <a class="more" href="#machining-g-code-for-a-cnc">2</a></li>
 <li><a href="#machine-parts-nozzles-gears-pulleys-a-snap-fit">Machine parts</a></li>
 <li><a href="#machining-g-code-for-a-cnc">Machining</a></li>
-<li><a href="#machining-g-code-for-a-cnc">Machining icon</a></li>
+<li><a href="#drawing-on-the-surface">Machining icon</a> <a class="more" href="#machining-g-code-for-a-cnc">2</a></li>
 <li><a href="#importing-cad-parts-and-meshes">Made for hard parts</a></li>
 <li><a href="#slime-one-icon-for-all-of-it">Made of slime</a></li>
 <li><a href="#smoke-fire-and-explosions">Magic</a></li>
+<li><a href="#particles">Magic that lingers</a></li>
 <li><a href="#drivers">Make</a> <a class="more" href="#the-eggshell-mould">2</a></li>
 <li><a href="#make-it-with-ai">Make it with AI</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Make symmetric</a></li>
@@ -8740,7 +8805,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#materials-and-textures">Manikin from measurements</a></li>
 <li><a href="#bodies-and-animals">Markers</a></li>
 <li><a href="#rigid-bodies-physics">Material</a> <a class="more" href="#stats-and-checks">2</a></li>
-<li><a href="#machining-g-code-for-a-cnc">Material and stock</a></li>
+<li><a href="#drawing-on-the-surface">Material and stock</a> <a class="more" href="#machining-g-code-for-a-cnc">2</a></li>
 <li><a href="#materials-and-textures">Materials and textures</a></li>
 <li><a href="#materials-and-textures">Materials inside a combine</a></li>
 <li><a href="#parts-catalogue">Mechanisms</a></li>
@@ -8765,22 +8830,25 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#motion-capture">Motion capture</a></li>
 <li><a href="#the-eggshell-mould">Mould settings</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Move</a></li>
+<li><a href="#drawing-on-the-surface">Move / copy</a></li>
 <li><a href="#moving-the-gizmo-for-a-moment">Moving the gizmo for a moment</a></li>
 <li><a href="#more-tools-for-building-and-posing">Moving the whole skeleton</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Multi-bone that only twists</a></li>
+<li><a href="#more-tools-for-building-and-posing">Multi-bone that only twists</a> <a class="more" href="#muscles-fat-and-bone-under-the-skin">2</a></li>
+<li><a href="#more-tools-for-building-and-posing">Muscles</a></li>
 <li><a href="#muscles-fat-and-bone-under-the-skin">Muscles, fat and bone under the skin</a></li>
 <li><a href="#routes">Mushroom</a></li>
 </ul>
 <h4 id="idx-N">N</h4><ul>
-<li><a href="#node-materials">Node materials</a></li>
 <li><a href="#bodies-and-animals">Natural skeleton</a></li>
-<li><a href="#reliefs-a-picture-or-a-height-map-raises-a-face">Natural surfaces</a></li>
+<li><a href="#editing-in-the-3d-view">Natural surfaces</a> <a class="more" href="#reliefs-a-picture-or-a-height-map-raises-a-face">2</a></li>
 <li><a href="#routes">Nature</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Near side only</a></li>
 <li><a href="#offset-and-mirror-a-drawing-how-to-hollow-something">Negative offset</a></li>
 <li><a href="#parts-catalogue">New</a></li>
 <li><a href="#node-groups">Node groups</a></li>
-<li><a href="#nodes">Nodes</a></li>
+<li><a href="#node-materials">Node materials</a></li>
+<li><a href="#nodes">Nodes</a> <a class="more" href="#node-materials">2</a></li>
+<li><a href="#drawing-on-the-surface">Normal</a></li>
 <li><a href="#animation-helpers">Notes on the animation</a></li>
 <li><a href="#the-terms-updates-and-what-this-is-for">Nothing is sent anywhere</a></li>
 <li><a href="#stats-and-checks">Nothing starts in mid-air</a></li>
@@ -8794,7 +8862,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#node-groups">Open</a></li>
 <li><a href="#the-eggshell-mould">Open at the top</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Open face</a></li>
-<li><a href="#machining-g-code-for-a-cnc">Operations</a></li>
+<li><a href="#drawing-on-the-surface">Operations</a> <a class="more" href="#machining-g-code-for-a-cnc">2</a></li>
 <li><a href="#posing">Orbiting in Pose</a></li>
 <li><a href="#arrays-along-a-curve-or-on-a-surface">Original as well</a></li>
 <li><a href="#guides-measuring-to-another-object">Overconstraint check</a></li>
@@ -8802,7 +8870,8 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 </ul>
 <h4 id="idx-P">P</h4><ul>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Page</a></li>
-<li><a href="#reliefs-a-picture-or-a-height-map-raises-a-face">Paint a relief</a></li>
+<li><a href="#editing-in-the-3d-view">Paint a relief</a> <a class="more" href="#reliefs-a-picture-or-a-height-map-raises-a-face">2</a></li>
+<li><a href="#materials-and-textures">Paint over skin</a></li>
 <li><a href="#weights-points-shared-between-bones">Painting</a></li>
 <li><a href="#painting-on-a-part">Painting on a part</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Paper / card</a></li>
@@ -8830,7 +8899,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#placing-a-section-as-a-profile">Placing a section as a profile</a></li>
 <li><a href="#placing-objects-exactly">Placing objects exactly</a></li>
 <li><a href="#routes">Plait</a></li>
-<li><a href="#machining-g-code-for-a-cnc">Plan and simulate</a></li>
+<li><a href="#drawing-on-the-surface">Plan and simulate</a> <a class="more" href="#machining-g-code-for-a-cnc">2</a></li>
 <li><a href="#extracting-a-line-from-a-surface">Plane</a></li>
 <li><a href="#routes">Plane per leg</a></li>
 <li><a href="#plasma-jets">Plasma jets</a></li>
@@ -8842,6 +8911,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#posing">Pose</a></li>
 <li><a href="#posing">Pose bar</a></li>
 <li><a href="#posing">Pose manager</a></li>
+<li><a href="#what-gets-exported">Posed and animated parts</a></li>
 <li><a href="#posing">Posing</a></li>
 <li><a href="#posing">Posing ball</a></li>
 <li><a href="#the-eggshell-mould">Pour box for plaster</a></li>
@@ -8870,7 +8940,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-bridge-node">Reach</a></li>
 <li><a href="#placing-objects-exactly">Readout</a></li>
 <li><a href="#rigid-bodies-physics">Ready-made</a> <a class="more" href="#wet-water-drops">2</a></li>
-<li><a href="#asymmetric-scale">Reality check</a></li>
+<li><a href="#asymmetric-scale">Reality check</a> <a class="more" href="#drawing-on-the-surface">2</a></li>
 <li><a href="#make-it-with-ai">Rebuild a mesh</a></li>
 <li><a href="#animation">Record</a></li>
 <li><a href="#more-tools-for-building-and-posing">Recording keeps the start</a></li>
@@ -8881,7 +8951,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#when-a-fillet-will-not-take">Relative</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Relax</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Relax everything</a></li>
-<li><a href="#reliefs-a-picture-or-a-height-map-raises-a-face">Reliefs</a></li>
+<li><a href="#editing-in-the-3d-view">Reliefs</a> <a class="more" href="#reliefs-a-picture-or-a-height-map-raises-a-face">2</a></li>
 <li><a href="#rendering">Render</a></li>
 <li><a href="#animation">Render in parts</a></li>
 <li><a href="#animation">Render layers</a></li>
@@ -8892,9 +8962,10 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#rendering">Rendering on several computers</a></li>
 <li><a href="#routes">Repeats</a></li>
 <li><a href="#the-lattice-node">Repeller point</a></li>
+<li><a href="#drawing-on-the-surface">Report</a></li>
 <li><a href="#placing-objects-exactly">Repositioning</a></li>
+<li><a href="#drawing-on-the-surface">Resin</a></li>
 <li><a href="#animation">Restyle with AI</a></li>
-<li><a href="#drawing-on-the-surface">Result</a></li>
 <li><a href="#assets">Rigged assets</a></li>
 <li><a href="#bodies-and-animals">Rigging an animal</a></li>
 <li><a href="#drawing-a-spine-or-a-profile">Right-click</a> <a class="more" href="#right-click">2</a></li>
@@ -8915,7 +8986,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#editing-in-the-3d-view">Rounded corners</a></li>
 <li><a href="#drawing">Rounding a corner</a></li>
 <li><a href="#rounding-and-chamfering-a-corner">Rounding and chamfering a corner</a></li>
-<li><a href="#direct-editing-push-and-pull-the-model-itself">Rounding as one</a></li>
+<li><a href="#editing-in-the-3d-view">Rounding as one</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
 <li><a href="#rounding-the-rims-of-an-end">Rounding the rims of an end</a></li>
 <li><a href="#routes">Routes</a></li>
 <li><a href="#the-lattice-node">Rub out</a></li>
@@ -8923,12 +8994,10 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#rust-patina-and-moss">Rust, patina and moss</a></li>
 </ul>
 <h4 id="idx-S">S</h4><ul>
-<li><a href="#cloth-pieces">Sails</a></li>
-<li><a href="#tendrils">Symbiote</a></li>
 <li><a href="#animation">Save</a></li>
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Save CSV</a></li>
 <li><a href="#lenses-for-glasses-a-study-tool">Save data sheet</a> <a class="more" href="#the-eggshell-mould">2</a></li>
-<li><a href="#machining-g-code-for-a-cnc">Save G-code</a> <a class="more" href="#lathe">2</a></li>
+<li><a href="#drawing-on-the-surface">Save G-code</a> <a class="more" href="#machining-g-code-for-a-cnc">2</a> <a class="more" href="#lathe">3</a></li>
 <li><a href="#rendering">Save picture</a></li>
 <li><a href="#assets">Save selected</a></li>
 <li><a href="#extracting-a-line-from-a-surface">Save to library</a></li>
@@ -8941,7 +9010,8 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#parts-catalogue">Screws and holes</a></li>
 <li><a href="#make-it-with-ai">Script box</a></li>
 <li><a href="#scripting">Scripting</a></li>
-<li><a href="#the-sculpting-brush">Sculpting brush</a></li>
+<li><a href="#subd-box-modelling-that-stays-exact-cad">Sculpt</a></li>
+<li><a href="#editing-in-the-3d-view">Sculpting brush</a> <a class="more" href="#the-sculpting-brush">2</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Seam</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Seam list</a></li>
 <li><a href="#stats-and-checks">Seams</a></li>
@@ -8964,6 +9034,8 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-bridge-node">Sharp corners</a></li>
 <li><a href="#shatter-break-a-part-into-pieces">Shatter</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Sheet metal</a></li>
+<li><a href="#fireworks">Shells</a></li>
+<li><a href="#materials-and-textures">Shine</a></li>
 <li><a href="#particles">Shockwave</a></li>
 <li><a href="#cameras-and-shots">Shots</a></li>
 <li><a href="#the-eggshell-mould">Show</a></li>
@@ -8976,7 +9048,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-skeleton-s-node">Skeleton&#x27;s node</a></li>
 <li><a href="#the-skeleton-s-node">Skeleton&#x27;s type</a></li>
 <li><a href="#make-it-with-ai">Sketch it</a></li>
-<li><a href="#muscles-fat-and-bone-under-the-skin">Skin</a></li>
+<li><a href="#more-tools-for-building-and-posing">Skin</a> <a class="more" href="#muscles-fat-and-bone-under-the-skin">2</a></li>
 <li><a href="#materials-and-textures">Skin look</a></li>
 <li><a href="#materials-and-textures">Skin look, and an inner colour</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Slide</a></li>
@@ -8998,7 +9070,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#snow-that-builds-up">Snow that builds up</a></li>
 <li><a href="#routes">Snowflake</a></li>
 <li><a href="#thin-films">Soap bubbles</a></li>
-<li><a href="#the-sculpting-brush">Soft falloff</a></li>
+<li><a href="#editing-in-the-3d-view">Soft falloff</a> <a class="more" href="#the-sculpting-brush">2</a></li>
 <li><a href="#rigid-bodies-physics">Soft parts</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Source</a></li>
 <li><a href="#particles">Sparkle trails</a></li>
@@ -9016,10 +9088,11 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#stacked-sheets">Stacked sheets</a></li>
 <li><a href="#bodies-and-animals">Standard humanoid limits</a></li>
 <li><a href="#light-streaks-stars-rays-lens-flares">Star</a></li>
-<li><a href="#the-effect-engine-every-setting-and-your-own-effects">Start from</a></li>
+<li><a href="#node-materials">Start from</a> <a class="more" href="#the-effect-engine-every-setting-and-your-own-effects">2</a></li>
 <li><a href="#rigid-bodies-physics">Start push</a></li>
 <li><a href="#assets">Starter shelf</a></li>
 <li><a href="#stats-and-checks">Stats and checks</a></li>
+<li><a href="#painting-on-a-part">Stencil</a></li>
 <li><a href="#exporting">STEP</a></li>
 <li><a href="#importing-cad-parts-and-meshes">STEP, IGES, BREP</a></li>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Stick ends</a></li>
@@ -9031,14 +9104,16 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#morph-shapes-and-the-morph-manager">Store shape</a></li>
 <li><a href="#cameras-and-shots">Storyboard</a></li>
 <li><a href="#wrapping-a-part-onto-a-surface">Straight down</a></li>
-<li><a href="#direct-editing-push-and-pull-the-model-itself">Straight side</a></li>
+<li><a href="#editing-in-the-3d-view">Straight side</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
 <li><a href="#light-streaks-stars-rays-lens-flares">Strength</a> <a class="more" href="#morph-shapes-and-the-morph-manager">2</a> <a class="more" href="#stats-and-checks">3</a></li>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Stretch</a></li>
+<li><a href="#materials-and-textures">Stretched shine</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Strip</a></li>
 <li><a href="#rendering">Studio reflections</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">SubD</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">SubD box</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">SubD over a part</a></li>
+<li><a href="#materials-and-textures">Surface</a></li>
 <li><a href="#the-lattice-node">Surface cages</a></li>
 <li><a href="#the-lattice-node">Surface patterns</a></li>
 <li><a href="#routes">Sweep&#x27;s spine freed into 3D</a></li>
@@ -9046,15 +9121,14 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Symmetry while drawing</a></li>
 </ul>
 <h4 id="idx-T">T</h4><ul>
-<li><a href="#cloth-pieces">Tents</a></li>
-<li><a href="#tendrils">Tendrils</a></li>
 <li><a href="#assemblies-joints-between-parts">Take the joint off</a></li>
 <li><a href="#stats-and-checks">Takes a push of</a></li>
 <li><a href="#the-stick-figure-balls-and-sticks-like-zspheres">Tangent to the balls</a></li>
-<li><a href="#drawing-on-the-surface">Tapered stroke ends</a></li>
 <li><a href="#lights">Temperature</a></li>
+<li><a href="#tendrils">Tendrils</a></li>
 <li><a href="#the-terms-updates-and-what-this-is-for">Terms, updates, and what this is for</a></li>
 <li><a href="#routes">Terrain</a></li>
+<li><a href="#drawing-on-the-surface">Test piece</a></li>
 <li><a href="#text-on-a-part">Text on a part</a></li>
 <li><a href="#slime-one-icon-for-all-of-it">Thick slime oozes</a></li>
 <li><a href="#the-eggshell-mould">Thickness</a></li>
@@ -9073,9 +9147,10 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#smoke-fire-and-explosions">Tornado</a></li>
 <li><a href="#follow-through-balance-and-walking">Trail</a></li>
 <li><a href="#tool-tray">Tray</a></li>
-<li><a href="#routes">Tree</a></li>
+<li><a href="#drawing-on-the-surface">Tree</a> <a class="more" href="#routes">2</a></li>
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Trees</a></li>
 <li><a href="#keep-only-what-s-inside">Trim blends</a></li>
+<li><a href="#more-tools-for-building-and-posing">True-to-life fat</a> <a class="more" href="#muscles-fat-and-bone-under-the-skin">2</a></li>
 <li><a href="#assemblies-joints-between-parts">Try it</a></li>
 <li><a href="#hair-in-volumes-a-sweep-filled-with-hair">Turned</a></li>
 <li><a href="#slime-one-icon-for-all-of-it">Turned into slime</a></li>
@@ -9085,7 +9160,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#keep-only-what-s-inside">Two / together</a></li>
 <li><a href="#placing-objects-exactly">Two different distances</a></li>
 <li><a href="#lights">Type</a></li>
-<li><a href="#direct-editing-push-and-pull-the-model-itself">Type a number</a></li>
+<li><a href="#editing-in-the-3d-view">Type a number</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
 <li><a href="#the-lattice-node">Types</a> <a class="more" href="#parameters">2</a></li>
 </ul>
 <h4 id="idx-U">U</h4><ul>
@@ -9103,6 +9178,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#machine-parts-nozzles-gears-pulleys-a-snap-fit">V-belt pulley</a></li>
 <li><a href="#what-the-app-notices-while-you-draw">Very short segments</a></li>
 <li><a href="#face-capture-onto-morph-shapes">Video</a></li>
+<li><a href="#painting-on-a-part">View</a></li>
 <li><a href="#vines-that-grow">Vines that grow</a></li>
 </ul>
 <h4 id="idx-W">W</h4><ul>
@@ -9110,8 +9186,10 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#rigid-bodies-physics">Wakes</a></li>
 <li><a href="#follow-through-balance-and-walking">Walk cycle</a></li>
 <li><a href="#actions-whole-moves">Walk styles and speed</a></li>
+<li><a href="#light-trails">Wall of light</a></li>
 <li><a href="#the-lattice-node">Walls</a></li>
 <li><a href="#stats-and-checks">Walls and cavities</a></li>
+<li><a href="#drawing-on-the-surface">Walls, skins, infill</a></li>
 <li><a href="#make-it-with-ai">Want it different?</a></li>
 <li><a href="#water-surfaces-waves-and-ripples">Water surfaces</a></li>
 <li><a href="#water-surfaces-waves-and-ripples">Waves</a></li>
@@ -9139,9 +9217,11 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#smooth-curvature-continuous-fillets">Which is which</a></li>
 <li><a href="#asymmetric-scale">Which way it splits</a></li>
 <li><a href="#liquids">Whitewater</a></li>
+<li><a href="#drawing-on-the-surface">Who and when</a></li>
 <li><a href="#more-tools-for-building-and-posing">Whole skeleton</a></li>
 <li><a href="#when-a-fillet-will-not-take">Wider than the part</a></li>
 <li><a href="#routes">Width</a></li>
+<li><a href="#routes">Wings</a></li>
 <li><a href="#how-the-model-is-drawn">Wireframe</a></li>
 <li><a href="#the-effect-engine-every-setting-and-your-own-effects">Wisps are</a></li>
 <li><a href="#woodwork-the-cut-list-the-stock-the-cutting-diagrams">Woodwork</a></li>
