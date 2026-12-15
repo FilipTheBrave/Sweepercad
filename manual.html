@@ -2756,6 +2756,19 @@ it, if you tick that); select it and open the dialog again to change a number an
 at the measured places - a tape laid tight round it reads what you typed - and smooth in
 between: a tailor's dummy, not a likeness. Dress it with <strong>Clothes from patterns</strong> and
 the pattern is that person's size.</p>
+<h4 id="the-detailed-figure">The detailed figure</h4>
+<p>The <strong>clothes</strong> icon in the view has <strong>Detailed figure</strong>: a human body with sliders - <strong>woman → man</strong>,
+<strong>young → old</strong>, <strong>muscle</strong>, <strong>weight</strong>, <strong>height</strong>, and for a woman the <strong>chest</strong> from small to large and from
+soft to firm. The two pictures show it from the front and from the side as you move them, with how tall it
+stands. <strong>Make the figure</strong> adds it as one smooth SubD part; with <strong>its skeleton</strong> ticked it comes on nineteen
+bones - trunk, neck, head, shoulders, arms, hands, legs, feet - already weighted to them, so it can be posed at
+once. Select it and open the dialog again to move a slider and <strong>Update</strong> it where it stands: the same body, its
+bones moved along (clothes it wears are then hung again).</p>
+<p>It is a part like any other: sculpt it, paint it, give it muscles, hard places, fat and clothes. Its <strong>chest is
+true-to-life fat from the start</strong>: as large as the slider makes it, it hangs when the figure bends, settles when
+it lies down and swings when it jumps - the fat's own controls (kind, mass, damping, swing) are in the fat tools.
+The body has more faces than exact smooth patches can be made of, so it is drawn from its own points on the
+smooth surface, one step finer than the cage - round also where it is stretched big.</p>
 <h4 id="clothes-from-patterns">Clothes from patterns</h4>
 <figure><a href="manual/clothes_bent.jpg"><img src="manual/clothes_bent.jpg" alt="A dressed character, a knee and an elbow bent"></a><figcaption>Trousers and a shirt on a character on a skeleton: the clothes follow the pose and fold at the bends.</figcaption></figure>
 <p>Select the part to dress and click the <strong>clothes</strong> icon in the view: <strong>Clothes from
@@ -2796,10 +2809,24 @@ fabric's own stretch still sets the rest. <strong>Dart</strong> cuts a dart
 where you click on an edge: a wedge taken out of the cloth, its two sides sewn
 together, so the piece narrows there (a waist) or curves over a hip or a bust. Drag
 the dart's point for its depth and the two corners of its mouth for its width; with
-left = right you get one each side. <strong>Fabric</strong> picks cotton, silk, jersey, linen, wool, denim, leather or tulle, or set
-stretch, stiffness, weight and drape yourself. <strong>Cut, stitch and hang it</strong> works the
+left = right you get one each side. <strong>Fabric</strong> picks cotton, silk, jersey, linen, wool, denim, leather or tulle - or a
+stretch fabric: rib knit, sock knit, elastane, power mesh, stretch denim, neoprene, latex - or set
+it yourself: <strong>stretch round</strong> the body and <strong>along</strong> it (a rib knit gives far more round than along, a stretch
+denim only round), <strong>pull back</strong> (how hard it pulls when stretched: a soft sock knit little, elastane more, latex a
+lot), stiffness, weight and drape. <strong>Cut, stitch and hang it</strong> works the
 cloth out as real fabric: it hardly stretches along its threads, folds by its
-stiffness, and lies on the part. <strong>Trousers</strong> are two fronts and two backs, sewn at the sides, inside the legs and down
+stiffness, and lies on the part. <strong>Cut smaller than the part</strong>: the <strong>loose</strong> slider goes below zero - the garment
+is then cut narrower than the part and stretched on (a tight top, a sock); a fabric stretchier than jersey can be
+pulled to twice its cut size and more. The held edge of such a garment lies on the body as a taut band does, and
+in motion the cloth that is pulled tight onto the body stays where the body carries it - as one smooth sheet: it
+does not follow every bit of skin sliding under it (a cloth that grips, like latex, follows more closely than a
+smooth knit). <strong>Tight clothes hold the
+fat</strong>: on a figure with <strong>true-to-life fat</strong>, what it wears tight is worked out together with the fat - the cloth
+presses the fat in as far as its threads pull and slackens as the fat gives way, spans the hollows, and the fat it
+presses comes out where nothing covers it (over the edge of a top). How much is the cut and the fabric: a soft
+knit cut a little small holds the shape, elastane cut much smaller presses it flat. In motion the same garment holds
+the fat back - it swings less. Hanging such a garment takes a little longer: the fat settles under it, and the
+same cloth is settled once more on the body as it then lies. <strong>Trousers</strong> are two fronts and two backs, sewn at the sides, inside the legs and down
 the middle; the figure's legs are found by themselves when it stands feet down (a
 short length makes shorts, flare widens the legs). A <strong>shirt</strong> is a front and a back with armholes and
 a neckline, sewn at the sides and over the shoulders, and two sleeves sewn into the
@@ -2824,11 +2851,16 @@ piece. Every seam has a short match mark on both of its pieces: lay mark on mark
 you sew. Stitched edges
 carry matching colours and numbers, the dashed line is the stitching line. Hung clothes are tied to the
 part's surface: move the part, pose it or play its animation and the clothes go with
-it, eased at every frame so they neither stretch nor pass through the body (they
-follow; they do not swing or flutter of their own yet). If the part is rebuilt into a
+it, eased at every frame so they neither stretch nor pass through the body (posed
+at a standstill they follow; with the clock running they move as cloth - see below). If the part is rebuilt into a
 different shape altogether, hang the garment again. The cloth belongs to the part and is kept with the
 project; <strong>Take it off</strong> removes it. The same icon holds the tight clothes: a suit round
 the skeleton, and shrink to fit for a SubD part.</p>
+<p><strong>Clothes in motion</strong>: with the clock running, what a part wears is cloth - from frame to frame it keeps its own
+way of going, falls, is slowed by the air and is pulled along through its threads from where it lies on the body:
+a jump lifts a skirt and lets it fall again, a turn swings it out. It stays out of the body and out of other parts.
+A moment shown again is as it was; with the clock stopped, or after a jump in time, clothes hang as the body
+carries them. What is held (the dashed edge) and cloth pulled tight onto the body stay where the body carries them.</p>
 <figure><a href="manual/clothes_pattern.jpg"><img src="manual/clothes_pattern.jpg" alt="A shirt pattern on paper"></a><figcaption>A shirt pattern as it prints: the cutting line, the dashed stitching line, wider at the hems, a match mark on every seam, the sleeve drawn once.</figcaption></figure>
 <h4 id="clouds">Clouds</h4>
 <p>Give a part the <strong>cloud</strong> material and a render fills its shape with a real cloud:
@@ -4629,8 +4661,8 @@ thread start here too, as they do from their own places. The
 <strong>+ / − / ∩</strong> switch says whether a braid, coil, stick figure, gear or
 thread adds, cuts or keeps only where it overlaps.</p>
 <p><strong>Clothes and figures</strong>: clothes (the clothes menu: from patterns, take
-them off, a tight suit, shrink to fit), a manikin from measurements, and
-a tight suit round a skeleton. The generate icon took the clothes icon's
+them off, a tight suit, shrink to fit), a manikin from measurements, a
+detailed figure with sliders, and a tight suit round a skeleton. The generate icon took the clothes icon's
 place in the view.</p>
 <h4 id="a-braid">A braid</h4>
 <p>Any sweep can be woven into a <strong>braid</strong>, as a coil winds it. The braid
@@ -5592,6 +5624,9 @@ on fat bodies, on fine and on coarse cages.</p>
   it touches.</li>
 <li><strong>By its size, by itself</strong>: a very deep lump is firmer and held on a shorter way in proportion to its size, so
   it swings like a smaller one. The settings mean the same at every size.</li>
+<li><strong>Swing</strong>: how strongly the fat is thrown by the body's starts and stops - a jump, a landing. 1 is as its weight
+has it, less holds it back (0: it only hangs), more exaggerates (2: thrown twice as hard) - whatever kind it is
+and whatever it wears, so a chest held by a tight top can still be made to move. How it hangs does not change.</li>
 <li><strong>How long it takes</strong>: the status bar says when the fat is being worked out and how long it took. While you drag
   a bone it settles roughly and at once, in full when you let go. With the clock running each frame takes a moment
   the first time; <strong>make every frame ready</strong> (on the play bar) works them all out once, and after that the clip
@@ -5726,6 +5761,9 @@ on fat bodies, on fine and on coarse cages.</p>
   it touches.</li>
 <li><strong>By its size, by itself</strong>: a very deep lump is firmer and held on a shorter way in proportion to its size, so
   it swings like a smaller one. The settings mean the same at every size.</li>
+<li><strong>Swing</strong>: how strongly the fat is thrown by the body's starts and stops - a jump, a landing. 1 is as its weight
+has it, less holds it back (0: it only hangs), more exaggerates (2: thrown twice as hard) - whatever kind it is
+and whatever it wears, so a chest held by a tight top can still be made to move. How it hangs does not change.</li>
 <li><strong>How long it takes</strong>: the status bar says when the fat is being worked out and how long it took. While you drag
   a bone it settles roughly and at once, in full when you let go. With the clock running each frame takes a moment
   the first time; <strong>make every frame ready</strong> (on the play bar) works them all out once, and after that the clip
@@ -8496,6 +8534,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#cloth-pieces">Cloth pieces</a></li>
 <li><a href="#routes">Clothes and figures</a></li>
 <li><a href="#materials-and-textures">Clothes from patterns</a></li>
+<li><a href="#materials-and-textures">Clothes in motion</a></li>
 <li><a href="#more-tools-for-building-and-posing">Clothes over fat</a> <a class="more" href="#muscles-fat-and-bone-under-the-skin">2</a></li>
 <li><a href="#routes">Cloud</a></li>
 <li><a href="#materials-and-textures">Clouds</a> <a class="more" href="#smoke-fire-and-explosions">2</a></li>
@@ -8535,6 +8574,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#what-a-click-selects">Deleting</a></li>
 <li><a href="#exporting">Depth of field</a></li>
 <li><a href="#drawing-on-the-surface">Design rules</a> <a class="more" href="#stats-and-checks">2</a></li>
+<li><a href="#materials-and-textures">Detailed figure</a></li>
 <li><a href="#twist-and-roll">Dials</a></li>
 <li><a href="#editing-in-the-3d-view">Direct editing</a> <a class="more" href="#direct-editing-push-and-pull-the-model-itself">2</a></li>
 <li><a href="#how-the-model-is-drawn">Direction</a> <a class="more" href="#stats-and-checks">2</a></li>
@@ -9117,6 +9157,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#the-lattice-node">Surface cages</a></li>
 <li><a href="#the-lattice-node">Surface patterns</a></li>
 <li><a href="#routes">Sweep&#x27;s spine freed into 3D</a></li>
+<li><a href="#more-tools-for-building-and-posing">Swing</a> <a class="more" href="#muscles-fat-and-bone-under-the-skin">2</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Symmetry</a> <a class="more" href="#more-tools-for-building-and-posing">2</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Symmetry while drawing</a></li>
 </ul>
