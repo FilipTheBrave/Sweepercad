@@ -2764,7 +2764,7 @@ stands. <strong>Make the figure</strong> adds it as one smooth SubD part; with <
 bones - trunk, neck, head, shoulders, arms, hands, legs, feet - already weighted to them, so it can be posed at
 once. Select it and open the dialog again to move a slider and <strong>Update</strong> it where it stands: the same body, its
 bones moved along (clothes it wears are then hung again).</p>
-<p>It is a part like any other: sculpt it, paint it, give it muscles, hard places, fat and clothes. Its <strong>chest is
+<p>It is a part like any other: sculpt it, paint it, give it muscles, hard places, fat and clothes. Each figure you make stands on a skeleton of its own, and two figures' true-to-life fat presses against each other (a hug: both give way). Its <strong>chest is
 true-to-life fat from the start</strong>: as large as the slider makes it, it hangs when the figure bends, settles when
 it lies down and swings when it jumps - the fat's own controls (kind, mass, damping, swing) are in the fat tools.
 The body has more faces than exact smooth patches can be made of, so it is drawn from its own points on the
@@ -5836,9 +5836,13 @@ and <strong>Add a link</strong>, or pick it in the animation nodes. Wire into it
 follows - a part's output, or a bone's (the arrow on the right of the bone's row) - so a part can follow a
 bone, a bone a part, a part a part, a bone another skeleton's bone. Double-click it to choose <strong>how</strong>:
 <strong>copy position</strong>, <strong>copy rotation</strong>, <strong>copy placement (parent)</strong>, <strong>copy scale</strong>, <strong>aim at</strong>, <strong>keep within</strong> (at most
-a distance), <strong>keep away</strong> (at least a distance) or <strong>map a value onto a value</strong>. Its window then shows that one's
+a distance), <strong>keep away</strong> (at least a distance), <strong>stick to it for a bit</strong> or <strong>map a value onto a value</strong>. Its window then shows that one's
 settings: the pointing and up axes and an <strong>up</strong> input for aim at; which axes are copied; the distance; whether the
-offset there is now is kept; its <strong>influence</strong> (0-100%). Map reads one value (a slider's x, a bone's turn...) and, as
+offset there is now is kept; its <strong>influence</strong> (0-100%). <strong>Stick to it for a bit</strong> (bones, while playing) is for sticky
+lips: wire each upper-lip bone into a lower-lip bone's link with the mouth shut. The lower one stays against the upper
+one until the jaw pulls it further than <strong>lets go past</strong> (mm), then springs to where the jaw puts it - <strong>catches up in</strong>
+sets how quickly, <strong>wobble</strong> how much it overshoots (none: it glides in) - and sticks again when the mouth closes. Give
+the corners a smaller distance than the middle and the lips peel open from the corners. Map reads one value (a slider's x, a bone's turn...) and, as
 it goes from a to b, takes the values of everything wired into <strong>+ to</strong> from c to d - "slider 0 to 100 turns the gear
 0 to 90 degrees" - with <strong>now</strong> buttons to take the present values, held at the ends or going on. Copy scale is a map
 from 0, so the sizes keep their ratio. Picking another <strong>how</strong> keeps the wires. Its dot switches it off and on, its
