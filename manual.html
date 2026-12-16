@@ -811,8 +811,11 @@ new eggshell mould has its bar too: <strong>which mould</strong>, <strong>where 
 the funnel, vents, cuts and flanges are in the left panel. The mouse wheel over the left panel always scrolls it: a
 field, list or slider only takes the wheel once you have clicked into it, so
 scrolling past a number never changes it.</p>
-<p><strong>Top left - making things:</strong> add a positive (+), negative (−) or
-keep-inside (/) object, combine (=), auto-combine (A=), array (∗), <strong>import</strong> a CAD part or a mesh
+<p><strong>Top left - making things:</strong> the <strong>make</strong> icon (a sweep) and, in its corner, a coil, a braid, a stick figure, a
+route, a thread, text and a screw hole. What you make adds, cuts or keeps only what is inside: you choose with the
+three coloured buttons at the top of its bar - green <strong>+</strong>, red <strong>−</strong>, yellow <strong>/</strong> - while you place it, and in a
+sweep's own bar afterwards; the one chosen last is what the next new part starts as. (In the classic icon order
+the + − / icons stay as they were.) Then combine (=, auto-combine (A=), array (∗), <strong>import</strong> a CAD part or a mesh
 (⤓), a <strong>lattice</strong> (◈), a <strong>route</strong> (⤳), and <strong>copy</strong> (⧉) and <strong>mirror</strong>
 (⇋), which act on the selected object.</p>
 <p><strong>Grouped icons.</strong> A few icons hold more than one tool, to keep the rows
@@ -5167,7 +5170,7 @@ with real lenses.</p>
 <p><strong>Add to scene</strong> makes the cut lenses as parts, with their 3D edge. Options add: <em>cutters for the frame</em> (the lenses grown by a clearance, already negative - put them in a combine with your frame and they cut the opening and the groove), <em>the frame surface</em> (a curved sheet through the front of both lenses at your wrap - a base for the frame front) and <em>markers at the pupils</em>.</p>
 <p><strong>Save data sheet</strong> writes an A4 PDF with the prescription, the lens and fit, the thicknesses, the frame numbers and both shapes at true size (with a 50 mm bar to check the print), and beside it an OMA shape file - the format optician edging machines read. Check it with your optician's software before relying on it.</p>
 <hr /></section></section>
-<section class="chapter" id="ch-animation"><h2>7. Animation and rigging</h2><section class="sec" id="animation"><h3>Animation</h3><p><strong>The animation icon</strong> (top right, a play triangle over a line with keys) shows and hides everything
+<section class="chapter" id="ch-animation"><h2>7. Animation and rigging</h2><section class="sec" id="animation"><h3>Animation</h3><p><strong>The animation icon</strong> (bottom right, beside the camera in the corner: a play triangle over a line with keys) shows and hides everything
 for animation: the <strong>play bar</strong> at the bottom of the view and the <strong>timeline</strong> standing on it.</p>
 <figure><a href="manual/animation.jpg"><img src="manual/animation.jpg" alt="The timeline and the play bar: a row for every setting that moves, its keys along the clip, and the graph of the selected row." loading="lazy"></a><figcaption>The timeline and the play bar: a row for every setting that moves, its keys along the clip, and the graph of the selected row.</figcaption></figure>
 <p><strong>Record.</strong> Switch <strong>Record</strong> on, drag the clock to a time and change something on a part - a number
@@ -5297,7 +5300,7 @@ SweeperCAD stops the helper too; the pictures stay, and saving the clip again ca
 here and 101-200 on another computer with the same project and settings, copy the pictures into one
 <code>clip_frames</code> folder, and save once more: when every picture is there, the clip is put together and
 the folder cleared.</p>
-<hr /></section><section class="sec" id="skeletons"><h3>Skeletons — bones that move parts</h3><p><strong>The skeleton icon</strong> (top right, beside the animation icon) opens the skeleton in <strong>Build</strong>, where it
+<hr /></section><section class="sec" id="skeletons"><h3>Skeletons — bones that move parts</h3><p><strong>The skeleton icon</strong> (top right, at the head of the character group) opens the skeleton in <strong>Build</strong>, where it
 stands at rest; <strong>Done</strong> there (or Esc, or the icon again) takes you on to <strong>Pose</strong> - posing is simply having a
 skeleton picked. What rides on the bones is wired in the node editor, in whatever pose the skeleton is in. In Pose, <strong>Edit skeleton</strong> goes back to
 Build; a click on a part or on empty space lets the skeleton go.</p>
@@ -5823,8 +5826,7 @@ Equine, Elephantine, Arachnid, Crustacean, Serpentine, Piscine or Avian. Click i
 decides which motions and tools are offered (walking and gaits, slithering, swimming, flying, hands that pick up).</p>
 <p><strong>The animation nodes.</strong> On the node editor's row of icons, the figure with a plus opens the animation nodes: a
 <strong>skeleton</strong> ("What are you making?") and a <strong>Link</strong>. The icon shows the one you used last. Each carries the same icon
-in its header, and they are in the right-click menu too; the Link is also on the view's top right, in the
-animation group beside the timeline, the skeleton, the drivers and physics. They are drawn with a <strong>double outline</strong> - parts made of
+in its header, and they are in the right-click menu too; the Link is also in the view's top-left row, right after import. They are drawn with a <strong>double outline</strong> - parts made of
 polygons have a dashed one, CAD parts a solid one.</p>
 <p><strong>IK, under its bone.</strong> An IK only ever moves bones, so it lives in the skeleton's node: switch <strong>IK</strong> on in a bone's
 settings and its IK shows right under that bone's row - the bone is the chain's end. On its first line: how many bones
@@ -6590,9 +6592,10 @@ along its top. <strong>lingers</strong> is its lifespan: each bit is gone that m
 seconds after it was laid, so the wall is never longer than the way the
 part went in that time - a long one for a race across the grid, a fraction
 of a second for a sword's slash.</p>
-<hr /></section><section class="sec" id="painting-on-a-part"><h3>Painting on a part</h3><p>Select a part and click the <strong>paint</strong> icon (a brush, beside the effects
-sparkle) - or <strong>Paint on it…</strong> in the effects menu. A panel opens, and the
-brush's ring follows the mouse over the part. Tick what to paint - <strong>colour</strong>,
+<hr /></section><section class="sec" id="painting-on-a-part"><h3>Painting on a part</h3><p>Select a part and click the <strong>paint</strong> icon (a brush, in the material icon's group at the bottom right) - or
+<strong>Paint on it…</strong> in the effects menu. A panel opens, and the brush's ring lies on the part under the mouse. The
+<strong>Paint</strong> bar at the left of the view has the green <strong>✓ Done</strong>; Esc, closing the panel or the paint icon again
+end painting too. Tick what to paint - <strong>colour</strong>,
 <strong>shine</strong>, <strong>metal</strong>, <strong>glow</strong>, <strong>glow colour</strong>, <strong>opacity</strong> - one on its own (a polished patch
 on matte, only shine) or several at once (a bare-steel scratch through red
 paint: colour, metal and shine together), each with its value. The brush:
@@ -6664,7 +6667,7 @@ so bumps and shine show as you paint.</p>
 <p>In the <strong>UV map</strong> window, <strong>paint here, on the flat map</strong> paints with
 the same brush by dragging over the map; it lands on the part too.</p>
 <hr /></section><section class="sec" id="uv-maps-pictures-and-movies-baking"><h3>UV maps, pictures and movies, baking</h3><p>Every part can have a <strong>UV map</strong>: its surface laid flat in a square, so
-pictures can be wrapped on it. Open it with the <strong>UV</strong> icon (a checkered square, beside the paint brush), from
+pictures can be wrapped on it. Open it with the <strong>UV</strong> icon (a checkered square, in the material icon's group with the paint brush), from
 the materials panel (<strong>UV map…</strong>),
 the effects (<strong>UV map</strong>) or <strong>Node &gt; UV map</strong>. The window shows the layout
 over a checker, tinted where the picture is stretched (blue squashed, red
@@ -7843,10 +7846,22 @@ faceted solids</strong> (every triangle becomes a flat CAD face).</p>
 <p><strong>Lattices</strong> are always exported at <strong>full detail</strong>, whatever the view
 shows. They go into STL, OBJ, 3MF, PLY and GLB as meshes.</p>
 <p><strong>Pictures and movies: the camera icon.</strong> Everything SweeperCAD makes as
-an image or a film starts from the camera icon (📷, top right): <strong>Picture
-of the view</strong> (below), <strong>Render, ray traced</strong> and <strong>Render a region</strong> (see
-Rendering), <strong>Save the clip</strong> (the animation, drawn as the view or ray
-traced) and the <strong>Render manager</strong>.</p>
+an image or a film starts from the camera icon (📷, the bottom right corner). Its panel
+opens with two big buttons. <strong>✦ Render still</strong>: the render window opens and
+ray traces the view as it is now, straight away. <strong>🎞 Render clip</strong>: the
+whole clip ray traced in the background while you keep working, with the
+settings you used last (an MP4, or numbered pictures without ffmpeg) - you
+only pick where it is saved; <strong>Clip settings…</strong> has every choice. Under it, <strong>⬚ Drag on the
+scene to render an area</strong>: drag a rectangle on the scene itself and that
+part is ray traced right there, over the view - a <strong>render snapshot</strong>, for a
+quick look at a corner, a material or a reflection. It refines for a moment
+and stays until the camera moves. (The <strong>live render region</strong> does the same
+but keeps itself up to date as you work.) Beneath those: <strong>Area in the render
+window</strong> (the same drag, rendered at once in the render window, to save),
+<strong>Picture of the view</strong> (below), <strong>Render settings</strong> (the render window
+without starting), <strong>Live render region</strong> (see Rendering),
+<strong>Clip settings</strong> (the animation, drawn as the view or ray traced), the
+<strong>Render manager</strong>, and the camera's <strong>Lens and look</strong>.</p>
 <p><strong>A picture of the view</strong> saves a PNG
 of the model as it is shown - any view mode, chrome included - at 1× to
 4× the view's size, with a <strong>transparent</strong>, the view's own or a white
