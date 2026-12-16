@@ -1,10 +1,10 @@
 {
  "since": "2026-10-06",
  "banked": {
-  "linux": 20243,
-  "mac-apple-silicon": 30374,
-  "mac-intel": 21696,
-  "windows": 20933
+  "linux": 20356,
+  "mac-apple-silicon": 30509,
+  "mac-intel": 21820,
+  "windows": 21047
  },
  "publishes": [
   {
@@ -1470,6 +1470,12 @@
    "tag": "v0.13.3",
    "builds": "mac-build-315, windows-build-301, linux-build-323",
    "downloads_before": 93246
+  },
+  {
+   "at": "2026-12-16T16:52Z",
+   "tag": "v0.13.4",
+   "builds": "mac-build-316, windows-build-302, linux-build-324",
+   "downloads_before": 93732
   }
  ],
  "daily": [
@@ -2079,14 +2085,14 @@
   {
    "date": "2026-12-16",
    "counts": {
-    "linux": 20243,
-    "mac-apple-silicon": 30374,
-    "mac-intel": 21696,
-    "windows": 20933
+    "linux": 20356,
+    "mac-apple-silicon": 30509,
+    "mac-intel": 21820,
+    "windows": 21047
    }
   }
  ],
- "updated": "2026-12-16T12:28Z",
+ "updated": "2026-12-16T16:52Z",
  "extra": {
   "github": {
    "stars": 0,
@@ -2095,21 +2101,21 @@
   },
   "builds": {
    "Mac": {
-    "at": "2026-12-16T12:23:12Z",
+    "at": "2026-12-16T16:46:32Z",
     "ok": true
    },
    "Windows": {
-    "at": "2026-12-16T12:09:17Z",
+    "at": "2026-12-16T16:30:44Z",
     "ok": true
    },
    "Linux": {
-    "at": "2026-12-16T12:07:19Z",
+    "at": "2026-12-16T16:28:42Z",
     "ok": true
    }
   },
   "changes": {
-   "week": 285,
-   "month": 1257,
+   "week": 289,
+   "month": 1258,
    "daily": [
     {
      "date": "2026-11-17",
@@ -2229,7 +2235,7 @@
     },
     {
      "date": "2026-12-16",
-     "count": 11
+     "count": 15
     }
    ]
   },
