@@ -2965,9 +2965,9 @@ vignette): the view shows them as well as it can, and renders use them.
 <strong>The render</strong> - the Render window and the render manager.</p>
 <h4 id="light-objects-a-bulb-a-spot-a-panel">Light objects: a bulb, a spot, a panel</h4>
 <p>A light can also be a thing <strong>in the scene</strong>, placed like a part: a bulb in
-a desk lamp, a spot on a statue, a softbox beside a product. The <strong>bulb
-with a plus</strong> - under the view, beside the lights icon - or the bulb button in
-the node editor's toolbar adds one above and in front of the model;
+a desk lamp, a spot on a statue, a softbox beside a product. <strong>Add a light to
+the scene</strong> at the top of the lights panel (the lights icon, under the view) - <strong>Bulb</strong>, <strong>Spot</strong> or <strong>Panel</strong> -
+or the bulb button in the node editor's toolbar adds one above and in front of the model;
 it shows in the view as an icon (a bulb, a cone, a panel), with a small ball
 where it points, and in the node editor as a <strong>light card</strong> with an amber
 glow. Click either to pick it - the icon turns orange and its settings open:</p>
@@ -4719,7 +4719,8 @@ straight up out of it first, and the panel says how many did. <strong>What you
 didn't select stays put</strong>, and the falling objects land on it; hidden
 objects are ignored. <strong>Gap</strong> keeps them that far apart.</p>
 <hr />
-<hr /></section><section class="sec" id="rendering"><h3>Rendering</h3><p><strong>File &gt; Render…</strong> (F12) opens the <strong>Render</strong> window beside your work. The
+<hr /></section><section class="sec" id="rendering"><h3>Rendering</h3><p><strong>File &gt; Render…</strong> (F12) opens the <strong>Render</strong> window beside your work. It always fits the screen, whatever
+the size of the picture; <strong>Close</strong> (or Esc) closes it. The
 view stays fast as it is; a render is its own step, physically lit: real
 reflections, glass that bends the light, soft shadows, light bouncing from
 one surface onto the next. It takes the view exactly as it is now - its
@@ -5175,7 +5176,9 @@ with real lenses.</p>
 <p><strong>Save data sheet</strong> writes an A4 PDF with the prescription, the lens and fit, the thicknesses, the frame numbers and both shapes at true size (with a 50 mm bar to check the print), and beside it an OMA shape file - the format optician edging machines read. Check it with your optician's software before relying on it.</p>
 <hr /></section></section>
 <section class="chapter" id="ch-animation"><h2>7. Animation and rigging</h2><section class="sec" id="animation"><h3>Animation</h3><p><strong>The animation icon</strong> (bottom right, beside the camera in the corner: a play triangle over a line with keys) shows and hides everything
-for animation: the <strong>play bar</strong> at the bottom of the view and the <strong>timeline</strong> standing on it.</p>
+for animation: the <strong>play bar</strong> at the bottom of the view and the <strong>timeline</strong> standing on it. Without them,
+a <strong>slim timeline</strong> runs under the bottom icon row: play, record, the clock to drag, ticks for the seconds and
+marks where keys are.</p>
 <figure><a href="manual/animation.jpg"><img src="manual/animation.jpg" alt="The timeline and the play bar: a row for every setting that moves, its keys along the clip, and the graph of the selected row." loading="lazy"></a><figcaption>The timeline and the play bar: a row for every setting that moves, its keys along the clip, and the graph of the selected row.</figcaption></figure>
 <p><strong>Record.</strong> Switch <strong>Record</strong> on, drag the clock to a time and change something on a part - a number
 in a field, its place or turn with the handles, a curve in a graph, its eye (shown / hidden). That is
@@ -5306,8 +5309,11 @@ here and 101-200 on another computer with the same project and settings, copy th
 the folder cleared.</p>
 <hr /></section><section class="sec" id="skeletons"><h3>Skeletons — bones that move parts</h3><p><strong>The skeleton icon</strong> (top right, at the head of the character group) opens the skeleton in <strong>Build</strong>, where it
 stands at rest; <strong>Done</strong> there (or Esc, or the icon again) takes you on to <strong>Pose</strong> - posing is simply having a
-skeleton picked. What rides on the bones is wired in the node editor, in whatever pose the skeleton is in. In Pose, <strong>Edit skeleton</strong> goes back to
-Build; a click on a part or on empty space lets the skeleton go.</p>
+skeleton picked. What rides on the bones is wired in the node editor, in whatever pose the skeleton is in. In Pose, the skeleton icon (or Build at the top)
+goes back to Build; a click on a part or on empty space lets the skeleton go. Outside the skeleton, a click on a
+faint bone picks that bone and goes straight into Pose - even a bone inside a part, as the faint skeleton is drawn
+over the parts (a part is picked anywhere off its bones). Painting, a tool waiting for a click, direct editing and
+text keep their clicks.</p>
 <figure><a href="manual/skeleton_pose.jpg"><img src="manual/skeleton_pose.jpg" alt="Pose: the selected bone&#x27;s posing ball at the left, its rings on the bone, and the pose manager at the right." loading="lazy"></a><figcaption>Pose: the selected bone&#x27;s posing ball at the left, its rings on the bone, and the pose manager at the right.</figcaption></figure>
 <p><strong>Build.</strong> Click where a bone starts, click where it ends, keep clicking for the next bone - the last
 one is always selected. Click a bone to select it; the next click branches from its end. <strong>Offset
@@ -6235,8 +6241,9 @@ SubD box of one layer, or a sheet drawn over another part, with its thickness). 
 folds and slides over the parts with a role and the floor. The slab's middle sheet is what is simulated - its edges
 keep their length, so it bends without stretching - and both sides are built back from it at the slab's own
 thickness, so a tight fold keeps it exactly, and the smooth surface makes the folds soft. (A SubD part that isn't
-such a slab is simulated whole.) Right-click its node: <strong>Cloth: paint
-where it is held...</strong> - the same brush as weights: <strong>add</strong> paints points held where they are (red), <strong>take away</strong>
+such a slab is simulated whole.) In the Physics panel's <strong>Objects</strong>, <strong>Make it cloth</strong> turns the selected
+SubD parts into cloth (cotton - change the fabric in the parts table), and <strong>Paint where it is held</strong> opens
+the pin brush, with a green Done - the same brush as weights: <strong>add</strong> paints points held where they are (red), <strong>take away</strong>
 lets them hang free (blue), <strong>mirror</strong> does both sides. A tablecloth falls over a table, a flag hangs from its pole
 side, a curtain from its top edge. <strong>Stretch</strong> (0..1): 0 a fabric that doesn't give (cotton, canvas), 1 like Lycra.</p>
 <p><strong>Held by a body.</strong> A soft or cloth part with <strong>weights</strong> on a skeleton (right-click its node: Weights: auto) has its
