@@ -2123,9 +2123,18 @@
     "mac-intel": 22316,
     "windows": 21503
    }
+  },
+  {
+   "date": "2026-12-18",
+   "counts": {
+    "linux": 20920,
+    "mac-apple-silicon": 31196,
+    "mac-intel": 22440,
+    "windows": 21617
+   }
   }
  ],
- "updated": "2026-12-17T22:28Z",
+ "updated": "2026-12-18T01:01Z",
  "extra": {
   "github": {
    "stars": 0,
@@ -2147,13 +2156,9 @@
    }
   },
   "changes": {
-   "week": 265,
-   "month": 1230,
+   "week": 231,
+   "month": 1231,
    "daily": [
-    {
-     "date": "2026-11-18",
-     "count": 29
-    },
     {
      "date": "2026-11-19",
      "count": 54
@@ -2269,15 +2274,57 @@
     {
      "date": "2026-12-17",
      "count": 26
+    },
+    {
+     "date": "2026-12-18",
+     "count": 6
     }
    ]
   },
   "goat": {
-   "updated": "2026-12-17T01:56Z",
+   "updated": "2026-12-18T01:01Z",
+   "referrers": [
+    {
+     "name": "direct (typed or bookmarked)",
+     "count": 483
+    },
+    {
+     "name": "www.cheetah3d.com",
+     "count": 136
+    },
+    {
+     "name": "Google",
+     "count": 83
+    },
+    {
+     "name": "www.linkedin.com",
+     "count": 9
+    },
+    {
+     "name": "Hacker News",
+     "count": 8
+    },
+    {
+     "name": "www.bing.com",
+     "count": 6
+    },
+    {
+     "name": "com.linkedin.android",
+     "count": 3
+    },
+    {
+     "name": "duckduckgo.com",
+     "count": 1
+    },
+    {
+     "name": "www.cheetah3d.com/forum/index.php",
+     "count": 1
+    }
+   ],
    "countries": [
     {
      "name": "Belgium",
-     "count": 992
+     "count": 996
     },
     {
      "name": "United States",
@@ -2331,7 +2378,7 @@
     },
     {
      "name": "Firefox",
-     "count": 262
+     "count": 266
     },
     {
      "name": "Chrome",
@@ -2345,7 +2392,7 @@
     },
     {
      "name": "macOS",
-     "count": 587
+     "count": 591
     },
     {
      "name": "Windows",
@@ -2371,14 +2418,14 @@
     },
     {
      "name": "desktop",
-     "count": 552
+     "count": 556
     },
     {
      "name": "large desktop",
      "count": 116
     }
    ],
-   "total": 1496,
+   "total": 1500,
    "daily": [
     {
      "date": "2026-10-13",
@@ -2642,49 +2689,15 @@
     },
     {
      "date": "2026-12-17",
-     "count": 0
+     "count": 4
     },
     {
      "date": "2026-12-18",
      "count": 0
-    }
-   ],
-   "referrers": [
-    {
-     "name": "direct (typed or bookmarked)",
-     "count": 476
     },
     {
-     "name": "www.cheetah3d.com",
-     "count": 136
-    },
-    {
-     "name": "Google",
-     "count": 83
-    },
-    {
-     "name": "www.linkedin.com",
-     "count": 9
-    },
-    {
-     "name": "Hacker News",
-     "count": 8
-    },
-    {
-     "name": "www.bing.com",
-     "count": 6
-    },
-    {
-     "name": "com.linkedin.android",
-     "count": 3
-    },
-    {
-     "name": "duckduckgo.com",
-     "count": 1
-    },
-    {
-     "name": "www.cheetah3d.com/forum/index.php",
-     "count": 1
+     "date": "2026-12-19",
+     "count": 0
     }
    ]
   },
@@ -3071,6 +3084,11 @@
    },
    {
     "date": "2026-12-15",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "date": "2026-12-16",
     "count": 0,
     "uniques": 0
    }
