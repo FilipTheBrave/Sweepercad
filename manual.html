@@ -6203,7 +6203,11 @@ that follows another part's (a driver) is a magenta <strong>Driven</strong> tag.
 set, with a search field. Click one and it is on the part, its settings open. What doesn't fit the part is
 greyed, its tooltip says why - cloth and soft bodies need a SubD part. The command search finds tags too:
 type <strong>wind</strong> and the wind tag is offered for the selected part.</p><p><strong>Rules.</strong> A part has <strong>one body</strong>: rigid (static, dynamic or kinematic), soft or cloth - adding another
-replaces it. Effects and fields <strong>stack</strong>: one part can send out sparks and smoke and blow wind.</p><p><strong>Changing and taking off.</strong> Click a chip for its settings. Its <strong>×</strong> takes it off - Undo brings it back.</p><p><strong>Copying.</strong> Drag a tag's square from one card in the node editor onto another card: the other part gets the
+replaces it. Effects and fields <strong>stack</strong>: one part can send out sparks and smoke and blow wind.</p><p><strong>Changing and taking off.</strong> Click a chip for its settings. Its <strong>×</strong> takes it off - Undo brings it back.</p><p><strong>Play simulates.</strong> Press play and whatever isn't simulated yet - a tag with a red dot, or a body whose physics
+changed since it was last simulated - is simulated first, then it plays. Played again, it plays at once. The
+Physics panel's <strong>Simulate over the clip</strong> does the same by hand.</p><p><strong>When.</strong> Particles, a liquid from a tap, and smoke or fire have a <strong>⏱</strong> beside their chip: when they <strong>start</strong>
+and when they <strong>stop</strong> sending out, in seconds into the clip (what is already out lives on). Changed, the
+effect is simulated again on the next play.</p><p><strong>Copying.</strong> Drag a tag's square from one card in the node editor onto another card: the other part gets the
 same tag with the same settings (what was simulated for the first part is worked out again for the second).</p><p><strong>Liquids</strong> are one tag with kinds: water, honey, slime, lava, jelly, and <strong>molten metal</strong> - poured hot and
 runny, it stiffens as it cools; <strong>Keep this frame</strong> turns the casting into a part.</p><p><strong>Wind.</strong> The <strong>world's wind</strong> is in the Physics panel, beside gravity: a speed and the way it blows. Cloth and
 every part with air resistance feel it; each part's <strong>reacts to wind</strong> (in its physics settings) is its share -
