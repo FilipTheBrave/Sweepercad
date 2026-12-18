@@ -6203,12 +6203,23 @@ that follows another part's (a driver) is a magenta <strong>Driven</strong> tag.
 set, with a search field. Click one and it is on the part, its settings open. What doesn't fit the part is
 greyed, its tooltip says why - cloth and soft bodies need a SubD part. The command search finds tags too:
 type <strong>wind</strong> and the wind tag is offered for the selected part.</p><p><strong>Rules.</strong> A part has <strong>one body</strong>: rigid (static, dynamic or kinematic), soft or cloth - adding another
-replaces it. Effects and fields <strong>stack</strong>: one part can send out sparks and smoke and blow wind.</p><p><strong>Changing and taking off.</strong> Click a chip for its settings. Its <strong>×</strong> takes it off - Undo brings it back.</p><p><strong>Play simulates.</strong> Press play and whatever isn't simulated yet - a tag with a red dot, or a body whose physics
+replaces it. Effects and fields <strong>stack</strong>: one part can send out sparks and smoke and blow wind.</p><p><strong>Changing and taking off.</strong> Click a chip for its settings. Its <strong>×</strong> takes it off - Undo brings it back. Its
+<strong>●</strong> switches it off for now: the chip goes pale and struck through, its settings are kept (and saved) and
+nothing uses it - <strong>○</strong> switches it on again as it was.</p><p><strong>Constraints</strong> (violet) make a part follow another one, live: <strong>Look at</strong> (it turns its front, +Y, to face the
+other part - and tilts up and down with it), <strong>Copy position</strong> (it moves with the other part, keeping its
+distance), <strong>Copy rotation</strong> (it turns with it) and <strong>Copy size</strong> (it grows and shrinks with it, in proportion). Pick the other part and a <strong>strength</strong> (1 all the way, less
+part way), Done. <strong>Follow a path</strong> sends it along a sweep's path from one time to another, facing the way it
+goes if you like: it is written as keys (touch them up as any keys), and written again when the path changes. They work in order - a later one wins on a value both set - and follow a renamed part. Click the
+chip to change its strength.</p><p><strong>Several parts at once.</strong> With more than one part selected, the + adds the tag to all of them.</p><p><strong>The tags icon</strong> (a label, beside the physics icons at the top right) opens the + grid for the selected part;
+with nothing selected, the effects gallery to browse. The <strong>Physics panel</strong> starts with <strong>every part's tags</strong>:
+the whole scene at a glance, each tagged part with its chips - open, switch off or take off any of them there.</p><p><strong>Joints</strong> show by kind - <strong>Hinge</strong>, <strong>Slider</strong>, <strong>Ball joint</strong>, <strong>Fixed</strong> - each with its icon and the part that
+holds it ("Hinge to box"). The grid offers each kind: pick one, then click the part that holds it.</p><p><strong>Play simulates.</strong> Press play and whatever isn't simulated yet - a tag with a red dot, or a body whose physics
 changed since it was last simulated - is simulated first, then it plays. Played again, it plays at once. The
 Physics panel's <strong>Simulate over the clip</strong> does the same by hand.</p><p><strong>When.</strong> Particles, a liquid from a tap, and smoke or fire have a <strong>⏱</strong> beside their chip: when they <strong>start</strong>
 and when they <strong>stop</strong> sending out, in seconds into the clip (what is already out lives on). Changed, the
 effect is simulated again on the next play.</p><p><strong>Copying.</strong> Drag a tag's square from one card in the node editor onto another card: the other part gets the
-same tag with the same settings (what was simulated for the first part is worked out again for the second).</p><p><strong>Liquids</strong> are one tag with kinds: water, honey, slime, lava, jelly, and <strong>molten metal</strong> - poured hot and
+same tag with the same settings (what was simulated for the first part is worked out again for the second).
+To copy them all: <strong>copy tags</strong> at the end of a part's chips, then <strong>paste tags</strong> on any other part.</p><p><strong>Liquids</strong> are one tag with kinds: water, honey, slime, lava, jelly, and <strong>molten metal</strong> - poured hot and
 runny, it stiffens as it cools; <strong>Keep this frame</strong> turns the casting into a part.</p><p><strong>Wind.</strong> The <strong>world's wind</strong> is in the Physics panel, beside gravity: a speed and the way it blows. Cloth and
 every part with air resistance feel it; each part's <strong>reacts to wind</strong> (in its physics settings) is its share -
 0 keeps it out. A <strong>Blows wind</strong> field tag makes one part a fan instead: it pushes the particles and smoke
@@ -6261,8 +6272,8 @@ SubD box of one layer, or a sheet drawn over another part, with its thickness). 
 folds and slides over the parts with a role and the floor. The slab's middle sheet is what is simulated - its edges
 keep their length, so it bends without stretching - and both sides are built back from it at the slab's own
 thickness, so a tight fold keeps it exactly, and the smooth surface makes the folds soft. (A SubD part that isn't
-such a slab is simulated whole.) In the Physics panel's <strong>Objects</strong>, <strong>Make it cloth</strong> turns the selected
-SubD parts into cloth (cotton - change the fabric in the parts table), and <strong>Paint where it is held</strong> opens
+such a slab is simulated whole.) The + under the part's name: <strong>Cloth</strong> (Physics) turns a SubD part into
+cloth (cotton - change the fabric in the parts table), and <strong>Held points</strong> opens
 the pin brush, with a green Done - the same brush as weights: <strong>add</strong> paints points held where they are (red), <strong>take away</strong>
 lets them hang free (blue), <strong>mirror</strong> does both sides. A tablecloth falls over a table, a flag hangs from its pole
 side, a curtain from its top edge. <strong>Stretch</strong> (0..1): 0 a fabric that doesn't give (cotton, canvas), 1 like Lycra.</p>
@@ -6529,16 +6540,7 @@ ground with its prints, a melting candle, snow on a roof, vines, crystals and
 grass, a rope or a chain, a bolt of lightning. It adds, cuts and exports like
 an imported mesh: print a splash, cast a wave or a trail of footprints. (Smoke,
 fire, glows and particles are not surfaces: they are not kept.)</p>
-<hr /></section><section class="sec" id="shatter-break-a-part-into-pieces"><h3>Shatter - break a part into pieces</h3><p>Select a part and <strong>Shatter…</strong> (the Physics panel's <strong>Objects</strong> buttons, or
-<strong>Node &gt; Physics</strong>). It breaks into
-<strong>pieces</strong>, each an exact CAD part - the part cut by one cell of a random
-tiling - smaller where it is <strong>struck</strong> (on its top, in its middle or on
-its front) and bigger further off (<strong>focus</strong>: how many gather there). The
-pieces become physics parts: they <strong>burst at once</strong>, flying from the strike
-at the <strong>burst</strong> speed, or <strong>hold until something hits them</strong> - a ball
-through a window. Simulate to see them fly. Each piece is a real part:
-export it, print it, cast it.</p>
-<hr /></section><section class="sec" id="snow-that-builds-up"><h3>Snow that builds up</h3><p>Select a part above the scene - a flat plate as a cloud - and <strong>Snow from
+<hr /></section><section class="sec" id="shatter-break-a-part-into-pieces"><h3>Shatter - break a part into pieces</h3><p>Select a part and <strong>Shatter</strong> (the + under its name, Physics; or <strong>Node &gt; Physics</strong>). It breaks into <strong>pieces</strong>, each an exact CAD part - the part cut by one cell of a random tiling - smaller where it is <strong>struck</strong> (on its top, in its middle or on its front) and bigger further off (<strong>focus</strong>: how many gather there). The pieces become physics parts: they <strong>burst at once</strong>, flying from the strike at the <strong>burst</strong> speed, or <strong>hold until something hits them</strong> - a ball through a window. Simulate to see them fly. Each piece is a real part: export it, print it, cast it.</p><p><strong>What it is</strong> decides how it breaks:</p><ul><li><strong>glass</strong> - cracks run straight out from the strike, crossed by rings: tiny bits round the hole, long shards further out, and they fly on the way the blow went (a thin part starts as glass);</li><li><strong>stone</strong> - a few cracks right through: a handful of big blocks that drop apart rather than fly;</li><li><strong>wood</strong> - long splinters along its longest side, the grain;</li><li><strong>ceramic</strong> - middling shell pieces, flying out;</li><li><strong>concrete or brick</strong> - a few big chunks and a spray of grit where it was hit;</li><li><strong>random</strong> - an even tiling, as before.</li></ul><p>Each one sets its own number of pieces and burst speed; change them after.</p><hr /></section><section class="sec" id="snow-that-builds-up"><h3>Snow that builds up</h3><p>Select a part above the scene - a flat plate as a cloud - and <strong>Snow from
 it…</strong>. Snow falls over its outline (seen from above) and builds up on
 whatever is under it: roofs, tables, the ground. <strong>rate</strong> is how fast it
 builds up, <strong>depth</strong> how deep it gets at most, <strong>slide</strong> the slope past
@@ -7241,10 +7243,10 @@ everything a part can send out or show that you could not print: particles, a
 force field, a liquid, a water surface, smoke, fire or an explosion, a flock - or a leader, food or predator for
 flocks; <strong>Snow from it</strong>, <strong>Set it on fire</strong>, <strong>Melt it</strong>, <strong>Lightning from it</strong>, <strong>Rust, patina or moss on it</strong>,
 <strong>A light trail behind it</strong>, <strong>To grains</strong>, slime; and <strong>Simulate over the clip</strong> and the Physics panel.</p><p><strong>Effects or physics?</strong> Effects are what can't be printed - light, fields, fire, gas, smoke, liquids, particles.
-Physics is what makes or shapes a real object: the Physics panel's <strong>Objects</strong> buttons - <strong>Shatter</strong>, <strong>Rope or
-chain</strong>, <strong>Ground that keeps prints</strong>, <strong>Any surface keeps prints</strong>, <strong>Grow</strong> (crystals, grass, frost), <strong>Vine</strong>,
-<strong>Spin cobwebs</strong>, <strong>Remove cobwebs</strong>, <strong>Tendrils</strong>, <strong>Cloth piece</strong> - and <strong>Imprint</strong> and <strong>Keep this frame</strong>,
-which make parts. Painting and the UV map are with the material icon.</p>
+Physics is what makes or shapes a real object - the Physics set in the + under a part's name: <strong>Shatter</strong>,
+<strong>Rope or chain</strong>, <strong>Keeps prints</strong>, <strong>Keeps dents</strong>, <strong>Grows</strong> (crystals, grass, frost), <strong>Vine</strong>, <strong>Cobwebs</strong>,
+<strong>Tendrils</strong>, <strong>Cloth piece</strong>, <strong>Imprint</strong>. <strong>Keep this frame</strong> and <strong>Imprint</strong> sit by <strong>Simulate</strong> in the
+Physics panel: they make parts. Painting and the UV map are with the material icon.</p>
 <p><strong>The preview</strong> - while the Physics panel is open:</p>
 <ul>
 <li><strong>Guides</strong> show what each effect will do before anything is worked out:
