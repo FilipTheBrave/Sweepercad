@@ -2942,95 +2942,67 @@ marble, pulsing neon cells. A node material is laid into the part's UV map
 (one is made if it has none), so painting goes over it, and baking and
 textured export carry it as pictures. Scripts and the AI build them too:
 model.material_graph(part), g.add, g.connect, g.key.</p>
-<hr /></section><section class="sec" id="lights"><h3>Lights</h3><p>The <strong>💡 lights</strong> button, bottom right beside the display buttons, opens the
-lights panel. At the top, <strong>the sky seen from above</strong>: the model in the middle,
-the front at the bottom, each light a dot in its colour - round about where it
-comes from, nearer the middle the higher it stands (the middle: straight
-above; the ring: level with the model; outside it: from below). Drag a light
-to move it, or click the sky to bring the chosen one there; a square round a
-dot: it stays put in the scene. Beside it the chosen light <strong>seen from the
-side</strong>, its height. <strong>The look</strong>:
-the <strong>built-in lights</strong> (a warm key and a cool fill riding the camera - grey in
-the grey and clay views) or <strong>your own lights</strong>. They light the shaded views:
-colour, glass, and grey and clay - there in grey, so the form reads without
-colour. Zebra, chrome, curvature, the direction view, wireframe and edges
-keep their own light, because their colours mean something. With your
-own: <strong>start from</strong> a studio set (key, fill and a rim), a sun and sky, light
-from above, backlit, or one low side light - then <strong>+ Add a light</strong> or
-<strong>− Remove it</strong>, and for each light: <strong>on</strong>, whether it <strong>moves with the
-camera</strong> (it keeps its place as seen from where you look, so the model is
-lit from every side you orbit to) or stays put in the scene like a sun,
-<strong>around</strong> (where it comes from: 0 the front, 90 the right, ±180 behind) and
-<strong>height</strong> (0 level with the model, 90 straight down from above, below 0
-from underneath), its <strong>brightness</strong>, its <strong>colour</strong> and its <strong>softness</strong> -
-how large it looks from the model, from sharp (a sun) to a large softbox
-close by: the softness of its shadows in a render (the view's own shading
-does not show it). <strong>Ambient</strong> lifts
-the shadows everywhere. Every change shows at once; the lights are kept with
-the project, and pictures you save are lit the same way.</p>
-<p><strong>What is for the view only, and what renders use.</strong> The <strong>Settings</strong> menu
-says it in three headings. <strong>The view, while modelling</strong> - the quick
-shadows, the ambient occlusion and the floor shadow at the bottom of the
-lights panel: they help shapes read while you work, and renders don't use
-them, because a render works out real shadows and real occlusion itself.
-<strong>The scene and its camera</strong> - the lights and panorama, the materials, the
-light objects (below) and the camera's lens and look (depth of field, glow,
-vignette): the view shows them as well as it can, and renders use them.
-<strong>The render</strong> - the Render window and the render manager.</p>
-<h4 id="light-objects-a-bulb-a-spot-a-panel">Light objects: a bulb, a spot, a panel</h4>
-<p>A light can also be a thing <strong>in the scene</strong>, placed like a part: a bulb in
+<hr /></section><section class="sec" id="lights"><h3>Lights</h3><p>There are two kinds of light, kept apart: <strong>how a render is lit</strong>, and <strong>the workspace look</strong> - how the 3D view is
+lit while you work.</p><h4 id="render-lights">Render lights</h4><p>The <strong>💡 lights</strong> button, bottom right beside the display buttons, opens <strong>Render lights</strong> (also in Settings). They
+are kept with the project and fixed in the scene - nothing here follows the camera. Four sources, each with its icon
+and its own switch, used in any mix:</p><ul><li><strong>Lights in the scene</strong> - bulbs, spots and panels standing in the scene (below). <strong>Bulb</strong>, <strong>Spot</strong> and <strong>Panel</strong>
+  add one.</li><li><strong>Sky dome (HDRI)</strong> - a panorama all round: which one (built in, your own picture, or <strong>make</strong> one of your own),
+  <strong>turned</strong>, its <strong>brightness</strong>, and whether it is <strong>seen behind the model</strong>.</li><li><strong>Distant lights</strong> - suns far away at a fixed place in the scene: the same light and shadow everywhere. <strong>The sky
+  seen from above</strong>: the model in the middle, the front at the bottom, each light a dot in its colour - round about
+  where it comes from, nearer the middle the higher; drag a dot to move it. Beside it the chosen light seen from the
+  side. <strong>+</strong> and <strong>−</strong> add and remove one; each has <strong>on</strong>, <strong>around</strong>, <strong>height</strong>, <strong>brightness</strong>, <strong>shadows</strong>
+  (sharp as the sun, to soft as a large softbox) and a <strong>colour</strong>.</li><li><strong>Ambient light</strong> - light from everywhere at once, how much and its colour.</li></ul><p><strong>The real sun.</strong> A distant light can <strong>follow the real sun</strong>: its <strong>place</strong> (latitude and longitude, north and east
+positive), the <strong>date</strong> and time zone, and the <strong>time</strong> of day on a slider. Where the sun stands, its colour and its
+strength follow: warm and faint at sunrise, near white at noon, nothing at night - the panel says how high it is,
+from where, its colour temperature and its strength. <strong>North</strong> says which way north lies in the scene (behind the
+model at first, so the front faces south).</p><p><strong>See the render lighting in the 3D view</strong> shows these in the view while you set them up; off, the view keeps the
+workspace look. A new project is lit by the distant lights and ambient light until a lamp stands in the scene; then
+the lamps light it - switch on any source again to add it. An older project opens lit as it rendered before.</p><h4 id="the-workspace-look">The workspace look</h4><p><strong>Workspace look…</strong> (in Render lights, and in Settings) is how the 3D view is lit while you work - a setting of the
+app, never in a render. <strong>The built-in lights</strong> (a warm key and a cool fill riding the camera, so the model never
+turns into darkness) or <strong>your own lights</strong>, set on the same sky dial: each <strong>moves with the camera</strong> or stays put,
+with its <strong>around</strong>, <strong>height</strong>, <strong>brightness</strong>, <strong>colour</strong>; <strong>start from</strong> a studio set, a sun and sky, light from
+above, backlit, or one low side light. A <strong>panorama</strong> can be reflected in metal and shiny parts, and give as much of
+the view's light as you like. Quick <strong>shadows</strong>, <strong>ambient occlusion</strong> and a <strong>floor shadow</strong> help shapes read. They
+light the colour, glass, grey and clay views; zebra, chrome, curvature, the direction view, wireframe and edges keep
+their own light, because their colours mean something.</p><h4 id="light-objects-a-bulb-a-spot-a-panel">Light objects: a bulb, a spot, a panel</h4><p>A light can also be a thing <strong>in the scene</strong>, placed like a part: a bulb in
 a desk lamp, a spot on a statue, a softbox beside a product. <strong>Add a light to
 the scene</strong> at the top of the lights panel (the lights icon, under the view) - <strong>Bulb</strong>, <strong>Spot</strong> or <strong>Panel</strong> -
 or the bulb button in the node editor's toolbar adds one above and in front of the model;
 it shows in the view as an icon (a bulb, a cone, a panel), with a small ball
 where it points, and in the node editor as a <strong>light card</strong> with an amber
-glow. Click either to pick it - the icon turns orange and its settings open:</p>
-<p>Once the scene has a light object that is on, a render is lit by the light objects
-(and the panorama) alone: the lights of the Lights window are there to see the
-model while you work, and step aside. <strong>Lights &gt; In a render</strong> changes that: always
-add them, or never use them.</p>
-<ul>
-<li><strong>Type</strong>: a <strong>point</strong> is a bulb that shines all round (its <strong>bulb size</strong>
-  softens its shadows), a <strong>spot</strong> throws a cone (its <strong>cone</strong> angle and its
-  <strong>soft edge</strong>), an <strong>area</strong> is a panel that glows from one side (its <strong>width</strong> and <strong>height</strong> - the larger,
-  the softer).</li>
-<li><strong>Temperature</strong> in kelvin - 2700 K is a warm household bulb, 6500 K
-  daylight - or a <strong>colour</strong> of your own.</li>
-<li><strong>Brightness</strong>: 1 lights a white surface as well as a studio light does.
-  For a spot and a panel that is where they point, so you can move them
-  nearer or further and the lit spot stays well lit; a bulb is like a real
-  one - nearer is brighter.</li>
-<li><strong>On</strong>, and its <strong>name</strong> (its layer in a .psd is called by it).</li>
-<li><strong>Seen in the render</strong>: a point becomes a glowing ball the size of the
-  bulb - you see it in the picture and in glass and chrome, like a real
-  bulb; an area panel shows to the camera. Unticked, a point is only its
-  light, and a panel is hidden from the camera but still shows in
-  reflections - the softbox's highlight on a product without the softbox in
-  the shot. A spot has no shape of its own: put a bulb in the lamp to see
-  something glow. The lamp itself - its shade, its stand - is made of parts
-  and renders like any part.</li>
-</ul>
-<p><strong>Drag the icon</strong> to move the light, <strong>drag its ball</strong> to point it. Delete
+glow. Click either to pick it - the icon turns orange and its settings open:</p><ul><li><strong>Type</strong> - three icons: a <strong>bulb</strong> shines all round (its <strong>bulb size</strong>, sharp to soft, softens its shadows), a
+  <strong>spot</strong> throws a cone, an <strong>area</strong> is a panel that glows from one side (its <strong>width</strong> and <strong>height</strong> - the larger,
+  the softer).</li><li><strong>A spot's cone</strong>, drawn: the <strong>cone</strong> is the whole beam, the <strong>soft edge</strong> the band at its rim where the light
+  fades out - inside it, the light is full.</li><li><strong>Seen by</strong> - two switches: <strong>the camera</strong> and <strong>reflections</strong>. A bulb becomes a glowing ball the size of the bulb;
+  a panel shows its glowing face. Seen in reflections only: the softbox's highlight on a product without the softbox
+  in the shot. A spot has no shape of its own: put a bulb in the lamp to see something glow. The lamp itself - its
+  shade, its stand - is made of parts and renders like any part.</li><li><strong>Colour</strong> - a <strong>plain colour</strong>, or a <strong>colour temperature</strong> in kelvin on a slider, with lamps to start from:
+  candle 1900 K, warm bulb 2700 K, halogen 3200 K, neutral 4000 K, daylight 5600 K, overcast 6500 K, blue sky.</li><li><strong>Gel</strong> - coloured film in front of the lamp: warming and cooling (full, half, quarter), plus and minus green,
+  straw, amber, rose, red, green, steel blue, deep blue, lavender, magenta, cyan. It tints the lamp's own colour, so
+  a warm bulb behind a blue gel stays a little warm, and a deep gel holds back much of the light, as a real one.</li><li><strong>Brightness</strong> - a <strong>plain</strong> value (1 lights a white surface as well as a studio light does; for a spot and a
+  panel that is where they point, a bulb like a real one - nearer is brighter), or in <strong>lumen</strong>, with lamps to start
+  from: a candle, 40, 60 and 100 W bulbs, a ceiling light, a floodlight. In lumen, lamps compare with each other and
+  fall off with distance as real ones; a spot gathers its lumen into its cone.</li><li><strong>Pattern</strong> - how a bulb throws its light round about: a <strong>downlight</strong>'s soft pool, a <strong>narrow beam</strong>, a <strong>wide
+  flood</strong>, a <strong>batwing</strong>, <strong>scalloped</strong> arcs on a wall, a <strong>wall washer</strong>, <strong>up and down</strong>, an <strong>uplight</strong>, a
+  <strong>lampshade</strong> - each drawn in the list - or <strong>a lamp maker's file</strong> (.ies). <strong>Aimed</strong> turns the pattern to where
+  the lamp points (else it points down); <strong>turned</strong> turns it round, so a wall washer faces its wall. Its peak is as
+  bright as the plain bulb.</li><li><strong>On</strong>, and its <strong>name</strong> (its layer in a .psd is called by it).</li></ul><p><strong>Drag the icon</strong> to move the light, <strong>drag its ball</strong> to point it. Delete
 (its card picked) removes it. The view lights the model by it roughly, without
 shadows; a render makes it a real light - soft shadows from the bulb's size,
 a pool of light under the spot, the panel's glow on whatever faces it - and
 gives it its own layer. Light objects are kept with the project. They work
-with the panorama and your lights panel lights: turn those down (or the
-panorama off) for an evening scene, where only the lamp lights the room.</p>
-<p><strong>A light for some parts only (light linking).</strong> In a light's settings, <strong>lights: only the selected parts</strong> makes it
+with the sky dome, distant lights and ambient light of Render lights: switch those off for an evening scene, where
+only the lamp lights the room.</p><p><strong>A light for some parts only (light linking).</strong> In a light's settings, <strong>lights: only the selected parts</strong> makes it
 light just the parts selected now (and what is inside them) - a key or rim light for the hero alone; every other part
 renders as if that light were off. <strong>Everything</strong> makes it light all again. It works in renders (the view shows the
 light everywhere, roughly); the parts keep the light where the camera sees them, so a linked light's reflection in
-another part's mirror does not show.</p>
-<h4 id="light-filters">Light filters</h4>
-<p>A light object can shine through a <strong>filter</strong> (its settings, the filter row): leaves,
+another part's mirror does not show.</p><h4 id="light-filters">Light filters</h4><p>A light object can shine through a <strong>filter</strong> (its settings, the filter row): leaves,
 bare branches, blinds, a window's panes, a grid, soft dapples, a picture of your own,
 or one you <strong>paint</strong> - white lets the light through, black stops it, grey dims it; start
 from a pattern and paint over it. The filter's shadow falls on the scene in a render:
 sharp from a small light, soft from a big one. Size, soft, turned and strength shape
 it; <strong>sways</strong> moves it to and fro over the clip (leaves in a breeze), <strong>drifts</strong> slides
-it steadily across (clouds passing).</p>
-<p><strong>A sky dome of your own.</strong> The button beside the panorama list in the lights panel makes a panorama that really
+it steadily across (clouds passing).</p><p><strong>A sky dome of your own.</strong> The button beside the panorama list in the lights panel makes a panorama that really
 lights the scene, from one of five things: a <strong>360 picture</strong>, a <strong>360 video</strong>, <strong>the same view at several
 exposures</strong>, <strong>ordinary photos taken all round</strong>, or <strong>this 3D scene</strong> rendered all round from a spot you choose.
 A camera burns the sun and lamps out to white; they are found and given their strength back, so shadows have an
