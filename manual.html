@@ -2636,14 +2636,28 @@ unwrap - or <strong>your own picture</strong>, thrown on from the three sides an
 where they meet, repeated every so many mm. Ready to use: plastic, satin,
 matte, polished and brushed metal, rubber, glass, drawing, oak, walnut,
 concrete, marble, granite, brushed steel, cork and bronze.</p>
-<p>Only how it looks on screen and in pictures - the part itself does not
+<p><strong>This material</strong> holds the settings most materials need, each with its
+icon: <strong>roughness</strong>, <strong>reflection</strong> (how strongly it mirrors its
+surroundings), <strong>metal</strong>, <strong>solid</strong> (see-through: the part fades, nothing
+bends), <strong>bump</strong>, <strong>refraction</strong> (clear glass and water: see-through, and what
+is behind bends), <strong>glow</strong> with a colour of its own, <strong>subsurface (SSS)</strong> -
+light going into the material and coming out elsewhere, as skin, wax, marble
+or milk, its depth in mm and which way it scatters (every way, or onward) -
+<strong>translucent</strong> (thin things light shines through without showing what is
+behind: paper, a leaf, a lampshade), <strong>lacquer</strong>, <strong>glitter</strong>, <strong>fuzz</strong>,
+<strong>thin film</strong>, <strong>membrane</strong>, <strong>cartoon</strong> and <strong>ink lines</strong>.</p><p><strong>A picture for a setting.</strong> The <strong>▦</strong> square at the end of a row takes a
+picture in place of the value - colour, roughness, reflection, metal, solid,
+glow, subsurface or bump (light is high). The picture shows in the square and
+the slider greys; <strong>×</strong> puts the value back. The picture belongs to the
+material, so every part wearing it takes it; a part's own UV map or paint
+still comes first.</p><p>Only how it looks on screen and in pictures - the part itself does not
 change. Kept with the project - your own pictures inside it, so the file
 carries them to another computer - and an asset you save takes the
 materials it wears along. Zebra, chrome and the other check views
 ignore it. From a script: <code>model.material(part, "oak")</code>, or settings of its
 own: <code>model.material(part, rough=0.2, metal=1, color=(0.8, 0.6, 0.3))</code>.</p>
 <p><strong>In renders</strong> (open it in the material's settings) is what the renderer
-does with it (see Rendering): <strong>bends light</strong> - for a see-through material,
+does with it (see Rendering): <strong>refraction</strong> - for a see-through material,
 how much (water 1.33, glass 1.5, diamond 2.42); <strong>rainbow</strong> - the coloured
 edges of a prism or a diamond; <strong>colour depth</strong> - the thickness at which
 its colour is full, so thin glass is pale and thick glass deep, as real
