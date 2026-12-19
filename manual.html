@@ -881,13 +881,15 @@ editor's 1.25 or 1.5 times bigger, glyphs included - handy on a large or
 high-resolution screen. Remembered. When a row no longer fits beside
 another one it moves to a line of its own instead of overlapping.</p>
 <p><strong>Bottom left - handling the model:</strong> the manipulator chooser - each click
-the next of move and turn together, move, turn, scale, <strong>⇕ direct editing</strong>
-or <strong>off</strong> (no gizmo at all, clicks just select and orbit) - then the <strong>what is on the object</strong> switch - <strong>⌗ splines</strong> (the
-plane squares and the curves in 3D), <strong>◎ dials</strong> (spin, roll and twist) or
-<strong>◌ none</strong> (a clean view, nothing on the object);
-its picture shows which is on, and a right-click gives the checklist
-(splines and dials together) - then what a click selects, reposition, the temporary pivot, measure, and
-world/local.</p>
+the next of move and turn together, move, turn, scale, the turning ball, <strong>⇕ direct editing</strong>
+or <strong>off</strong> (no gizmo at all, clicks just select and orbit) - then direct editing, the brush and the box cage,
+reposition, cut, join and connect, copy and mirror, measure, the temporary pivot and world/local.</p><p><strong>One way of editing, no switching.</strong> With move and turn together (the first step of the chooser), the selected
+part's own faces can be pushed and pulled too: hover a face of what is selected and it lights up with its grips
+(length, tilt, size) - drag it, as in direct editing, and the handles stay. The handles come first: within their
+reach no face lights up, and other parts are never taken.</p><p><strong>Quiet until you come near.</strong> On a selected part the move arrows show faintly; the turning rings come up as the
+pointer nears the handle, a dial (spin, roll, twist) as it nears that dial's ring, and a sweep's points as it nears
+them - so the view shows the model, and what is at hand where the hand is. While you drag, everything you are using
+shows in full. (What is shown - splines, dials or none - is still in the right-click menu.)</p>
 <p><strong>Bottom middle:</strong> align and distribute, for two or more selected objects.</p>
 <p><strong>Bottom right - how it is shown:</strong> reference images and meshes, with the
 <strong>section</strong> tool and the <strong>line</strong> extractor in the same icon, the world axes, the <strong>grid</strong>,
@@ -1608,10 +1610,10 @@ can be edited in the 3D view much as in the graphs:
   chamfer it (a diamond), onto the corner to make it sharp again - the
   same control as in the graphs and on the fillet rings. Click the square
   to type the radius.</p>
-<hr /></section><section class="sec" id="what-a-click-selects"><h3>What a click selects</h3><p>The first button of the bottom-left row chooses what clicking in
-the 3D view selects: the <strong>part</strong> you click (◧), or the <strong>whole assembly</strong>
-it ends up in (⛁) - the combine at the top of its tree, however deep the
-part sits. The node editor still selects anything directly.</p>
+<hr /></section><section class="sec" id="what-a-click-selects"><h3>What a click selects</h3><p>A click in the 3D view selects the <strong>part</strong> you click. <strong>Click it again</strong> and you have what it is part of - the
+combine it sits in, and so on up to the <strong>whole assembly</strong>; once more, the part again. The status line says which.
+(The older switch that made every click take the whole assembly - ⛁ - is in the right-click menu.) The node editor
+still selects anything directly.</p>
 <p><strong>Drag with the right mouse button</strong> to select everything inside a box -
 no keys needed (Shift or Ctrl with a left drag does the same). In ⛁ mode
 the box selects whole assemblies. A right click that does not move still
