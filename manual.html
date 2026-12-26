@@ -126,7 +126,7 @@ figcaption { font-size: 13.5px; color: #777; margin-top: 8px; line-height: 1.5; 
 <div class="cover">
   <h1>SweeperCAD</h1>
   <div class="sub">User manual</div>
-  <div class="ver">version 0.13.43 &middot; sweepercad.com</div>
+  <div class="ver">version 0.13.44 &middot; sweepercad.com</div>
 </div>
 <div class="onscreen">
   <h1>User manual</h1>
@@ -6909,7 +6909,8 @@ again; Simulate works out the real one.</p>
 <ul>
 <li><strong>Fill it:</strong> the part's inside is liquid when the clip starts. The part
   itself is then only the shape of the liquid and hides once it has been
-  worked out.</li>
+  worked out. Picked from the effects, its drop size suits the part's size;
+  smaller drops look finer and take longer.</li>
 <li><strong>Pour from it:</strong> a tap. A stream comes out of it - down, or out of its
   surface - at the <strong>flow</strong> (mm³ a second) and <strong>speed</strong> you set, between
   the times you set.</li>
@@ -7180,6 +7181,8 @@ As a comic draws it - <em>comic path, shaking, swing, swirls</em> and <em>knock<
 <li><strong>round its outline</strong> - rows of short lines beside its shape when it shakes or swings to and fro, on the sides it swings to or all round.</li>
 <li><strong>little clouds</strong> left behind on its way, with a line round them; they stay where they were made and drift up.</li>
 <li><strong>when it hits something</strong> - it stops or turns at once: <strong>stars</strong> and <strong>dashes</strong> fly off, in one colour or many.</li>
+<li>how long the gaps are, how wide the hand wavers, how many puffs a cloud has and how flat it is, how many points a star has, how deep
+  they are, how wide the stars spread and how fast they drop: each a slider too.</li>
 </ul>
 <p><strong>Your own shapes</strong> - the clouds, the stars and the ink of the lines are pictures you pick: light up one shape or several, and each cloud
 or star takes one of them (a swirl, a bolt, a heart, a note, <strong>!</strong> ...; for lines a dry brush, dots, dashes, zigzag, crayon). Or
@@ -7194,7 +7197,7 @@ into streaks of light. They show in the view and are painted over renders; what 
 <ul>
 <li><strong>One piece</strong> - a scan, an imported mesh, a sweep, a combination. Give it weights, fat, muscles, a stored shape or the face shapes, and it
   gets points to bend by. A straight sweep or a CAD part keeps its exact shape inside a deform cage for weights. Where skin is needed (fat,
-  muscles, shapes, faces) it becomes a SubD in its place: a mesh with every one of its own points, so nothing is lost; holes in a scan are closed. The original is hidden, not deleted.</li>
+  muscles, shapes, faces, wrinkles, a soft body, cloth) it becomes a SubD in its place - also when it bends with bones already; they keep hold of it: a mesh with every one of its own points, so nothing is lost; holes in a scan are closed. The original is hidden, not deleted.</li>
 <li><strong>Loose parts</strong> - hang each on its bone, or move them without a skeleton at all.</li>
 <li><strong>Clothes on loose parts</strong> - select them all and open the clothes: together they are the body it is cut for and hung on, and it goes along
   with each. In the clothes window: <strong>+ what is selected</strong>, <strong>only this part</strong>.</li>
@@ -7572,8 +7575,8 @@ somewhere new each time, within <strong>lands within</strong>) or another part's
 again and again over the clip: each strike a new bolt, <strong>jagged</strong> and
 <strong>forking</strong>, flaring and flickering out (<strong>each glows</strong>). It glows with a
 halo in renders (<strong>glow</strong>). It shows straight away as you scrub - nothing to
-simulate.</p>
-<hr /></section><section class="sec" id="smoke-fire-and-explosions"><h3>Smoke, fire and explosions</h3><p>Select the part it comes from - a chimney, a log, a wick, a charge - and
+simulate.
+A part that stands on the ground, with nothing else to strike, is struck itself: the bolt comes down on it from above.</p></section><section class="sec" id="smoke-fire-and-explosions"><h3>Smoke, fire and explosions</h3><p>Select the part it comes from - a chimney, a log, a wick, a charge - and
 <strong>Node &gt; Physics &gt; smoke, fire or an explosion…</strong> (or <strong>Smoke, fire…</strong> in
 the Physics panel). It <strong>makes</strong> smoke (a chimney, steam), fire (burning
 fuel: flames that taper and curl, with a little soot) or an explosion (a
