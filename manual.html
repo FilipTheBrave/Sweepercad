@@ -126,12 +126,12 @@ figcaption { font-size: 13.5px; color: #777; margin-top: 8px; line-height: 1.5; 
 <div class="cover">
   <h1>SweeperCAD</h1>
   <div class="sub">User manual</div>
-  <div class="ver">version 0.13.51 &middot; sweepercad.com</div>
+  <div class="ver">version 0.13.52 &middot; sweepercad.com</div>
 </div>
 <div class="onscreen">
   <h1>User manual</h1>
   <p class="lead">Everything SweeperCAD does, in one page - the same text as the app's own help (the <b>?</b> in the 3D view),
-  with pictures. For version 0.13.51. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
+  with pictures. For version 0.13.52. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
   <p class="none" id="none">Nothing in the manual matches that.</p>
 </div>
 <details class="mtoc"></details>
@@ -3037,7 +3037,8 @@ patterns</strong>. Pick a garment - a skirt, trousers, a shirt, a tank top, a tu
 poncho, a draped sheet - and the
 dialog shows its flat pattern pieces with their sizes, the stitched edges in matching
 colours. <strong>Fit</strong> sets where it sits on the part, its length, its flare and how loose it
-is. A shirt and a tank top also have <strong>straps</strong> (how wide the shoulders are) and <strong>neck</strong> (how deep it is
+is. Where it sits is meant as on a person: at 60% it sits at the waist, wherever this body has its waist - an ogre
+on short legs or a fairy on long ones too. A shirt and a tank top also have <strong>straps</strong> (how wide the shoulders are) and <strong>neck</strong> (how deep it is
 cut); a tank top starts in a rib knit and socks in a sock knit, both cut smaller than the body and
 stretched on. Socks run from the ankle to over the knee with <strong>length</strong>. The pattern is yours to change: drag a corner, drag the dot on an edge to
 curve it (a rounded hip, a dipped hem), double-click an edge for a new corner, Delete
@@ -5912,7 +5913,11 @@ it stands and its keys.</p>
 <p>A flying camera: draw a helper's curve as the flight path, give its points heights (see Helpers), let the camera
 follow it, and point it at a second helper or at a part. The rig is laid over the camera's own numbers and never
 written into them: its keys stay as you set them, and turning the view by hand while it shakes moves the camera
-without the shake in it.</p></section><section class="sec" id="follow-through-balance-and-walking"><h3>Follow-through, balance and walking</h3><p><strong>Follow-through.</strong> In Build, a bone's <strong>follow-through</strong> choice (tail, rope, ear, hair, antenna) makes
+without the shake in it.</p></section><section class="sec" id="follow-through-balance-and-walking"><h3>Follow-through, balance and walking</h3><p><strong>Goes along with the next bone.</strong> In a bone's settings (more), <strong>goes along</strong> is the share of the next bone's swing
+that this bone takes over, once that one is swung <strong>past</strong> so many degrees: a collarbone that rises with a raised arm, a
+hip that tips with a leg. The next bone keeps pointing where you turned it, and an IK target is still reached. The
+detailed figure's collarbones do it from the start; 0 turns it off.</p>
+<p><strong>Follow-through.</strong> In Build, a bone's <strong>follow-through</strong> choice (tail, rope, ear, hair, antenna) makes
 it lag behind, swing past and settle while the rest is animated by hand; <strong>stiff</strong>, <strong>weight</strong> and
 <strong>damping</strong> tune it. Animate the body, then <strong>bake follow-through</strong> in Pose: it works the clip out frame
 by frame and writes keys on those bones, so it plays and scrubs at once and can be touched up. Their
@@ -6500,6 +6505,10 @@ stroke ends. Off the part, the mouse turns the view as usual. Undo takes a strok
 <p><strong>Keeping the volume.</strong> Bones' turns are blended as turns (<strong>dual quaternions</strong>), so a bent elbow or a twisted wrist
 keeps its thickness instead of pinching in; a stretchy or bendy bone blends plainly. It can be switched off in the
 panel.</p>
+<p><strong>Skin meets skin.</strong> With <strong>gives way</strong> above 0, skin that is posed into itself - an arm hanging against the chest, thigh on
+thigh - gives way on both sides and lies flat against itself instead of going through. <strong>Room between</strong> keeps so many mm
+free; what the part wears gets its own room on top. <strong>How wide</strong> is how far round that spot it goes along. The detailed
+figure has it from the start. A hard bend right at a joint still folds some skin into itself.</p>
 <p><strong>Check the skin.</strong> The app bends every joint to its limits by itself and measures the skin there: where it is pulled
 too long or squeezed flat, where it goes through itself, and how much flesh the bend loses. Open it with the elbow and
 tick icon on the Pose bar, with <strong>Check the skin</strong> in the weights panel, or from the skin icon's menu.
