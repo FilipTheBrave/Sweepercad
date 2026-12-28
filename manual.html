@@ -126,12 +126,12 @@ figcaption { font-size: 13.5px; color: #777; margin-top: 8px; line-height: 1.5; 
 <div class="cover">
   <h1>SweeperCAD</h1>
   <div class="sub">User manual</div>
-  <div class="ver">version 0.13.52 &middot; sweepercad.com</div>
+  <div class="ver">version 0.13.53 &middot; sweepercad.com</div>
 </div>
 <div class="onscreen">
   <h1>User manual</h1>
   <p class="lead">Everything SweeperCAD does, in one page - the same text as the app's own help (the <b>?</b> in the 3D view),
-  with pictures. For version 0.13.52. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
+  with pictures. For version 0.13.53. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
   <p class="none" id="none">Nothing in the manual matches that.</p>
 </div>
 <details class="mtoc"></details>
@@ -2843,7 +2843,7 @@ panel, <strong>▸ Materials</strong> holds the materials to start from (glass, 
 skin, oak... each just a set of these settings) and <strong>▸ Textures</strong> the
 texture library: pictures made here (rune circle, seal and sigil, scan lines,
 cracks, pores, skin, orange peel, hammered, scales, leather, woven cloth,
-knitted, fine knit, brushed, soft noise, checker, dots, stripes), your own
+knitted, fine knit, twill, brushed, soft noise, checker, dots, stripes, and the classic patterns of cloth), your own
 (<strong>✚ add pictures to the library</strong> - kept with the app for every project;
 <strong>− take it out</strong> again) and the generated ones marked <strong>∴</strong> (wood, concrete,
 marble, granite... worked out through the part, no seams - for the colour).
@@ -2867,6 +2867,15 @@ foam and sponge their pores, linen and denim the weave, car paints orange
 peel on the lacquer, the runic circles their rune on glow and solid. In the
 node editor the <strong>texture</strong> node gives any texture from the same library.
 A material layer can take a texture as its mask too (<strong>shows on: a texture</strong>).</p>
+<p><strong>Patterned cloth.</strong> The texture library has gingham, madras, tartan, houndstooth, Wales check, herringbone, pinstripe,
+argyle, Fair Isle, damask, paisley, ikat, batik, chintz, toile and polka dots, each with its own <strong>colours</strong> and sliders in
+its <strong>▦</strong> window: how many checks, how wide the bands, how much its threads show, <strong>another one</strong> for the scattered ones. The
+woven ones are really woven from coloured threads, the knitted ones stitch by stitch. Then cloth with a surface of its own - corduroy, tweed, rib knit, cable knit, bouclé, towelling, waffle,
+basket weave, quilted, snakeskin, sequins, velour - whose <strong>relief</strong> belongs to it and follows its sliders, and chevron,
+camouflage, leopard, zebra and sashiko. Each is also a ready material
+(<em>gingham cloth</em>, <em>tartan cloth</em>...) with its weave as relief. They go on any part. On a garment (choose it under
+<strong>material</strong>) the pattern runs as each piece was cut and meets at the seams. The project's own materials are in that list
+too: start from a pattern, change its colours, and dress somebody in it.</p>
 <p><strong>Grouped settings.</strong> What belongs together sits together: shine, glow,
 light through (solid and its edges, glass, light inside, translucent) and
 coats (lacquer with flip-flop and glitter, thin film with its swirls and
@@ -6508,7 +6517,13 @@ panel.</p>
 <p><strong>Skin meets skin.</strong> With <strong>gives way</strong> above 0, skin that is posed into itself - an arm hanging against the chest, thigh on
 thigh - gives way on both sides and lies flat against itself instead of going through. <strong>Room between</strong> keeps so many mm
 free; what the part wears gets its own room on top. <strong>How wide</strong> is how far round that spot it goes along. The detailed
-figure has it from the start. A hard bend right at a joint still folds some skin into itself.</p>
+figure has it from the start.</p>
+<p>The same switch takes care of the inside of a deep bend - an elbow, a knee, a finger, a bent hose or tail: the two sides lie against
+each other in one crease instead of running through themselves. <strong>Goes aside</strong> sets how far what is pressed there bulges out sideways.</p>
+<p>It works on a sweep, a CAD part or a combine too, on its spine points or its deform cage: with <strong>gives way</strong> above 0 it bends as skin,
+smooth round the joint and with its thickness kept, instead of with a sharp mitre or a wide loop. You see it in the view, in renders and in
+<em>keep this frame as a part</em>. The CAD underneath stays exact, so a STEP file has the plain bend. A part inside a combine bends with
+the combine: give the combine the weights.</p>
 <p><strong>Check the skin.</strong> The app bends every joint to its limits by itself and measures the skin there: where it is pulled
 too long or squeezed flat, where it goes through itself, and how much flesh the bend loses. Open it with the elbow and
 tick icon on the Pose bar, with <strong>Check the skin</strong> in the weights panel, or from the skin icon's menu.
@@ -8243,6 +8258,16 @@ the hair goes with it. Hair grown from a surface (fur, short hair) is unchanged.
 own; <strong>Hair in its shape</strong> fills the part from its one end to its other. Under them each setting is a slider with
 its name beside it: strands, thickness, each hair round or flat, colour, straight → curly, curl size, frizz, stray
 hairs, finer locks, lengths vary, shine, lighter tips; for fur also length and droop.</p>
+<p><strong>Several coats on one part.</strong> A part can wear more than one: hair, eyebrows and a beard on a head, moss and grass on a
+stone. <strong>+ coat</strong> adds one, the list beside it chooses the one you edit, <strong>−</strong> takes it off. Each has all the settings,
+colours and paint of its own: paint where it grows with <strong>comb, trim, paint it</strong>. What you paint stays on its spot when the
+part is posed or bent.</p>
+<p><strong>A head's…</strong> has ready-made hair, eyebrows, lashes, moustache, beard, body hair and fine down. On a detailed figure they
+know their places. On a head you modelled they go by its face points (see <em>a face that moves</em>), or by a guess when it has
+none yet. They are ordinary settings, fitted to the head's size: change any of them.</p>
+<p><strong>Long hair.</strong> <strong>Falls along it</strong> lets hair hang down over the part it grows on - over a head and shoulders, a pot, a
+branch - instead of standing out. The limper (<strong>stiffness</strong>) and longer, the more it follows. <strong>Lies: parted</strong> lays it to
+both sides of a <strong>parting</strong> you slide left or right; <strong>out from its top</strong> goes from a crown down to every side.</p>
 <p><strong>Coats</strong> (<strong>coats…</strong> in the hair panel, for fur): rabbit, bear, sheep, poodle, squirrel's tail, orangutan, manes, wolf,
 fox, tiger, zebra, leopard, giraffe, cow, hedgehog, teddy bear, peach fuzz, Afro, knitwear, mohair, felt, deep carpet,
 moss, grass, scales, feathers and more. One click puts it on the selected parts, any kind of part, fitted to each one's size. A coat is
