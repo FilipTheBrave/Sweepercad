@@ -126,12 +126,12 @@ figcaption { font-size: 13.5px; color: #777; margin-top: 8px; line-height: 1.5; 
 <div class="cover">
   <h1>SweeperCAD</h1>
   <div class="sub">User manual</div>
-  <div class="ver">version 0.13.49 &middot; sweepercad.com</div>
+  <div class="ver">version 0.13.50 &middot; sweepercad.com</div>
 </div>
 <div class="onscreen">
   <h1>User manual</h1>
   <p class="lead">Everything SweeperCAD does, in one page - the same text as the app's own help (the <b>?</b> in the 3D view),
-  with pictures. For version 0.13.49. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
+  with pictures. For version 0.13.50. Prefer paper? <a href="sweepercad-manual.pdf" download>Download the PDF</a>.</p>
   <p class="none" id="none">Nothing in the manual matches that.</p>
 </div>
 <details class="mtoc"></details>
@@ -2996,21 +2996,30 @@ at the measured places - a tape laid tight round it reads what you typed - and s
 between: a tailor's dummy, not a likeness. Dress it with <strong>Clothes from patterns</strong> and
 the pattern is that person's size.</p>
 <h3>The detailed figure</h3>
-<p>The <strong>clothes</strong> icon in the view has <strong>Detailed figure</strong>: a human body with sliders - <strong>woman → man</strong>,
-<strong>young → old</strong>, <strong>muscle</strong>, <strong>weight</strong>, <strong>height</strong>, and for a woman the <strong>chest</strong> from small to large and from
-soft to firm. The two pictures show it from the front and from the side as you move them, with how tall it
-stands. <strong>Make the figure</strong> adds it as one smooth SubD part; with <strong>its skeleton</strong> ticked it comes on nineteen
-bones - trunk, neck, head, shoulders, arms, hands, legs, feet - already weighted to them, so it can be posed at
-once. Select it and open the dialog again to move a slider and <strong>Update</strong> it where it stands: the same body, its
-bones moved along (clothes it wears are then hung again).</p>
+<p>The <strong>clothes</strong> icon in the view has <strong>Detailed figure</strong>: a human body with sliders. The pictures show it from the front
+and the side, and its face, as you move them.</p>
+<ul>
+<li><strong>body</strong>: woman → man, young → old, muscle, weight, height, and for a woman the chest.</li>
+<li><strong>face</strong> and <strong>proportions</strong>: jaw, cheeks, nose, lips, brow, ears; shoulders, hips, trunk, arms, legs, hands, feet. The
+  middle is as most people are, and each pulls along what goes with it in real people.</li>
+<li><strong>cartoon</strong>: huge eyes, a big head, a button nose, hulk arms, a wasp waist, a huge belly, legs like tree trunks.
+  <strong>Caricature</strong> takes whatever stands out in the face and proportions up to three times as far.</li>
+<li><strong>Someone else</strong> gives another person each time; <strong>own looks</strong> says how much. <strong>As most</strong> goes back to the middle.</li>
+</ul>
+<p><strong>Make the figure</strong> adds it as one SubD part. With <strong>its skeleton</strong> it comes on 49 bones, three to every finger, already
+weighted to them. Select it and open the dialog again to move a slider and <strong>Update</strong> it where it stands: the same body,
+its bones, eyes and mouth moved along (clothes it wears are then hung again).</p>
+<p><strong>With a face that moves</strong> gives it 52 movements - blink, smile, sneer, pucker, jaw - under the names a phone's face
+capture uses, with teeth, gums and a tongue that go along. They are ordinary shapes: move their sliders, drag on the face,
+key them, let lip sync or face capture drive them, make one stronger or sculpt over it.</p>
 <p><strong>With its eyes</strong> gives it two eyes that fill its sockets, in the colour you pick and with a <strong>pupil</strong> from small
 to wide. Iris, pupil and veins are painted on them, so the paint brush changes them; each eye is a part on a
 bone of its own (<strong>left eye</strong>, <strong>right eye</strong>), so it can be turned, or made to look at something.</p>
-<p>It is a part like any other: sculpt it, paint it, give it muscles, hard places, fat and clothes. Each figure you make stands on a skeleton of its own, and two figures' true-to-life fat presses against each other (a hug: both give way). Its <strong>chest is
+<p>It is a part like any other: sculpt it, paint it, give it muscles, hard places, fat and clothes. Paint stays on the spot it was put on when the figure is posed. Each figure you make stands on a skeleton of its own, and two figures' true-to-life fat presses against each other (a hug: both give way). Its <strong>chest is
 true-to-life fat from the start</strong>: as large as the slider makes it, it hangs when the figure bends, settles when
 it lies down and swings when it jumps - the fat's own controls (kind, mass, damping, swing) are in the fat tools.
 The body has more faces than exact smooth patches can be made of, so it is drawn from its own points on the
-smooth surface, one step finer than the cage - round also where it is stretched big.</p>
+smooth surface.</p>
 <h3>Clothes from patterns</h3>
 <p>Select the part to dress and click the <strong>clothes</strong> icon in the view: <strong>Clothes from
 patterns</strong>. Pick a garment - a skirt, trousers, a shirt, a tank top, a tube dress, socks, stockings, a
@@ -8335,12 +8344,15 @@ one and make them again, and they are replaced.</p>
   what is stored, sculpted changes too.</p>
 </li>
 <li>
-<p><strong>areas along the skin / by distance:</strong> how each shape's area is found. Along the skin (the default) draws lines
+<p><strong>as scanned faces move</strong> (the default): the movements come from the detailed figure's face, fitted to this head by the dots, on the
+  head's own mesh. Round parts behind the eye dots are its eyes: the lids close over them. What lies in its mouth - teeth, a tongue -
+  gets the same movements and goes along.</p>
+</li>
+<li><strong>by rules, along the skin / by distance:</strong> how each shape's area is found otherwise. Along the skin draws lines
   through the dots on the face - the lid edges, the brow, the two lip edges, under the nose, across the chin - and
   fills the face in between them over its surface, so lips and lids that nearly touch stay apart: the jaw takes the
   lower lip and leaves the upper, a blink leaves the lower lid where it is. By distance is the earlier way: soft areas
-  round the dots.</p>
-</li>
+  round the dots.</li>
 </ul>
 <p>With a manikin or a whole body selected, the dots are placed on its head.</p>
 <p>The eyeballs and the tongue are parts of their own: looking around moves the lids, and tongueOut is kept empty.</p></section><section class="sec" id="face-capture-onto-morph-shapes"><h3>Face capture onto morph shapes</h3><p>In the morph manager, <strong>capture a face from</strong> turns a filmed face into keys
@@ -9802,6 +9814,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#going-online-what-when-to-whom">Block everything</a></li>
 <li><a href="#dust-and-cobwebs">Blotchy</a></li>
 <li><a href="#bodies-and-animals">Bodies and animals</a></li>
+<li><a href="#materials-and-textures">Body</a></li>
 <li><a href="#importing-cad-parts-and-meshes">Body and its limbs</a></li>
 <li><a href="#skeletons">Bone&#x27;s axes and limits</a></li>
 <li><a href="#the-skeleton-s-node">Bone&#x27;s two ports</a></li>
@@ -9841,6 +9854,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#cameras-and-shots">Camera&#x27;s rig</a></li>
 <li><a href="#when-something-is-taking-too-long">Cancel</a></li>
 <li><a href="#placing-objects-exactly">Carrying a spine on</a></li>
+<li><a href="#materials-and-textures">Cartoon</a></li>
 <li><a href="#cartoon-style-effects-as-if-drawn">Cartoon style</a></li>
 <li><a href="#stats-and-checks">Casting</a></li>
 <li><a href="#the-lattice-node">Cell, to handle</a></li>
@@ -10018,6 +10032,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 </ul>
 <h4 id="idx-F">F</h4><ul>
 <li><a href="#unfold-lay-it-out-flat-to-print-and-cut">Fabric / leather</a></li>
+<li><a href="#materials-and-textures">Face</a></li>
 <li><a href="#face-capture-onto-morph-shapes">Face capture onto morph shapes</a></li>
 <li><a href="#editing-in-the-3d-view">Face nets</a> <a class="more" href="#face-nets-shape-a-face-by-a-net-of-points">2</a></li>
 <li><a href="#material-layers">Faces turned up</a></li>
@@ -10278,6 +10293,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Make it a SubD</a></li>
 <li><a href="#make-it-with-ai">Make it with AI</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Make symmetric</a></li>
+<li><a href="#materials-and-textures">Make the figure</a></li>
 <li><a href="#lenses-for-glasses-a-study-tool">Make the frame</a> <a class="more" href="#the-eggshell-mould">2</a></li>
 <li><a href="#subd-box-modelling-that-stays-exact-cad">Makes</a></li>
 <li><a href="#materials-and-textures">Manikin from measurements</a></li>
@@ -10639,6 +10655,7 @@ every generator (rocks, gems, trees, fish, greebles ...) makes closed solids tha
 <li><a href="#inflate-a-profile-swells-into-a-smooth-body">Soft joins</a></li>
 <li><a href="#rigid-bodies-physics">Soft parts</a></li>
 <li><a href="#animation">Solo and languages</a></li>
+<li><a href="#materials-and-textures">Someone else</a></li>
 <li><a href="#animation">Sound effects</a></li>
 <li><a href="#animation">Sound in separate files</a></li>
 <li><a href="#animation">Sound in the scene</a></li>
