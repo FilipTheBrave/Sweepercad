@@ -2513,9 +2513,18 @@
     "mac-intel": 27770,
     "windows": 26488
    }
+  },
+  {
+   "date": "2027-01-01",
+   "counts": {
+    "linux": 25727,
+    "mac-apple-silicon": 36895,
+    "mac-intel": 27770,
+    "windows": 26488
+   }
   }
  ],
- "updated": "2026-12-31T01:59Z",
+ "updated": "2027-01-01T02:14Z",
  "extra": {
   "github": {
    "stars": 0,
@@ -2537,13 +2546,9 @@
    }
   },
   "changes": {
-   "week": 186,
-   "month": 1233,
+   "week": 191,
+   "month": 1195,
    "daily": [
-    {
-     "date": "2026-12-02",
-     "count": 82
-    },
     {
      "date": "2026-12-03",
      "count": 43
@@ -2658,12 +2663,16 @@
     },
     {
      "date": "2026-12-31",
-     "count": 5
+     "count": 33
+    },
+    {
+     "date": "2027-01-01",
+     "count": 4
     }
    ]
   },
   "goat": {
-   "updated": "2026-12-31T01:59Z",
+   "updated": "2027-01-01T02:13Z",
    "countries": [
     {
      "name": "Belgium",
@@ -2717,7 +2726,7 @@
    "browsers": [
     {
      "name": "Safari",
-     "count": 1069
+     "count": 1071
     },
     {
      "name": "Firefox",
@@ -2735,7 +2744,7 @@
     },
     {
      "name": "macOS",
-     "count": 606
+     "count": 608
     },
     {
      "name": "Windows",
@@ -2761,14 +2770,14 @@
     },
     {
      "name": "desktop",
-     "count": 589
+     "count": 591
     },
     {
      "name": "large desktop",
      "count": 118
     }
    ],
-   "total": 1543,
+   "total": 1545,
    "daily": [
     {
      "date": "2026-10-13",
@@ -3088,10 +3097,14 @@
     },
     {
      "date": "2026-12-31",
-     "count": 0
+     "count": 2
     },
     {
      "date": "2027-01-01",
+     "count": 0
+    },
+    {
+     "date": "2027-01-02",
      "count": 0
     }
    ],
@@ -3587,6 +3600,11 @@
    },
    {
     "date": "2026-12-29",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "date": "2026-12-30",
     "count": 0,
     "uniques": 0
    }
